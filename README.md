@@ -71,7 +71,7 @@ Output in `output/<date>/`: `final.mp4`, `voice.wav`, `captions.ass`, `meta.json
 ## Upload to YouTube (Phase 4)
 One-time setup (Google Cloud app, sign-in, GitHub secrets): **[docs/youtube_setup.md](docs/youtube_setup.md)**.
 ```bash
-python -m src.upload content/queue/2026-11-06.json            # private, publishAt 08:00 Asia/Karachi
+python -m src.upload content/queue/2026-11-06.json            # private, publishAt 06:00 Asia/Karachi
 python -m src.upload content/samples/sample_body_if.json --test   # private test, title "[TEST] …"
 python -m src.upload content/queue/2026-11-06.json --dry-run  # show the request, upload nothing
 ```
@@ -86,7 +86,7 @@ private `[TEST]` video.
 1. `python -m src.run_queue` finds every queued date with no `video_id` in `published.csv`
    (dates more than 2 days old are skipped, so a backlog never floods the channel).
 2. For each: build the video (`src.pipeline`) → upload (`src.upload`), private with `publishAt`
-   08:00 Asia/Karachi on that date.
+   06:00 Asia/Karachi on that date.
 3. The new video ids are committed back to `content/published.csv`.
 
 One failed day doesn't block the others, and re-running is safe (uploaded dates are skipped).
@@ -119,6 +119,18 @@ checks it without a voice: `python -m src.render2d check content/queue/<date>.js
 fails at render time, the pipeline falls back to the Manim style so the day's video still ships
 (`meta.json` → `renderer_fallback`).
 **Actions → Preview video** builds the sample in **both** styles for comparison.
+
+## Background music (original, free, claim-safe)
+`src/music.py` generates a new original track for every video in a mood that fits the topic:
+`space` (dreamy pads + bells), `curious` (bright plucks + soft beat), `playful` (bouncy),
+`nature` (marimba), `mystery` (low, tense), `calm` (soft piano). Defaults come from the series
+(`space_if`→space, `body_if`→curious, `myth_fact`→playful, `nature_if`→nature); the content JSON can
+set `"music_mood"`. Each video varies key, tempo and pattern. Because the music is generated, it can't
+trigger YouTube Content ID claims. To use real recordings instead, put royalty-free tracks in
+`assets/music/<mood>/` (e.g. YouTube Audio Library) and they take priority for that mood.
+```bash
+python -m src.music --demo /tmp/moods     # 25 s sample of every mood
+```
 
 ## Tests
 ```bash

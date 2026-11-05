@@ -50,7 +50,7 @@ def test_one_failure_does_not_stop_others(tmp_path, monkeypatch, capsys):
         calls.append(path.name)
         if path.name == "2026-11-06.json":
             raise SystemExit("Content failed validation")
-        return {"video_id": "xyz", "url": "https://youtube.com/shorts/xyz", "publish_at_local": "2026-11-07T08:00:00+05:00"}
+        return {"video_id": "xyz", "url": "https://youtube.com/shorts/xyz", "publish_at_local": "2026-11-07T06:00:00+05:00"}
 
     monkeypatch.setattr(rq, "process", fake_process)
     code = rq.main([])

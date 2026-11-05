@@ -2,7 +2,7 @@
 
 This is what the scheduled Claude task does every day. It writes **one** content file for
 **tomorrow**, commits it to `main`, and GitHub Actions ("Render & upload") turns it into a
-video and schedules it for 08:00 Asia/Karachi. Accuracy is the brand: if in doubt, leave it out.
+video and schedules it for 06:00 Asia/Karachi. Accuracy is the brand: if in doubt, leave it out.
 
 ## 0. Setup
 ```bash
@@ -66,6 +66,11 @@ and renderer rely on:
 - `description`: 2–3 sentence summary, then a line `Sources:` and a numbered list with full
   citations **and every source URL**.
 - `hashtags`: include `#shorts` and `#science`, plus 2–4 topic tags.
+- `music_mood` (optional): the background music that fits the topic: `space` (dreamy),
+  `curious` (bright, upbeat), `playful` (bouncy), `nature` (warm marimba), `mystery` (low, tense),
+  `calm` (soft piano). Default comes from the series; set it when another mood fits better
+  (e.g. a `body_if` about sleep → `calm`, a deep-sea `nature_if` → `mystery`). Original music is
+  generated for every video, so it's always free and claim-safe.
 - `sources`: one entry per source: `citation`, `url` (https), and `claim` = the exact
   claim(s) it supports.
 

@@ -72,17 +72,19 @@ def run(json_path: str | Path, *, preview: bool = False, allow_test_voice: bool 
     starts = [0.0]
     for d in durs[:-1]:
         starts.append(starts[-1] + d)
+    from .music import mood_for, music_for
+    music = music_for(data, total, out_dir, cfg)
+    print(f"[pipeline] music: {mood_for(data)} -> {music.name}", file=sys.stderr)
     which = choose_renderer(json_path, cfg, renderer)
     print(f"[pipeline] renderer: {which}", file=sys.stderr)
 
     fallback_reason = None
     if which == "flat2d":
         # 4-6. 2D engine draws picture + its own captions; mixes voice, music and sound cues
-        from .assemble import pick_music
         from .render2d import render2d, shots_path_for
         try:
             final = render2d(timed, shots_path_for(json_path), timing.words, durs, total, voice.path,
-                             out_dir / f"final{suffix}.mp4", music=pick_music(cfg, topic_seed(data)), preview=preview)
+                             out_dir / f"final{suffix}.mp4", music=music, preview=preview)
         except Exception as e:  # a broken shot list must never cost a day's video
             if renderer == "flat2d":
                 raise
@@ -97,14 +99,14 @@ def run(json_path: str | Path, *, preview: bool = False, allow_test_voice: bool 
         # 6. final mix
         from .assemble import assemble
         final = assemble(silent, voice.path, ass, out_dir / f"final{suffix}.mp4", cfg, total=total,
-                         scene_starts=starts, seed=topic_seed(data))
+                         scene_starts=starts, seed=topic_seed(data), music=music)
 
     meta = {
         "source_json": str(json_path.relative_to(ROOT)) if json_path.is_relative_to(ROOT) else str(json_path),
         "date": data["date"], "title": data["title"], "final": final.name, "preview": preview,
         "duration": total, "voice_provider": voice.provider, "test_voice": voice.is_test_voice,
         "timing_source": timing.source, "scene_timing": mode, "renderer": which,
-        "renderer_fallback": fallback_reason,
+        "renderer_fallback": fallback_reason, "music": music.name, "music_mood": mood_for(data),
         "scene_starts": [round(s, 3) for s in starts],
         "words": [{"word": w.word, "start": round(w.start, 3), "end": round(w.end, 3)} for w in timing.words],
     }

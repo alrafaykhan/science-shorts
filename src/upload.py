@@ -4,9 +4,9 @@
     python -m src.upload content/samples/sample_body_if.json --test # private test, no schedule
     python -m src.upload content/queue/2026-11-06.json --dry-run    # print what would be sent
 
-Uploads output/<date>/final.mp4 as PRIVATE with publishAt = 08:00 Asia/Karachi on the
+Uploads output/<date>/final.mp4 as PRIVATE with publishAt = 06:00 Asia/Karachi on the
 content's date (the daily task writes tomorrow's date). If that time has already passed,
-the next 08:00 is used. Category 28 (Science & Technology), not made for kids.
+the next 06:00 is used. Category 28 (Science & Technology), not made for kids.
 
 Credentials come from env vars (GitHub Actions secrets):
     YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN      (see docs/youtube_setup.md)
@@ -46,7 +46,7 @@ class UploadRefused(RuntimeError):
 # ------------------------------------------------------------------ schedule
 def publish_time(date_str: str, cfg: dict, now: dt.datetime | None = None,
                  min_lead: dt.timedelta = dt.timedelta(minutes=30)) -> dt.datetime:
-    """08:00 local on the content date; if that is too soon/past, the next 08:00 after now."""
+    """publish_hour_local (06:00) on the content date; if that is too soon/past, the next one after now."""
     tz = ZoneInfo(cfg["channel"]["timezone"])
     hour = cfg["youtube"]["publish_hour_local"]
     now = (now or dt.datetime.now(dt.timezone.utc)).astimezone(tz)

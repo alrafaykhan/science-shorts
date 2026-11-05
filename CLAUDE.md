@@ -45,7 +45,7 @@ Publish one ~30-second, research-based science YouTube Short every day on the ch
 - Captions: faster-whisper word timestamps, burned in, large bold centered text.
 - Music: royalty-free tracks in `assets/music/` (from YouTube Audio Library / Pixabay), ducked under the voice to about -20 dB. SFX in `assets/sfx/`.
 - Assembly: FFmpeg.
-- Upload: YouTube Data API v3 via google-api-python-client with an OAuth refresh token. Upload as private with `publishAt` set to 08:00 Asia/Karachi on the next day. Set `selfDeclaredMadeForKids: false` and category Science & Technology (28).
+- Upload: YouTube Data API v3 via google-api-python-client with an OAuth refresh token. Upload as private with `publishAt` set to 06:00 Asia/Karachi on the next day. Set `selfDeclaredMadeForKids: false` and category Science & Technology (28).
 - Secrets (GitHub Actions): `ELEVENLABS_API_KEY`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
 
 ## Repo structure
