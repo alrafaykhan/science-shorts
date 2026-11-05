@@ -97,6 +97,13 @@ uploading). GitHub emails you if a run fails. Finished MP4s are kept as run arti
 python -m src.run_queue --list      # what would be processed
 ```
 
+## Daily content (Phase 6)
+A scheduled task runs once a day and follows **[docs/daily_task.md](docs/daily_task.md)**:
+`python -m src.next_topic` gives tomorrow's date, the required series (Mon–Wed body_if,
+Thu myth_fact, Fri–Sun alternating space_if/nature_if) and all used topics; the task researches
+a new topic (≥ 2 opened, reliable sources per claim), writes `content/queue/<date>.json`,
+validates it, appends to `published.csv`, and pushes to `main`, which starts "Render & upload".
+
 ## Tests
 ```bash
 python -m pytest -q
