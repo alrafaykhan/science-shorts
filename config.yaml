@@ -52,13 +52,15 @@ content:
   required_hashtags: ["#shorts", "#science"]
 
 voice:
-  provider: "elevenlabs"
+  # Free Microsoft voice for now. To switch to ElevenLabs later: set provider to
+  # "elevenlabs", fill in elevenlabs_voice_id, and add the ELEVENLABS_API_KEY secret.
+  provider: "edge-tts"
+  fallback_provider: "elevenlabs"   # only used if edge-tts fails and a key is set
+  edge_tts_voice: "en-US-AndrewNeural"   # alternatives: en-US-BrianNeural, en-US-AvaNeural
+  edge_tts_rate: "+8%"
   elevenlabs_voice_id: "REPLACE_WITH_VOICE_ID"
   elevenlabs_model: "eleven_multilingual_v2"
   elevenlabs_settings: {stability: 0.5, similarity_boost: 0.75}
-  fallback_provider: "edge-tts"
-  edge_tts_voice: "en-US-GuyNeural"
-  edge_tts_rate: "+5%"
 
 captions:
   whisper_model: "small.en"  # faster-whisper model, downloaded on first use
