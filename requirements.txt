@@ -8,3 +8,8 @@ pytest>=8.0
 requests>=2.31
 edge-tts>=7.0
 faster-whisper>=1.1
+
+# Phase 4 (YouTube upload)
+google-api-python-client>=2.100
+google-auth>=2.23
+google-auth-oauthlib>=1.1
