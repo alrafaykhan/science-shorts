@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-09",
+  "series": "body_if",
+  "topic": "Staying awake for 24 hours and alcohol-like impairment",
+  "hook": "Stay awake 24 hours and your brain acts drunk.",
+  "script": "Stay awake 24 hours and your brain acts drunk. In lab studies, after about 17 to 19 hours without sleep, people performed on some tests as badly as, or worse than, someone with a blood alcohol level of 0.05 percent. Some of their response speeds were up to 50 percent slower. Push on to around a full day awake, and performance fell to roughly the level seen at 0.1 percent blood alcohol. Your brain really does need sleep.",
+  "scenes": [
+    {"text": "Awake for 24 hours?", "visual": "night sky with a crescent moon and a clock ticking past midnight", "seconds": 3.5},
+    {"text": "Your brain starts acting drunk", "visual": "glowing brain wobbling with neurons misfiring", "seconds": 3.5},
+    {"text": "After 17–19 hours awake…", "visual": "clock hand sweeping around to 17-19 hours", "seconds": 4},
+    {"text": "Some tests: as bad as 0.05% blood alcohol", "visual": "gauge meter needle rising to 0.05 percent blood alcohol", "seconds": 5},
+    {"text": "Some responses up to 50% slower", "visual": "bar chart comparing rested vs sleep-deprived response time", "seconds": 5},
+    {"text": "~24 hours: about 0.1% blood alcohol", "visual": "gauge meter needle climbing higher to 0.1 percent", "seconds": 5},
+    {"text": "Your brain needs sleep", "visual": "sleeping moon and stars with drifting zzz", "seconds": 4}
+  ],
+  "title": "What 24 Hours Without Sleep Does to Your Brain",
+  "description": "Two lab studies compared sleep loss with alcohol: after 17-19 hours awake, performance on some tests matched or was worse than a 0.05% blood alcohol level, and after about 24 hours it reached roughly 0.1%.\n\nSources:\n1. Dawson D, Reid K. Fatigue, alcohol and performance impairment. Nature. 1997;388:235. https://doi.org/10.1038/40775\n2. Williamson AM, Feyer AM. Moderate sleep deprivation produces impairments in cognitive and motor performance equivalent to legally prescribed levels of alcohol intoxication. Occup Environ Med. 2000;57(10):649-655. https://doi.org/10.1136/oem.57.10.649",
+  "hashtags": ["#shorts", "#science", "#sleep", "#brain", "#health"],
+  "sources": [
+    {
+      "citation": "Dawson D, Reid K. Nature, 1997;388:235",
+      "url": "https://doi.org/10.1038/40775",
+      "claim": "17 h awake ~ performance impairment at 0.05% BAC; 24 h awake ~ 0.10% BAC (hand-eye coordination tracking task)"
+    },
+    {
+      "citation": "Williamson AM, Feyer AM. Occupational and Environmental Medicine, 2000;57(10):649-655",
+      "url": "https://doi.org/10.1136/oem.57.10.649",
+      "claim": "After 17-19 h without sleep, performance on some tests equivalent to or worse than 0.05% BAC; response speeds up to 50% slower on some tests; longer wakefulness reached levels equivalent to 0.1% BAC"
+    }
+  ],
+  "verified": true
+}
