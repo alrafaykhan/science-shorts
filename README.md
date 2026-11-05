@@ -1,7 +1,7 @@
 # Arkeon Science — Shorts pipeline
 
-See `CLAUDE.md` for the full spec. Status: Phases 1–3 are done (validation, animation, voice + captions + music + final MP4).
-Upload (Phase 4) is next.
+See `CLAUDE.md` for the full spec. Status: Phases 1–4 are done (validation, animation, voice + captions + music, YouTube upload).
+Automatic daily runs (Phase 5–6) are next.
 
 ## Setup
 System packages (Ubuntu): `ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-inter`
@@ -67,6 +67,19 @@ Output in `output/<date>/`: `final.mp4`, `voice.wav`, `captions.ass`, `meta.json
 - **Music** (`src/assemble.py`): one track from `assets/music/` per video (chosen per topic),
   looped/trimmed, faded, normalised 20 dB under the voice (voice at -14 LUFS). Files named
   `assets/sfx/transition*.mp3|wav` play softly at scene changes. Both are optional.
+
+## Upload to YouTube (Phase 4)
+One-time setup (Google Cloud app, sign-in, GitHub secrets): **[docs/youtube_setup.md](docs/youtube_setup.md)**.
+```bash
+python -m src.upload content/queue/2026-11-06.json            # private, publishAt 08:00 Asia/Karachi
+python -m src.upload content/samples/sample_body_if.json --test   # private test, title "[TEST] …"
+python -m src.upload content/queue/2026-11-06.json --dry-run  # show the request, upload nothing
+```
+Uploads are refused if the content isn't verified/valid, the video used the test voice or
+is a preview, or `published.csv` already has a video id for that date. After a real upload the
+video id is written to `published.csv` and `output/<date>/upload.json`.
+GitHub: **Actions → Upload test (private) → Run workflow** builds the sample and uploads it as a
+private `[TEST]` video.
 
 ## Tests
 ```bash

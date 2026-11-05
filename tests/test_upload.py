@@ -1,0 +1,106 @@
+import copy
+import csv
+import datetime as dt
+import json
+from pathlib import Path
+
+import pytest
+
+import src.upload as up
+from src.config import load_config
+
+ROOT = Path(__file__).resolve().parent.parent
+SAMPLE_PATH = ROOT / "content/samples/sample_body_if.json"
+SAMPLE = json.loads(SAMPLE_PATH.read_text())
+CFG = load_config()
+UTC = dt.timezone.utc
+
+
+def test_publish_time_is_8am_karachi_on_content_date():
+    now = dt.datetime(2026, 11, 8, 12, 0, tzinfo=UTC)          # day before
+    t = up.publish_time("2026-11-09", CFG, now)
+    assert t.isoformat() == "2026-11-09T08:00:00+05:00"
+    assert up.rfc3339_utc(t) == "2026-11-09T03:00:00.000Z"
+
+
+def test_publish_time_rolls_forward_if_past():
+    now = dt.datetime(2026, 11, 9, 4, 0, tzinfo=UTC)            # 09:00 Karachi, already past 08:00
+    assert up.publish_time("2026-11-09", CFG, now).isoformat() == "2026-11-10T08:00:00+05:00"
+    now = dt.datetime(2026, 11, 20, 0, 0, tzinfo=UTC)           # stale file, many days late
+    assert up.publish_time("2026-11-09", CFG, now).isoformat() == "2026-11-20T08:00:00+05:00"
+
+
+def test_body_scheduled():
+    when = dt.datetime(2026, 11, 9, 8, tzinfo=up.ZoneInfo("Asia/Karachi"))
+    b = up.build_body(SAMPLE, CFG, test=False, publish_at=when)
+    assert b["status"] == {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
+                           "embeddable": True, "license": "youtube",
+                           "publishAt": "2026-11-09T03:00:00.000Z"}
+    assert b["snippet"]["categoryId"] == "28"
+    assert b["snippet"]["title"] == SAMPLE["title"]
+    assert "#shorts" in b["snippet"]["description"] and "https://doi.org/10.1038/40775" in b["snippet"]["description"]
+    assert "shorts" not in b["snippet"]["tags"] and "sleep" in b["snippet"]["tags"]
+
+
+def test_body_test_mode_is_private_unscheduled():
+    b = up.build_body(SAMPLE, CFG, test=True, publish_at=None)
+    assert b["status"]["privacyStatus"] == "private" and "publishAt" not in b["status"]
+    assert b["snippet"]["title"].startswith("[TEST] ")
+
+
+def test_angle_brackets_removed():
+    d = copy.deepcopy(SAMPLE)
+    d["description"] += " a <b> c"
+    assert "<" not in up.build_body(d, CFG, test=True, publish_at=None)["snippet"]["description"]
+
+
+def _fake_build(tmp_path, **meta):
+    video = tmp_path / "final.mp4"
+    video.write_bytes(b"\x00")
+    m = {"final": "final.mp4", "preview": False, "test_voice": False}
+    m.update(meta)
+    (tmp_path / "meta.json").write_text(json.dumps(m))
+    return video
+
+
+def test_refuses_test_voice(tmp_path):
+    video = _fake_build(tmp_path, test_voice=True)
+    with pytest.raises(up.UploadRefused, match="TEST voice"):
+        up.preflight(SAMPLE_PATH, video, CFG, test=True, force=False)
+
+
+def test_refuses_preview(tmp_path):
+    video = _fake_build(tmp_path, preview=True)
+    with pytest.raises(up.UploadRefused, match="preview"):
+        up.preflight(SAMPLE_PATH, video, CFG, test=True, force=False)
+
+
+def test_refuses_unverified(tmp_path):
+    d = copy.deepcopy(SAMPLE)
+    d["verified"] = False
+    p = tmp_path / "c.json"
+    p.write_text(json.dumps(d))
+    with pytest.raises(up.UploadRefused, match="verified"):
+        up.preflight(p, _fake_build(tmp_path), CFG, test=True, force=False)
+
+
+def test_dry_run_and_duplicate_guard(tmp_path, monkeypatch):
+    monkeypatch.setattr(up, "ROOT", tmp_path)
+    (tmp_path / "content").mkdir()
+    video = _fake_build(tmp_path)
+    res = up.upload(SAMPLE_PATH, video=video, dry_run=True)
+    assert res["dry_run"] and res["body"]["status"]["privacyStatus"] == "private"
+
+    up.record_upload(SAMPLE, "abc123", CFG)
+    rows = list(csv.DictReader(open(tmp_path / "content/published.csv")))
+    assert rows[0]["video_id"] == "abc123" and rows[0]["date"] == SAMPLE["date"]
+    with pytest.raises(up.UploadRefused, match="already uploaded"):
+        up.upload(SAMPLE_PATH, video=video, dry_run=True)
+    assert up.upload(SAMPLE_PATH, video=video, dry_run=True, force=True)["dry_run"]
+
+
+def test_missing_credentials(monkeypatch):
+    for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
+        monkeypatch.delenv(k, raising=False)
+    with pytest.raises(up.UploadRefused, match="YT_CLIENT_ID"):
+        up.youtube_client()
