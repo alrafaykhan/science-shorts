@@ -1,0 +1,5 @@
+# Phase 1-2 (schema validation + rendering)
+manim==0.22.1
+PyYAML>=6.0
+jsonschema>=4.20
+pytest>=8.0

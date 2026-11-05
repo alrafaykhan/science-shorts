@@ -1,0 +1,73 @@
+channel:
+  name: "Arkeon Science"
+  handle: "@arkeonscience"
+  timezone: "Asia/Karachi"
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  min_total_seconds: 20
+  max_total_seconds: 45
+
+# Brand: keep identical across every video.
+brand:
+  font: "Inter"
+  colors:
+    background: "#0B1020"     # deep navy
+    surface: "#151C33"
+    text: "#F5F7FF"
+    muted: "#8A93B8"
+    primary: "#4FD1C5"        # teal
+    secondary: "#7C83FD"      # indigo
+    accent: "#FFB547"         # amber
+    myth: "#FF5C7A"
+    fact: "#3DDC97"
+  # Visual accents rotate per topic so videos don't look identical.
+  accent_cycle: ["#4FD1C5", "#7C83FD", "#FFB547", "#3DDC97", "#FF8FAB"]
+
+series:
+  body_if:   {label: "WHAT HAPPENS TO YOUR BODY IF…"}
+  myth_fact: {label: "MYTH vs FACT"}
+  space_if:  {label: "WHAT IF… (SPACE)"}
+  nature_if: {label: "WHAT IF… (NATURE)"}
+
+# Mon=0 … Sun=6. Fri–Sun alternate space_if / nature_if.
+schedule:
+  0: [body_if]
+  1: [body_if]
+  2: [body_if]
+  3: [myth_fact]
+  4: [space_if, nature_if]
+  5: [space_if, nature_if]
+  6: [space_if, nature_if]
+
+content:
+  hook_max_words: 9          # "under 10 words"
+  script_min_words: 65
+  script_max_words: 80
+  title_max_chars: 59        # "under 60 chars"
+  min_sources: 2
+  required_hashtags: ["#shorts", "#science"]
+
+voice:
+  provider: "elevenlabs"
+  elevenlabs_voice_id: "REPLACE_WITH_VOICE_ID"
+  fallback_provider: "edge-tts"
+  edge_tts_voice: "en-US-GuyNeural"
+
+audio:
+  music_dir: "assets/music"
+  sfx_dir: "assets/sfx"
+  music_db_under_voice: -20
+
+youtube:
+  category_id: "28"
+  privacy_status: "private"
+  publish_hour_local: 8
+  made_for_kids: false
+
+paths:
+  queue: "content/queue"
+  published_log: "content/published.csv"
+  output: "output"
