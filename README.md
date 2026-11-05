@@ -1,7 +1,7 @@
 # Arkeon Science — Shorts pipeline
 
-See `CLAUDE.md` for the full spec. Status: Phases 1–4 are done (validation, animation, voice + captions + music, YouTube upload).
-Automatic daily runs (Phase 5–6) are next.
+See `CLAUDE.md` for the full spec. Status: Phases 1–5 are done (validation, animation, voice + captions + music, YouTube upload,
+automatic build + upload on GitHub). The daily content task (Phase 6) is next.
 
 ## Setup
 System packages (Ubuntu): `ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-inter`
@@ -80,6 +80,22 @@ is a preview, or `published.csv` already has a video id for that date. After a r
 video id is written to `published.csv` and `output/<date>/upload.json`.
 GitHub: **Actions → Upload test (private) → Run workflow** builds the sample and uploads it as a
 private `[TEST]` video.
+
+## Automatic build + upload (Phase 5)
+`.github/workflows/render_upload.yml` runs when a `content/queue/*.json` file is pushed to `main`:
+1. `python -m src.run_queue` finds every queued date with no `video_id` in `published.csv`
+   (dates more than 2 days old are skipped, so a backlog never floods the channel).
+2. For each: build the video (`src.pipeline`) → upload (`src.upload`), private with `publishAt`
+   08:00 Asia/Karachi on that date.
+3. The new video ids are committed back to `content/published.csv`.
+
+One failed day doesn't block the others, and re-running is safe (uploaded dates are skipped).
+Retry or test by hand: **Actions → Render & upload → Run workflow** (tick *dry run* to build without
+uploading). GitHub emails you if a run fails. Finished MP4s are kept as run artifacts for 14 days.
+
+```bash
+python -m src.run_queue --list      # what would be processed
+```
 
 ## Tests
 ```bash
