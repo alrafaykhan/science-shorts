@@ -19,23 +19,23 @@ UTC = dt.timezone.utc
 def test_publish_time_is_8am_karachi_on_content_date():
     now = dt.datetime(2026, 11, 8, 12, 0, tzinfo=UTC)          # day before
     t = up.publish_time("2026-11-09", CFG, now)
-    assert t.isoformat() == "2026-11-09T08:00:00+05:00"
-    assert up.rfc3339_utc(t) == "2026-11-09T03:00:00.000Z"
+    assert t.isoformat() == "2026-11-09T06:00:00+05:00"
+    assert up.rfc3339_utc(t) == "2026-11-09T01:00:00.000Z"
 
 
 def test_publish_time_rolls_forward_if_past():
-    now = dt.datetime(2026, 11, 9, 4, 0, tzinfo=UTC)            # 09:00 Karachi, already past 08:00
-    assert up.publish_time("2026-11-09", CFG, now).isoformat() == "2026-11-10T08:00:00+05:00"
+    now = dt.datetime(2026, 11, 9, 4, 0, tzinfo=UTC)            # 09:00 Karachi, already past 06:00
+    assert up.publish_time("2026-11-09", CFG, now).isoformat() == "2026-11-10T06:00:00+05:00"
     now = dt.datetime(2026, 11, 20, 0, 0, tzinfo=UTC)           # stale file, many days late
-    assert up.publish_time("2026-11-09", CFG, now).isoformat() == "2026-11-20T08:00:00+05:00"
+    assert up.publish_time("2026-11-09", CFG, now).isoformat() == "2026-11-20T06:00:00+05:00"
 
 
 def test_body_scheduled():
-    when = dt.datetime(2026, 11, 9, 8, tzinfo=up.ZoneInfo("Asia/Karachi"))
+    when = dt.datetime(2026, 11, 9, 6, tzinfo=up.ZoneInfo("Asia/Karachi"))
     b = up.build_body(SAMPLE, CFG, test=False, publish_at=when)
     assert b["status"] == {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
                            "embeddable": True, "license": "youtube",
-                           "publishAt": "2026-11-09T03:00:00.000Z"}
+                           "publishAt": "2026-11-09T01:00:00.000Z"}
     assert b["snippet"]["categoryId"] == "28"
     assert b["snippet"]["title"] == SAMPLE["title"]
     assert "#shorts" in b["snippet"]["description"] and "https://doi.org/10.1038/40775" in b["snippet"]["description"]

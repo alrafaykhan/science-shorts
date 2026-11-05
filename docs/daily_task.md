@@ -2,7 +2,7 @@
 
 This is what the scheduled Claude task does every day. It writes **one** content file for
 **tomorrow**, commits it to `main`, and GitHub Actions ("Render & upload") turns it into a
-video and schedules it for 08:00 Asia/Karachi. Accuracy is the brand: if in doubt, leave it out.
+video and schedules it for 06:00 Asia/Karachi. Accuracy is the brand: if in doubt, leave it out.
 
 ## 0. Setup
 ```bash

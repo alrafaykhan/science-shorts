@@ -71,7 +71,7 @@ Output in `output/<date>/`: `final.mp4`, `voice.wav`, `captions.ass`, `meta.json
 ## Upload to YouTube (Phase 4)
 One-time setup (Google Cloud app, sign-in, GitHub secrets): **[docs/youtube_setup.md](docs/youtube_setup.md)**.
 ```bash
-python -m src.upload content/queue/2026-11-06.json            # private, publishAt 08:00 Asia/Karachi
+python -m src.upload content/queue/2026-11-06.json            # private, publishAt 06:00 Asia/Karachi
 python -m src.upload content/samples/sample_body_if.json --test   # private test, title "[TEST] …"
 python -m src.upload content/queue/2026-11-06.json --dry-run  # show the request, upload nothing
 ```
@@ -86,7 +86,7 @@ private `[TEST]` video.
 1. `python -m src.run_queue` finds every queued date with no `video_id` in `published.csv`
    (dates more than 2 days old are skipped, so a backlog never floods the channel).
 2. For each: build the video (`src.pipeline`) → upload (`src.upload`), private with `publishAt`
-   08:00 Asia/Karachi on that date.
+   06:00 Asia/Karachi on that date.
 3. The new video ids are committed back to `content/published.csv`.
 
 One failed day doesn't block the others, and re-running is safe (uploaded dates are skipped).

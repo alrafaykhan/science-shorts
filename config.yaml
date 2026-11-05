@@ -81,7 +81,7 @@ audio:
 youtube:
   category_id: "28"
   privacy_status: "private"
-  publish_hour_local: 8
+  publish_hour_local: 6
   made_for_kids: false
 
 paths:

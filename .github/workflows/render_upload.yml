@@ -1,5 +1,5 @@
 # Phase 5: when a new day's content lands in content/queue/ on main, build the Short and
-# upload it to YouTube (private, scheduled for 08:00 Asia/Karachi). The video id is then
+# upload it to YouTube (private, scheduled for 06:00 Asia/Karachi). The video id is then
 # written to content/published.csv and committed back.
 #
 # Also runnable by hand: Actions -> "Render & upload" -> Run workflow (e.g. to retry a
