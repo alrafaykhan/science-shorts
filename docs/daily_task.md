@@ -1,0 +1,79 @@
+# Daily content task — instructions
+
+This is what the scheduled Claude task does every day. It writes **one** content file for
+**tomorrow**, commits it to `main`, and GitHub Actions ("Render & upload") turns it into a
+video and schedules it for 08:00 Asia/Karachi. Accuracy is the brand: if in doubt, leave it out.
+
+## 0. Setup
+```bash
+git fetch origin main && git checkout main && git pull --ff-only origin main
+pip install -q pyyaml jsonschema
+python -m src.next_topic
+```
+`next_topic` prints the output file, the date, the **required series**, and every topic used
+so far. If it says the file already exists, stop: there is nothing to do.
+
+## 1. Pick a topic
+- Must fit the series:
+  - `body_if`: "What happens to your body if…" (e.g. you skip breakfast, you hold your breath)
+  - `myth_fact`: a common myth, clearly labelled as a myth, plus the evidence-based fact
+  - `space_if`: "What if…" about space (e.g. what if you fell into Jupiter)
+  - `nature_if`: "What if…" about Earth/nature (e.g. what if bees disappeared)
+- Must be **new**: not the same as, or a close variant of, any used topic.
+- Must be answerable from strong sources with clear numbers. Avoid topics that are mainly
+  speculation, still debated, or where the honest answer is "nobody knows".
+- No medical advice, nothing dangerous to copy, no diet/supplement claims, nothing graphic.
+
+## 2. Research (non-negotiable rules from CLAUDE.md)
+- **Every factual claim needs ≥ 2 independent sources**: peer-reviewed papers (PubMed / DOI),
+  NASA, ESA, NOAA, USGS, NIH, WHO, CDC, NHS, university pages, standard textbooks.
+  Not allowed: blogs, news sites, content farms, Wikipedia-only, social media, AI summaries.
+- **Open every source you cite** (WebFetch, or the PubMed tools for papers) and find the exact
+  sentence/number. Never cite from memory or from search-result snippets.
+- **Numbers must match the source exactly**, with its caveats ("about", "up to", "on some
+  tests", "in one study of N people"). Don't round in a way that changes meaning.
+- If sources disagree or a claim can't be confirmed in two sources: **drop the claim**.
+  If the topic falls apart: **pick another topic** (back to step 1).
+- After 3 topics that can't be verified, stop **without committing** and report why.
+
+## 3. Write `content/queue/<date>.json`
+Follow the schema in CLAUDE.md exactly (`schemas/content.schema.json`). Rules the validator
+and renderer rely on:
+- `hook`: under 10 words, and the script starts with it.
+- `script`: 65–80 words, plain spoken English, no symbols the voice would misread
+  (write "percent" in the script; "%" is fine on screen).
+- `scenes`: 6–8 scenes, total about 28–32 s (`seconds` each ≤ 10).
+  - Each scene `text` is short (≤ ~40 characters, max 90) and **shares a key word or number
+    with the part of the script it illustrates** (the pipeline uses this to time scenes).
+  - Put sourced numbers in the scene text exactly as in the script ("17–19 hours", "50%").
+  - `visual` describes the animation using concrete words (clock, gauge, bar chart vs,
+    brain, heart, lungs, dna, neurons, thermometer, moon/night, sun, planet/orbit, water).
+  - `myth_fact`: one scene text must start with `MYTH:` and one with `FACT:`.
+- `title`: under 60 characters, curious but true; the video must deliver on it.
+- `description`: 2–3 sentence summary, then a line `Sources:` and a numbered list with full
+  citations **and every source URL**.
+- `hashtags`: include `#shorts` and `#science`, plus 2–4 topic tags.
+- `sources`: one entry per source: `citation`, `url` (https), and `claim` = the exact
+  claim(s) it supports.
+
+## 4. Verify before committing
+1. List every factual claim in the script and scene texts. For each, write which two sources
+   support it and the exact supporting wording. Fix or remove anything that doesn't match.
+2. Only then set `"verified": true`.
+3. Run `python -m src.validate content/queue/<date>.json` and fix every error.
+
+## 5. Log and commit
+1. Append one row to `content/published.csv`: `date,series,topic,title,` (leave `video_id`
+   empty; the upload workflow fills it in). Quote fields that contain commas.
+2. Commit only those two files:
+   ```bash
+   git add content/queue/<date>.json content/published.csv
+   git commit -m "Add <date> <series>: <topic>"
+   git push origin main
+   ```
+   If the push is rejected because `main` moved, `git pull --rebase origin main` and push again.
+3. Do not edit code, workflows, config or secrets. Do not touch other dates' files.
+
+## 6. Report
+End with a short summary: date, series, topic, title, the claims and their sources, and the
+commit. If you stopped without committing, say exactly why.
