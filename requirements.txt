@@ -3,3 +3,8 @@ manim==0.22.1
 PyYAML>=6.0
 jsonschema>=4.20
 pytest>=8.0
+
+# Phase 3 (voice, captions, assembly). System: ffmpeg (with libass), fonts-inter
+requests>=2.31
+edge-tts>=7.0
+faster-whisper>=1.1
