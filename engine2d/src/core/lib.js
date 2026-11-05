@@ -6,10 +6,11 @@ export function setCtx(c) { ctx = c; }
 
 // The style sheet palette. Only these (plus the derived shades) appear on screen.
 export const C = {
-  skin: '#E8B89A', pink: '#E57A8A', red: '#D62839', cyan: '#4FD1E8', yellow: '#FFD43B', bg: '#F4F1EA',
+  skin: '#C98B5F', pink: '#E57A8A', red: '#D62839', cyan: '#4FD1E8', yellow: '#FFD43B', bg: '#F4F1EA',
   // derived shades (darker / lighter tones of the palette, used for flat shading)
-  pinkLight: '#F29AA7', pinkDark: '#C9566E', skinShade: '#D49C7E', navy: '#0E1A2B', xnavy: '#0B2238',
-  hair: '#3B2A20', hairHi: '#5A4030', shirt: '#3A7BD5', shirtShade: '#2F67BE', pants: '#1F2A44', pantsShade: '#18213A',
+  pinkLight: '#F29AA7', pinkDark: '#C9566E', skinShade: '#AA7049', navy: '#0E1A2B', xnavy: '#0B2238',
+  hair: '#2B1E17', hairHi: '#3D2B21', shirt: '#C4603E', shirtShade: '#A34C2F', pants: '#2C3F68', pantsShade: '#22325A',
+  beard: '#2B1E17', glasses: '#2A2A2E', belt: '#5C3B23', buckle: '#C9CCD1', shoe: '#5A3A22', cuff: '#D47652', watch: '#3B3B40', button: '#F1E3D3',
   ink: '#1A1A1E', mouth: '#6B2A2A', gum: '#F7F4EE', gumEdge: '#C9C2B5', white: '#FFFFFF',
   stomachBg: '#B83A55', stomachBgDark: '#A3304A', stomachFold: '#D4637C', floor: '#E4DCCB', sky: '#BFE3F2',
   leaf: '#5BAE6A', pot: '#C8734A', watch: '#1E2A44',
