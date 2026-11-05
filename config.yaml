@@ -1,0 +1,89 @@
+channel:
+  name: "Arkeon Science"
+  handle: "@arkeonscience"
+  timezone: "Asia/Karachi"
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  end_padding: 0.8          # seconds of picture after the narration ends
+  min_total_seconds: 20
+  max_total_seconds: 45
+
+# Brand: keep identical across every video.
+brand:
+  font: "Inter"
+  colors:
+    background: "#0B1020"     # deep navy
+    surface: "#151C33"
+    text: "#F5F7FF"
+    muted: "#8A93B8"
+    primary: "#4FD1C5"        # teal
+    secondary: "#7C83FD"      # indigo
+    accent: "#FFB547"         # amber
+    myth: "#FF5C7A"
+    fact: "#3DDC97"
+  # Visual accents rotate per topic so videos don't look identical.
+  accent_cycle: ["#4FD1C5", "#7C83FD", "#FFB547", "#3DDC97", "#FF8FAB"]
+
+series:
+  body_if:   {label: "WHAT HAPPENS TO YOUR BODY IF…"}
+  myth_fact: {label: "MYTH vs FACT"}
+  space_if:  {label: "WHAT IF… (SPACE)"}
+  nature_if: {label: "WHAT IF… (NATURE)"}
+
+# Mon=0 … Sun=6. Fri–Sun alternate space_if / nature_if.
+schedule:
+  0: [body_if]
+  1: [body_if]
+  2: [body_if]
+  3: [myth_fact]
+  4: [space_if, nature_if]
+  5: [space_if, nature_if]
+  6: [space_if, nature_if]
+
+content:
+  hook_max_words: 9          # "under 10 words"
+  script_min_words: 65
+  script_max_words: 80
+  title_max_chars: 59        # "under 60 chars"
+  min_sources: 2
+  required_hashtags: ["#shorts", "#science"]
+
+voice:
+  # Free Microsoft voice for now. To switch to ElevenLabs later: set provider to
+  # "elevenlabs", fill in elevenlabs_voice_id, and add the ELEVENLABS_API_KEY secret.
+  provider: "edge-tts"
+  fallback_provider: "elevenlabs"   # only used if edge-tts fails and a key is set
+  edge_tts_voice: "en-US-AndrewNeural"   # alternatives: en-US-BrianNeural, en-US-AvaNeural
+  edge_tts_rate: "+8%"
+  elevenlabs_voice_id: "REPLACE_WITH_VOICE_ID"
+  elevenlabs_model: "eleven_multilingual_v2"
+  elevenlabs_settings: {stability: 0.5, similarity_boost: 0.75}
+
+captions:
+  whisper_model: "small.en"  # faster-whisper model, downloaded on first use
+  font_size: 116             # px at 1080x1920
+  margin_v: 340              # px from the bottom; clears the Shorts UI
+  max_words: 3
+  max_chars: 16
+  uppercase: false
+
+audio:
+  music_dir: "assets/music"  # royalty-free tracks; one is picked per video
+  sfx_dir: "assets/sfx"      # files named transition*.mp3/wav play at scene changes
+  voice_lufs: -14
+  music_db_under_voice: -20
+  sfx_volume: 0.35
+
+youtube:
+  category_id: "28"
+  privacy_status: "private"
+  publish_hour_local: 8
+  made_for_kids: false
+
+paths:
+  queue: "content/queue"
+  published_log: "content/published.csv"
+  output: "output"

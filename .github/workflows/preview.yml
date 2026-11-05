@@ -1,0 +1,66 @@
+# Builds a video WITHOUT uploading it, so you can watch/listen before anything goes live.
+# Runs automatically when code or samples change on a preview/** branch, or manually from
+# the Actions tab ("Preview video" -> Run workflow). Download the MP4 from the run's
+# "Artifacts" section at the bottom of the run page.
+name: Preview video
+
+on:
+  workflow_dispatch:
+    inputs:
+      json_path:
+        description: "Content JSON to build"
+        default: "content/samples/sample_body_if.json"
+  push:
+    branches: ["preview/**"]
+    paths: ["src/**", "content/samples/**", "config.yaml", "requirements.txt", ".github/workflows/preview.yml"]
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: System packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-inter
+          fc-list | grep -i "Inter" | head -3
+
+      - name: Python packages
+        run: pip install -r requirements.txt
+
+      - name: Cache Whisper model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-en-v1
+
+      - name: Tests
+        run: python -m pytest -q
+
+      - name: Build video
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python -m src.pipeline "${{ github.event.inputs.json_path || 'content/samples/sample_body_if.json' }}"
+
+      - name: Summary
+        run: |
+          python - <<'PY'
+          import json, glob
+          m = json.load(open(glob.glob("output/*/meta.json")[0]))
+          print(f"voice={m['voice_provider']} timing={m['timing_source']} scenes={m['scene_timing']} duration={m['duration']}s")
+          PY
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preview-video
+          path: |
+            output/*/final.mp4
+            output/*/meta.json
+          retention-days: 14
