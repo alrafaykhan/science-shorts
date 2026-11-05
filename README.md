@@ -120,6 +120,18 @@ fails at render time, the pipeline falls back to the Manim style so the day's vi
 (`meta.json` → `renderer_fallback`).
 **Actions → Preview video** builds the sample in **both** styles for comparison.
 
+## Background music (original, free, claim-safe)
+`src/music.py` generates a new original track for every video in a mood that fits the topic:
+`space` (dreamy pads + bells), `curious` (bright plucks + soft beat), `playful` (bouncy),
+`nature` (marimba), `mystery` (low, tense), `calm` (soft piano). Defaults come from the series
+(`space_if`→space, `body_if`→curious, `myth_fact`→playful, `nature_if`→nature); the content JSON can
+set `"music_mood"`. Each video varies key, tempo and pattern. Because the music is generated, it can't
+trigger YouTube Content ID claims. To use real recordings instead, put royalty-free tracks in
+`assets/music/<mood>/` (e.g. YouTube Audio Library) and they take priority for that mood.
+```bash
+python -m src.music --demo /tmp/moods     # 25 s sample of every mood
+```
+
 ## Tests
 ```bash
 python -m pytest -q

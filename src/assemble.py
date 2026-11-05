@@ -31,11 +31,12 @@ def pick_sfx(cfg: dict, seed: int) -> Path | None:
 
 
 def assemble(video: Path, voice: Path, ass: Path, out: Path, cfg: dict, *, total: float,
-             scene_starts: list[float], seed: int, voice_offset: float = 0.0) -> Path:
+             scene_starts: list[float], seed: int, voice_offset: float = 0.0,
+             music: Path | None = None) -> Path:
     a = cfg["audio"]
     voice_lufs = a.get("voice_lufs", -14)
     music_lufs = voice_lufs + a.get("music_db_under_voice", -20)
-    music = pick_music(cfg, seed)
+    music = music or pick_music(cfg, seed)
     sfx = pick_sfx(cfg, seed)
     if music is None:
         print(f"[assemble] no music in {a['music_dir']}/ — rendering without music", file=sys.stderr)
