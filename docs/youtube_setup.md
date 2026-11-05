@@ -82,6 +82,10 @@ Until approved, the pipeline still uploads every day; you just press "Public" (o
 schedule) in YouTube Studio.
 
 ## Limits & troubleshooting
+- `CERTIFICATE_VERIFY_FAILED ... self-signed certificate` when running get_token.py → you're
+  on a work/school network that inspects HTTPS. Best: switch to a phone hotspot or home Wi-Fi
+  and run it again. Otherwise: `py -m pip install truststore` and run it again (the script then
+  uses Windows' trusted certificates).
 - Quota: 10,000 units/day by default; one upload costs 1,600 → plenty for 1 video/day.
 - `invalid_grant` error → the token expired or was revoked. Make sure the app is
   **In production** (Step 3.4), then repeat Step 5 and update `YT_REFRESH_TOKEN`.
