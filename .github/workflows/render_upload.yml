@@ -1,0 +1,114 @@
+# Phase 5: when a new day's content lands in content/queue/ on main, build the Short and
+# upload it to YouTube (private, scheduled for 08:00 Asia/Karachi). The video id is then
+# written to content/published.csv and committed back.
+#
+# Also runnable by hand: Actions -> "Render & upload" -> Run workflow (e.g. to retry a
+# failed day). Already-uploaded dates are always skipped, so re-running is safe.
+name: Render & upload
+
+on:
+  push:
+    branches: [main]
+    paths: ["content/queue/*.json"]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Build only, don't upload"
+        type: boolean
+        default: false
+
+# Never run two uploads at once (prevents double uploads of the same day).
+concurrency:
+  group: render-upload
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # to commit published.csv
+
+jobs:
+  render-upload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # latest commit, so published.csv is current
+
+      - name: Check secrets
+        if: ${{ !inputs.dry_run }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          missing=""
+          for k in YT_CLIENT_ID YT_CLIENT_SECRET YT_REFRESH_TOKEN; do
+            [ -n "${!k}" ] || missing="$missing $k"
+          done
+          if [ -n "$missing" ]; then
+            echo "::error::Missing GitHub secrets:$missing (see docs/youtube_setup.md)"; exit 1
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: System packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-inter
+
+      - name: Python packages
+        run: pip install -r requirements.txt
+
+      - name: Cache Whisper model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-en-v1
+
+      - name: Pending videos
+        run: python -m src.run_queue --list
+
+      - name: Build and upload
+        id: run
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python -m src.run_queue ${{ inputs.dry_run && '--dry-run' || '' }} | tee run_result.json
+          {
+            echo "## Render & upload"
+            echo '```json'
+            cat run_result.json
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # Runs even if one video failed, so successful uploads are still recorded.
+      - name: Save video ids to published.csv
+        if: ${{ always() && !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/published.csv
+          if git diff --cached --quiet; then echo "nothing to record"; exit 0; fi
+          git commit -m "Record uploaded video ids"
+          for i in 1 2 3 4; do
+            git pull --rebase origin "${{ github.ref_name }}" && git push origin "HEAD:${{ github.ref_name }}" && exit 0
+            sleep $((i * 5))
+          done
+          echo "::error::Could not push published.csv"; exit 1
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: videos-${{ github.run_id }}
+          path: |
+            output/*/final.mp4
+            output/*/meta.json
+            output/*/upload.json
+          if-no-files-found: ignore
+          retention-days: 14
