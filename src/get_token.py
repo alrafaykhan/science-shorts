@@ -28,6 +28,15 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--port", type=int, default=0, help="local port for the sign-in redirect (0 = any)")
     args = ap.parse_args(argv)
 
+    # On work/school networks that inspect HTTPS, Python's own certificate list doesn't
+    # include the organisation's certificate (Windows/macOS do). If the optional
+    # "truststore" package is installed, use the operating system's trusted certificates.
+    try:
+        import truststore
+        truststore.inject_into_ssl()
+    except ImportError:
+        pass
+
     try:
         from google_auth_oauthlib.flow import InstalledAppFlow
     except ImportError:
