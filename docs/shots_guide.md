@@ -50,6 +50,18 @@ Rules:
   **inside the shots file** using `ctx` and the primitives (`rr`, `circle`, `ell`, `line`), in
   the same flat look: flat fills, one darker shade, palette colours only.
 
+## The host character (use him only when needed)
+The channel's host is drawn by `K.man(...)`: warm tan skin, short dark hair, full trimmed beard,
+rectangular glasses, rust button-up shirt with rolled sleeves, belt, jeans, wristwatch.
+**Show him only when the moment is about a person**:
+- the **hook** (asking the question, reacting to it),
+- **"your body" moments** (what you feel or do: yawning, cracking knuckles, x-ray of *your* body),
+- **reactions** (shocked / thinking) and the **ending line** to camera.
+
+**Don't show him** when the scene explains a thing: a joint, an organ close-up, a planet, a clock,
+a gauge, a chart, a myth card. Those scenes show **only that thing**, full size. Typical video: him in
+1–3 of the scenes, never all of them. Never redraw or restyle him in a shots file.
+
 ## Components (`K.`)
 **Backgrounds:** `room()` real-world room · `nightRoom(t)` same room at night with moon ·
 `xray(t)` navy x-ray film with scan line · `insideStomach(t, acid)` stomach interior ·
