@@ -104,6 +104,18 @@ Thu myth_fact, Fri–Sun alternating space_if/nature_if) and all used topics; th
 a new topic (≥ 2 opened, reliable sources per claim), writes `content/queue/<date>.json`,
 validates it, appends to `published.csv`, and pushes to `main`, which starts "Render & upload".
 
+## 2D "x-ray explainer" style (experimental)
+`engine2d/` is a second renderer adapted from the *faceless-shorts* skill's "Inside Out" style: a flat
+cartoon hero, x-ray cutaways, gauges/clocks/charts, bold 1–3 word captions with one yellow word, a cut
+on every scene, soft sound effects. It's used when a shot list sits next to the content file
+(`content/queue/<date>.shots.js`, one shot per scene; example: `content/samples/sample_body_if.shots.js`)
+and `video.renderer` is `auto` (default) or `flat2d`. Needs Node.js 22+ and Chrome.
+```bash
+python -m src.pipeline content/samples/sample_body_if.json --renderer flat2d   # or --renderer manim
+```
+It also writes `output/<date>/review_sheet.jpg` (one frame per second) for checking every shot.
+**Actions → Preview video** builds the sample in **both** styles for comparison.
+
 ## Tests
 ```bash
 python -m pytest -q

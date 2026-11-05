@@ -36,6 +36,18 @@ so far. If it says the file already exists, stop: there is nothing to do.
   If the topic falls apart: **pick another topic** (back to step 1).
 - After 3 topics that can't be verified, stop **without committing** and report why.
 
+## 2b. Story shape (makes people keep watching; accuracy rules still win)
+- **Shape:** hook question → what actually happens (step by step) → the surprising true fact
+  (or, for `myth_fact`, the myth busted) → a twist ("but if you…") → a short last line that
+  loops back to the hook. Every beat must be a sourced fact; never invent drama.
+- **Talk like a person explaining to a friend:** full flowing sentences with connecting words
+  ("well,", "so", "which means", "but"), not a list of caption-like fragments. Read it aloud
+  in your head; if it sounds like captions, rewrite it.
+- **A new picture every 1.5–3.5 s:** one scene per beat, cut at natural pauses (commas,
+  "and", "where"), so the visuals keep moving while the voice flows.
+- **Open on the most interesting moment**, not on background. No "In this video…".
+- **Original writing only:** never copy another creator's script, shots or catchphrases.
+
 ## 3. Write `content/queue/<date>.json`
 Follow the schema in PROJECT.md exactly (`schemas/content.schema.json`). Rules the validator
 and renderer rely on:
