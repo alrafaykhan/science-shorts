@@ -7,6 +7,7 @@ video:
   width: 1080
   height: 1920
   fps: 30
+  renderer: "auto"          # auto = 2D engine when <date>.shots.js exists, else Manim | manim | flat2d
   end_padding: 0.8          # seconds of picture after the narration ends
   min_total_seconds: 20
   max_total_seconds: 45

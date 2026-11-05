@@ -97,6 +97,29 @@ uploading). GitHub emails you if a run fails. Finished MP4s are kept as run arti
 python -m src.run_queue --list      # what would be processed
 ```
 
+## Daily content (Phase 6)
+A scheduled Claude task runs once a day and follows **[docs/daily_task.md](docs/daily_task.md)**:
+`python -m src.next_topic` gives tomorrow's date, the required series (Mon–Wed body_if,
+Thu myth_fact, Fri–Sun alternating space_if/nature_if) and all used topics; the task researches
+a new topic (≥ 2 opened, reliable sources per claim), writes `content/queue/<date>.json`,
+validates it, appends to `published.csv`, and pushes to `main`, which starts "Render & upload".
+
+## 2D "x-ray explainer" style (the channel look)
+`engine2d/` is a second renderer adapted from the *faceless-shorts* skill's "Inside Out" style: a flat
+cartoon hero, x-ray cutaways, gauges/clocks/charts, bold 1–3 word captions with one yellow word, a cut
+on every scene, soft sound effects. It's used when a shot list sits next to the content file
+(`content/queue/<date>.shots.js`, one shot per scene; example: `content/samples/sample_body_if.shots.js`)
+and `video.renderer` is `auto` (default) or `flat2d`. Needs Node.js 22+ and Chrome.
+```bash
+python -m src.pipeline content/samples/sample_body_if.json --renderer flat2d   # or --renderer manim
+```
+It also writes `output/<date>/review_sheet.jpg` (one frame per second) for checking every shot.
+The daily task writes a shot list for every video (**[docs/shots_guide.md](docs/shots_guide.md)**) and
+checks it without a voice: `python -m src.render2d check content/queue/<date>.json`. If a shot list
+fails at render time, the pipeline falls back to the Manim style so the day's video still ships
+(`meta.json` → `renderer_fallback`).
+**Actions → Preview video** builds the sample in **both** styles for comparison.
+
 ## Tests
 ```bash
 python -m pytest -q
