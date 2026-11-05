@@ -56,8 +56,16 @@ class Timing:
 def whisper_words(wav: Path, model_size: str = "small.en") -> list[Word]:
     from faster_whisper import WhisperModel
 
+    import subprocess
+
+    import numpy as np
+
     model = WhisperModel(model_size, device="cpu", compute_type="int8")
-    segments, _ = model.transcribe(str(wav), language="en", word_timestamps=True, vad_filter=False)
+    # decode with ffmpeg ourselves (16 kHz mono float32): avoids PyAV version problems
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    audio = np.frombuffer(raw, dtype=np.float32)
+    segments, _ = model.transcribe(audio, language="en", word_timestamps=True, vad_filter=False)
     out = []
     for seg in segments:
         for w in seg.words or []:

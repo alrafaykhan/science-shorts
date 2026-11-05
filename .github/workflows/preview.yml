@@ -12,7 +12,7 @@ on:
         default: "content/samples/sample_body_if.json"
   push:
     branches: ["claude/**"]
-    paths: ["src/**", "content/samples/**", "config.yaml", "requirements.txt", ".github/workflows/preview.yml"]
+    paths: ["src/**", "engine2d/**", "content/samples/**", "config.yaml", "requirements.txt", ".github/workflows/preview.yml"]
 
 jobs:
   build:
@@ -25,6 +25,10 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
 
       - name: System packages
         run: |
@@ -44,23 +48,28 @@ jobs:
       - name: Tests
         run: python -m pytest -q
 
-      - name: Build video
+      - name: Build video (both styles, to compare)
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: python -m src.pipeline "${{ github.event.inputs.json_path || 'content/samples/sample_body_if.json' }}"
+        run: |
+          J="${{ github.event.inputs.json_path || 'content/samples/sample_body_if.json' }}"
+          python -m src.pipeline "$J" --renderer manim --out preview/manim
+          if [ -f "${J%.json}.shots.js" ]; then python -m src.pipeline "$J" --renderer flat2d --out preview/flat2d; fi
 
       - name: Summary
         run: |
           python - <<'PY'
           import json, glob
-          m = json.load(open(glob.glob("output/*/meta.json")[0]))
-          print(f"voice={m['voice_provider']} timing={m['timing_source']} scenes={m['scene_timing']} duration={m['duration']}s")
+          for f in sorted(glob.glob("preview/*/meta.json")):
+              m = json.load(open(f))
+              print(f"{m['renderer']}: voice={m['voice_provider']} timing={m['timing_source']} scenes={m['scene_timing']} duration={m['duration']}s")
           PY
 
       - uses: actions/upload-artifact@v4
         with:
           name: preview-video
           path: |
-            output/*/final.mp4
-            output/*/meta.json
+            preview/*/final.mp4
+            preview/*/meta.json
+            preview/*/review_sheet.jpg
           retention-days: 14
