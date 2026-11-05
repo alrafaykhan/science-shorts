@@ -1,10 +1,12 @@
 # Arkeon Science — Shorts pipeline
 
-See `CLAUDE.md` for the full spec. Status: **Phase 1 (skeleton + schema validation)** and
-**Phase 2 (local render of a silent test video)** are done.
+See `CLAUDE.md` for the full spec. Status: Phases 1–3 are done (validation, animation, voice + captions + music + final MP4).
+Upload (Phase 4) is next.
 
 ## Setup
-System packages (Ubuntu): `ffmpeg libcairo2-dev libpango1.0-dev pkg-config` and the **Inter** font.
+System packages (Ubuntu): `ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-inter`
+(FFmpeg needs libass for captions; the Ubuntu build has it). Optional: `espeak-ng` for the
+offline test voice.
 No LaTeX needed: all text, numbers included, is drawn with Pango.
 
 ```bash
@@ -40,6 +42,31 @@ graphics show the sourced values. Start a scene's text with `MYTH:` or `FACT:` f
 coloured badge. The lower part of the frame is kept free for captions.
 
 `content/samples/` holds test fixtures; only files in `content/queue/` get published.
+
+## Build the finished video (Phase 3)
+```bash
+export ELEVENLABS_API_KEY=...        # optional; falls back to edge-tts
+python -m src.pipeline content/queue/2026-11-06.json
+python -m src.pipeline content/samples/sample_body_if.json --preview --allow-test-voice  # offline test
+```
+Steps: validate → voice → word timings → scene timing → animation → captions → mix.
+Output in `output/<date>/`: `final.mp4`, `voice.wav`, `captions.ass`, `meta.json`.
+
+- **Voice** (`src/voice.py`): ElevenLabs (`ELEVENLABS_API_KEY` + `voice.elevenlabs_voice_id`
+  in config.yaml) → edge-tts → espeak-ng (offline, robotic, *test only*, needs
+  `--allow-test-voice`; `meta.json` then has `"test_voice": true` so it is never uploaded).
+- **Timing** (`src/captions.py`): faster-whisper word timestamps (model downloads on first
+  run) → timestamps from the voice service → estimate. Captions always show the script's
+  own words, so numbers appear exactly as written ("0.05", not "zero point zero five").
+  `meta.json` → `timing_source` says which one was used.
+- **Scene timing**: each scene starts when the narrator reaches it (matched on the scene's
+  numbers and key words), so put a word from the narration in each scene's `text`. If that
+  fails, the authored `seconds` are scaled to the narration length.
+- **Captions**: 1–3 words at a time, large bold white with the spoken word in the video's
+  accent colour, placed above the Shorts UI.
+- **Music** (`src/assemble.py`): one track from `assets/music/` per video (chosen per topic),
+  looped/trimmed, faded, normalised 20 dB under the voice (voice at -14 LUFS). Files named
+  `assets/sfx/transition*.mp3|wav` play softly at scene changes. Both are optional.
 
 ## Tests
 ```bash

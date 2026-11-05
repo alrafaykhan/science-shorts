@@ -23,6 +23,7 @@ import tempfile
 import textwrap
 from pathlib import Path
 
+from manim import config as manim_config
 from manim import (
     DOWN, LEFT, RIGHT, UP, Circle, FadeIn, FadeOut, Line, RoundedRectangle, Scene, Text,
     VGroup, tempconfig,
@@ -33,14 +34,19 @@ from .validate import validate_data
 from .visuals import PCT_RE, Ctx, GaugeMotif, pick_motif
 
 FRAME_W, FRAME_H = 9.0, 16.0
-VISUAL_Y = 1.6          # centre of the visual area
-TEXT_Y = -3.25          # centre of the on-screen line
+VISUAL_Y = 2.5          # centre of the visual area
+TEXT_Y = -2.2           # centre of the on-screen line (captions sit below it)
 TRANSITION = 0.35       # seconds to clear the previous scene
 INTRO = 0.6             # seconds to bring the new scene in
 
 
 def topic_seed(data: dict) -> int:
     return int(hashlib.sha256(f"{data['date']}|{data['topic']}".encode()).hexdigest()[:8], 16)
+
+
+def accent_for(data: dict, cfg: dict) -> str:
+    cycle = cfg["brand"]["accent_cycle"]
+    return cycle[topic_seed(data) % len(cycle)]
 
 
 def wrap(text: str, width: int = 18) -> str:
@@ -105,7 +111,10 @@ class ShortScene(Scene):
                                    stroke_width=0).set_fill(col, 1)
             bt.move_to(box)
             badge = VGroup(box, bt)
-        body = self.txt(wrap(text), 54)
+        body = self.txt(wrap(text, 24), 54)
+        two_lines = self.txt("Ag\nAg", 54).height
+        if body.height > two_lines * 1.05:   # keep the on-screen line to ~2 lines tall
+            body.scale_to_fit_height(two_lines)
         if body.width > FRAME_W - 1.0:
             body.scale_to_fit_width(FRAME_W - 1.0)
         grp = VGroup(badge, body).arrange(DOWN, buff=0.3) if badge else VGroup(body)
@@ -115,7 +124,7 @@ class ShortScene(Scene):
     def construct(self):
         seed = topic_seed(self.data)
         cycle = self.cfg["brand"]["accent_cycle"]
-        accent = cycle[seed % len(cycle)]
+        accent = accent_for(self.data, self.cfg)
         total = sum(s["seconds"] for s in self.data["scenes"])
 
         chrome = self._chrome(accent)
@@ -142,8 +151,8 @@ class ShortScene(Scene):
                       seed=seed + i * 7919, gauge_max=gauge_max)
             motif = pick_motif(ctx, avoid=prev_name)
             mob = motif.build()
-            if mob.height > 6.4:
-                mob.scale_to_fit_height(6.4)
+            if mob.height > 5.6:
+                mob.scale_to_fit_height(5.6)
             if mob.width > FRAME_W - 1.2:
                 mob.scale_to_fit_width(FRAME_W - 1.2)
             mob.shift(UP * VISUAL_Y - mob.get_center())
@@ -159,7 +168,7 @@ class ShortScene(Scene):
             remaining = max(0.1, target_end - self.renderer.time - 0)
             motif.loop(self, mob, remaining)
             short = target_end - self.renderer.time
-            if short > 1.0 / self.camera.frame_rate:
+            if short > 1.0 / manim_config.frame_rate:
                 self.wait(short)
 
             self.timeline.append({"index": i, "start": round(t_cursor, 3), "end": round(t_cursor + dur, 3),
@@ -170,14 +179,19 @@ class ShortScene(Scene):
 
 def render(json_path: str | Path, *, preview: bool = False, out_dir: str | Path | None = None,
            skip_validation: bool = False) -> Path:
-    cfg = load_config()
+    """Render a JSON file using the scene durations written in it."""
     json_path = Path(json_path)
     data = json.loads(json_path.read_text(encoding="utf-8"))
     if not skip_validation:
         rep = validate_data(data, path=str(json_path), queue_file=False)
         if not rep.ok:
             raise SystemExit("Refusing to render invalid content:\n  " + "\n  ".join(rep.errors))
+    return render_data(data, preview=preview, out_dir=out_dir)
 
+
+def render_data(data: dict, *, preview: bool = False, out_dir: str | Path | None = None) -> Path:
+    """Render already-validated content (the pipeline passes narration-timed durations)."""
+    cfg = load_config()
     v = cfg["video"]
     w, h, fps = (540, 960, 15) if preview else (v["width"], v["height"], v["fps"])
     out_dir = Path(out_dir or ROOT / cfg["paths"]["output"] / data["date"])

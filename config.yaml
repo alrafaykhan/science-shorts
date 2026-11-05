@@ -7,6 +7,7 @@ video:
   width: 1080
   height: 1920
   fps: 30
+  end_padding: 0.8          # seconds of picture after the narration ends
   min_total_seconds: 20
   max_total_seconds: 45
 
@@ -53,13 +54,26 @@ content:
 voice:
   provider: "elevenlabs"
   elevenlabs_voice_id: "REPLACE_WITH_VOICE_ID"
+  elevenlabs_model: "eleven_multilingual_v2"
+  elevenlabs_settings: {stability: 0.5, similarity_boost: 0.75}
   fallback_provider: "edge-tts"
   edge_tts_voice: "en-US-GuyNeural"
+  edge_tts_rate: "+5%"
+
+captions:
+  whisper_model: "small.en"  # faster-whisper model, downloaded on first use
+  font_size: 116             # px at 1080x1920
+  margin_v: 340              # px from the bottom; clears the Shorts UI
+  max_words: 3
+  max_chars: 16
+  uppercase: false
 
 audio:
-  music_dir: "assets/music"
-  sfx_dir: "assets/sfx"
+  music_dir: "assets/music"  # royalty-free tracks; one is picked per video
+  sfx_dir: "assets/sfx"      # files named transition*.mp3/wav play at scene changes
+  voice_lufs: -14
   music_db_under_voice: -20
+  sfx_volume: 0.35
 
 youtube:
   category_id: "28"

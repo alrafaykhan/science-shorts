@@ -10,7 +10,7 @@
     {"text": "After 17–19 hours awake…", "visual": "clock hand sweeping around to 17-19 hours", "seconds": 4},
     {"text": "Some tests: as bad as 0.05% blood alcohol", "visual": "gauge meter needle rising to 0.05 percent blood alcohol", "seconds": 5},
     {"text": "Some responses up to 50% slower", "visual": "bar chart comparing rested vs sleep-deprived response time", "seconds": 5},
-    {"text": "~24 hours: about 0.1% blood alcohol", "visual": "gauge meter needle climbing higher to 0.1 percent", "seconds": 5},
+    {"text": "A full day awake: about 0.1% blood alcohol", "visual": "gauge meter needle climbing higher to 0.1 percent", "seconds": 5},
     {"text": "Your brain needs sleep", "visual": "sleeping moon and stars with drifting zzz", "seconds": 4}
   ],
   "title": "What 24 Hours Without Sleep Does to Your Brain",
