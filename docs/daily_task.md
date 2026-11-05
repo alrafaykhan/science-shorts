@@ -7,9 +7,10 @@ video and schedules it for 08:00 Asia/Karachi. Accuracy is the brand: if in doub
 ## 0. Setup
 ```bash
 git fetch origin main && git checkout main && git pull --ff-only origin main
-pip install -q pyyaml jsonschema
+pip install -q pyyaml jsonschema numpy
 python -m src.next_topic
 ```
+The shot-list check also needs Node.js 22+ and Chrome/Chromium (`CHROME=/path` if not found).
 `next_topic` prints the output file, the date, the **required series**, and every topic used
 so far. If it says the file already exists, stop: there is nothing to do.
 
@@ -68,6 +69,13 @@ and renderer rely on:
 - `sources`: one entry per source: `citation`, `url` (https), and `claim` = the exact
   claim(s) it supports.
 
+## 3b. Write the 2D shot list `content/queue/<date>.shots.js`
+Follow **docs/shots_guide.md**: one shot per scene, drawn with the engine components, every number
+exactly as sourced, nothing important in the caption zone. Then run
+`python -m src.render2d check content/queue/<date>.json`, open the review sheet and look at every
+frame; fix until it passes. (If it truly can't pass, delete the shot list and mention it in the
+report: the video will use the plain style.)
+
 ## 4. Verify before committing
 1. List every factual claim in the script and scene texts. For each, write which two sources
    support it and the exact supporting wording. Fix or remove anything that doesn't match.
@@ -77,9 +85,9 @@ and renderer rely on:
 ## 5. Log and commit
 1. Append one row to `content/published.csv`: `date,series,topic,title,` (leave `video_id`
    empty; the upload workflow fills it in). Quote fields that contain commas.
-2. Commit only those two files:
+2. Commit only these files:
    ```bash
-   git add content/queue/<date>.json content/published.csv
+   git add content/queue/<date>.json content/queue/<date>.shots.js content/published.csv
    git commit -m "Add <date> <series>: <topic>"
    git push origin main
    ```

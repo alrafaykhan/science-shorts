@@ -51,3 +51,32 @@ def test_sample_has_shot_list_for_every_scene():
     data = json.loads(SAMPLE.read_text())
     js = shots_path_for(SAMPLE).read_text()
     assert js.count("add({") == len(data["scenes"])
+
+
+def test_broken_shot_list_falls_back_to_manim(tmp_path, monkeypatch):
+    """auto mode: a failing 2D render must not lose the day's video."""
+    import src.pipeline as pl
+    import src.render2d as r2
+    from src.voice import VoiceResult
+
+    data = json.loads(SAMPLE.read_text())
+    j = tmp_path / "2026-11-09.json"
+    j.write_text(json.dumps(data))
+    (tmp_path / "2026-11-09.shots.js").write_text("this is not javascript")
+    wav = tmp_path / "v.wav"
+    wav.write_bytes(b"")
+    words = estimate_words(data["script"].split(), 0, 26)
+    monkeypatch.setattr(pl, "synthesize", lambda *a, **k: VoiceResult(wav, "edge-tts", 26.0, words))
+    monkeypatch.setattr(pl, "word_timings", lambda *a, **k: type("T", (), {"words": words, "source": "tts"})())
+
+    def boom(*a, **k):
+        raise r2.Render2DError("2D shot check failed")
+    monkeypatch.setattr(r2, "render2d", boom)
+    monkeypatch.setattr(pl, "render_data", lambda *a, **k: tmp_path / "silent.mp4")
+    monkeypatch.setattr(pl, "write_ass", lambda *a, **k: tmp_path / "c.ass")
+    import src.assemble as asm
+    monkeypatch.setattr(asm, "assemble", lambda *a, **k: tmp_path / "out" / "final.mp4")
+
+    pl.run(j, out_dir=tmp_path / "out")
+    meta = json.loads((tmp_path / "out" / "meta.json").read_text())
+    assert meta["renderer"] == "manim" and "2D shot check failed" in meta["renderer_fallback"]

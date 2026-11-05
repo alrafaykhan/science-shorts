@@ -27,11 +27,11 @@ function draw(t) {
   // fade from / to black on the first and last 0.25 s
   const fade = Math.min(clamp(t / 0.25), clamp((T.dur - t) / 0.35));
   if (fade < 1) { ctx.fillStyle = '#000'; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
-  // Arkeon Science brand tag (same on every video)
-  ctx.save(); ctx.font = '900 40px Inter'; ctx.letterSpacing = '4px'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  const bw = ctx.measureText('ARKEON SCIENCE').width + 70;
-  ctx.globalAlpha = 0.88; ctx.beginPath(); ctx.roundRect(540 - bw / 2, 70, bw, 72, 36); ctx.fillStyle = '#1A1A1E'; ctx.fill();
-  ctx.globalAlpha = 1; ctx.fillStyle = '#FFFFFF'; ctx.fillText('ARKEON SCIENCE', 540, 108); ctx.letterSpacing = '0px'; ctx.restore();
+  // Arkeon Science brand tag (same on every video): small, bottom-left, above YouTube's Shorts overlay
+  ctx.save(); ctx.font = '900 30px Inter'; ctx.letterSpacing = '3px'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+  const bw = ctx.measureText('ARKEON SCIENCE').width + 48;
+  ctx.globalAlpha = 0.7; ctx.beginPath(); ctx.roundRect(48, 1556, bw, 54, 27); ctx.fillStyle = '#1A1A1E'; ctx.fill();
+  ctx.globalAlpha = 0.95; ctx.fillStyle = '#FFFFFF'; ctx.fillText('ARKEON SCIENCE', 72, 1584); ctx.letterSpacing = '0px'; ctx.restore();
   drawCaption(t);
 }
 
