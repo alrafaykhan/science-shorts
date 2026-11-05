@@ -1,0 +1,59 @@
+# Phase 4 check: build the sample video and upload it to YouTube as a PRIVATE test
+# (title starts with [TEST], no schedule, nothing public). Run it from the Actions tab:
+# "Upload test (private)" -> Run workflow. Needs secrets YT_CLIENT_ID, YT_CLIENT_SECRET,
+# YT_REFRESH_TOKEN (see docs/youtube_setup.md). Delete the test video in YouTube Studio after.
+name: Upload test (private)
+
+on:
+  workflow_dispatch:
+    inputs:
+      json_path:
+        description: "Content JSON to build and upload as a private test"
+        default: "content/samples/sample_body_if.json"
+
+jobs:
+  upload-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: System packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-inter
+
+      - name: Python packages
+        run: pip install -r requirements.txt
+
+      - name: Cache Whisper model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-en-v1
+
+      - name: Build video
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python -m src.pipeline "${{ github.event.inputs.json_path }}"
+
+      - name: Upload to YouTube (private test)
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m src.upload "${{ github.event.inputs.json_path }}" --test
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: upload-test
+          path: |
+            output/*/final.mp4
+            output/*/meta.json
+            output/*/upload_test.json
+          retention-days: 7
