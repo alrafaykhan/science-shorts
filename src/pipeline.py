@@ -75,13 +75,21 @@ def run(json_path: str | Path, *, preview: bool = False, allow_test_voice: bool 
     which = choose_renderer(json_path, cfg, renderer)
     print(f"[pipeline] renderer: {which}", file=sys.stderr)
 
+    fallback_reason = None
     if which == "flat2d":
         # 4-6. 2D engine draws picture + its own captions; mixes voice, music and sound cues
         from .assemble import pick_music
         from .render2d import render2d, shots_path_for
-        final = render2d(timed, shots_path_for(json_path), timing.words, durs, total, voice.path,
-                         out_dir / f"final{suffix}.mp4", music=pick_music(cfg, topic_seed(data)), preview=preview)
-    else:
+        try:
+            final = render2d(timed, shots_path_for(json_path), timing.words, durs, total, voice.path,
+                             out_dir / f"final{suffix}.mp4", music=pick_music(cfg, topic_seed(data)), preview=preview)
+        except Exception as e:  # a broken shot list must never cost a day's video
+            if renderer == "flat2d":
+                raise
+            fallback_reason = f"{type(e).__name__}: {str(e)[:500]}"
+            print(f"[pipeline] WARNING: 2D render failed, falling back to manim\n{fallback_reason}", file=sys.stderr)
+            which = "manim"
+    if which == "manim":
         # 4. animation
         silent = render_data(timed, preview=preview, out_dir=out_dir)
         # 5. captions
@@ -96,6 +104,7 @@ def run(json_path: str | Path, *, preview: bool = False, allow_test_voice: bool 
         "date": data["date"], "title": data["title"], "final": final.name, "preview": preview,
         "duration": total, "voice_provider": voice.provider, "test_voice": voice.is_test_voice,
         "timing_source": timing.source, "scene_timing": mode, "renderer": which,
+        "renderer_fallback": fallback_reason,
         "scene_starts": [round(s, 3) for s in starts],
         "words": [{"word": w.word, "start": round(w.start, 3), "end": round(w.end, 3)} for w in timing.words],
     }

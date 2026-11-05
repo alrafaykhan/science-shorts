@@ -77,8 +77,8 @@ export function buildShots() {
         fillAll(C.bg);
         K.pill('RESPONSE TIME', 540, 220, 52, C.ink, C.white, eob(seg(lt, 0.1, 0.4)));
         K.bars(540, 1080, 1, [1, 1.5], ['RESTED', 'NO SLEEP'], eo(seg(lt, 0.3, 1.3)));
-        bigText('+50%', 715, 400, 120, C.yellow, -0.08, eob(seg(lt, 1.3, 1.55)));
-        K.pill('UP TO', 715, 315, 40, C.red, C.white, eob(seg(lt, 1.5, 1.75)));
+        bigText('+50%', 760, 395, 120, C.yellow, -0.08, eob(seg(lt, 1.3, 1.55)));
+        K.pill('UP TO', 490, 395, 40, C.red, C.white, eob(seg(lt, 1.5, 1.75)));
       } });
     cue(st, 'whoosh'); cue(st + 1.0, 'thud'); cue(st + 1.35, 'pop');
   }

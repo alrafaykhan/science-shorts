@@ -156,3 +156,71 @@ def render2d(data: dict, shots_file: Path, words: list[Word], durations: list[fl
           "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(out_mp4.resolve())],
          proj, env, "loudness normalisation")
     return out_mp4
+
+
+def check(json_path: str | Path, out_dir: str | Path | None = None) -> Path:
+    """Fast check of a shot list WITHOUT voice: estimated timing, engine check, contact sheet.
+    Prints the sheet path; look at every frame before committing."""
+    from .captions import estimate_words, scene_durations
+    from .config import load_config
+
+    json_path = Path(json_path).resolve()
+    data = json.loads(json_path.read_text(encoding="utf-8"))
+    shots = shots_path_for(json_path)
+    if not shots.exists():
+        raise Render2DError(f"shot list not found: {shots}")
+    chrome = find_chrome()
+    if not chrome or not shutil.which("node"):
+        raise Render2DError("check needs Node.js 22+ and Chrome/Chromium")
+    cfg = load_config()
+    out_dir = Path(out_dir or ROOT / cfg["paths"]["output"] / data["date"] / "check")
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    tokens = data["script"].split()
+    speech = len(tokens) / 2.6                       # ~2.6 words/s narration
+    words = estimate_words(tokens, 0.0, speech)
+    total = round(speech + cfg["video"].get("end_padding", 0.8), 3)
+    durs, mode = scene_durations(data["scenes"], words, total)
+
+    proj = out_dir / "engine2d_build"
+    if proj.exists():
+        shutil.rmtree(proj)
+    shutil.copytree(ENGINE, proj, ignore=shutil.ignore_patterns("README.md"))
+    shutil.copy(shots, proj / "src" / "shots.js")
+    (proj / "data").mkdir(exist_ok=True)
+    lines, wj = build_timing(data["scenes"], durs, words, total)
+    line_of = {id(w): j["line"] for w, j in zip(words, wj)}
+    (proj / "script.json").write_text(json.dumps({"title": data["title"], "music": "none", "lines": [
+        {"text": ln["text"], "caps": caps_for([w for w in words if line_of[id(w)] == ln["i"]])} for ln in lines]}),
+        encoding="utf-8")
+    (proj / "data" / "lines.json").write_text(json.dumps({"duration": total, "lines": lines}), encoding="utf-8")
+    (proj / "data" / "words.json").write_text(json.dumps(wj), encoding="utf-8")
+    env = dict(os.environ, CHROME=chrome)
+    out = _run(["node", "tools/capture.mjs", "check"], proj, env, "2D shot check")
+    print(out)
+    if "CHECK OK" not in out:
+        raise Render2DError("2D shot check failed (see errors above)")
+    sheet = out_dir / "review_sheet.jpg"
+    _run(["node", "tools/capture.mjs", "sheet", str(sheet.resolve()), "0.75", "8"], proj, env, "2D review sheet")
+    print(f"scene timing ({mode}): " + ", ".join(f"{d:.1f}s" for d in durs))
+    print(f"CHECK OK. Now LOOK at every frame of: {sheet}")
+    return sheet
+
+
+def main(argv: list[str] | None = None) -> int:
+    import argparse
+    ap = argparse.ArgumentParser(description="Check a 2D shot list without voice (estimated timing).")
+    ap.add_argument("command", choices=["check"])
+    ap.add_argument("json_path")
+    ap.add_argument("--out")
+    a = ap.parse_args(argv)
+    try:
+        check(a.json_path, a.out)
+    except Render2DError as e:
+        print(f"FAILED: {e}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
