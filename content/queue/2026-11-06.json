@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-06",
+  "series": "space_if",
+  "topic": "What if a day lasted longer than a year? (Venus's slow, backward spin)",
+  "hook": "What if one day lasted longer than a year?",
+  "script": "What if one day lasted longer than a year? On Venus, it does. Venus spins so slowly that one turn on its axis takes about 243 Earth days, but one trip around the Sun takes only about 225 Earth days. And it spins backward compared to Earth, so the Sun rises in the west. Here's the twist: from one sunrise to the next takes about 117 Earth days. So on Venus, a single spin outlasts a whole year.",
+  "scenes": [
+    {"text": "A day longer than a year?", "visual": "24-hour clock and a calendar in space with stars", "seconds": 3},
+    {"text": "On Venus, it does", "visual": "Venus planet zooms in against a starry night sky", "seconds": 2.5},
+    {"text": "One turn: about 243 Earth days", "visual": "Venus planet slowly turning on its axis, counter climbing to 243 days", "seconds": 5},
+    {"text": "A trip around the Sun: about 225", "visual": "Venus planet moving along its orbit around the sun, counter to 225 days", "seconds": 4.5},
+    {"text": "It spins backward", "visual": "Earth and Venus side by side with arrows spinning in opposite directions", "seconds": 3.5},
+    {"text": "The Sun rises in the west", "visual": "sun rising over the horizon on the west side with a compass label", "seconds": 3.5},
+    {"text": "Sunrise to sunrise: about 117 Earth days", "visual": "sun arcing across the Venus sky from sunrise to the next sunrise, counter to 117 days", "seconds": 5},
+    {"text": "A single spin outlasts a whole year", "visual": "bar chart comparing one spin 243 days vs one year 225 days", "seconds": 3.5}
+  ],
+  "title": "The Planet Where a Day Is Longer Than a Year",
+  "description": "Venus takes about 243 Earth days to turn once on its axis but only about 225 Earth days to orbit the Sun. It also spins backward, so the Sun rises in the west, and one sunrise-to-sunrise day lasts about 117 Earth days.\n\nSources:\n1. NASA Science. Venus: Facts. https://science.nasa.gov/venus/venus-facts/\n2. Williams DR. Venus Fact Sheet. NASA Goddard Space Flight Center, NSSDCA. https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\n3. Royal Belgian Institute for Space Aeronomy (BIRA-IASB). Venus, backwards rotation and orbital period. https://bira-iasb.be/en/encyclopedia/venus-backwards-rotation-and-orbital-period",
+  "hashtags": ["#shorts", "#science", "#venus", "#space", "#astronomy"],
+  "sources": [
+    {
+      "citation": "NASA Science, Venus: Facts",
+      "url": "https://science.nasa.gov/venus/venus-facts/",
+      "claim": "Venus rotates very slowly; a day on Venus would be 243 Earth days long; a year (one trip around the Sun) takes only 225 Earth days; the Sun would rise in the west and set in the east because Venus spins backward compared to Earth"
+    },
+    {
+      "citation": "Williams DR, Venus Fact Sheet, NASA Goddard Space Flight Center (NSSDCA)",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+      "claim": "Sidereal rotation period -5832.6 hours (about 243 Earth days, negative = retrograde); sidereal orbit period 224.701 days; length of day 2802.0 hours (about 117 Earth days, sunrise to sunrise)"
+    },
+    {
+      "citation": "Royal Belgian Institute for Space Aeronomy (BIRA-IASB), Venus, backwards rotation and orbital period",
+      "url": "https://bira-iasb.be/en/encyclopedia/venus-backwards-rotation-and-orbital-period",
+      "claim": "Venus turns once in 243.0185 Earth days; one orbit takes 224.70096 Earth days; it rotates clockwise viewed from the north pole (retrograde) and the Sun rises in the west; the solar day is 116 and 3/4 Earth days"
+    }
+  ],
+  "verified": true
+}
