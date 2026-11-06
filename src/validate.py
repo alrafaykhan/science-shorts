@@ -114,7 +114,8 @@ def validate_data(data: dict, *, path: str = "<data>", queue_file: bool = True,
         rep.errors.append(f"hook: {hw} words, must be under 10")
     sw = word_count(data["script"])
     if not rules["script_min_words"] <= sw <= rules["script_max_words"]:
-        rep.errors.append(
+        # an error for queue files; only a warning for samples, which predate the 85-100 word rule
+        (rep.errors if queue_file else rep.warnings).append(
             f"script: {sw} words, must be {rules['script_min_words']}-{rules['script_max_words']}")
     if len(data["title"]) > rules["title_max_chars"]:
         rep.errors.append(f"title: {len(data['title'])} chars, must be under 60")
