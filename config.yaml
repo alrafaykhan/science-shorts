@@ -9,6 +9,7 @@ video:
   fps: 30
   renderer: "auto"          # auto = 2D engine when <date>.shots.js exists, else Manim | manim | flat2d
   end_padding: 0.8          # seconds of picture after the narration ends
+  end_card: 2.0             # 2D style: closing card after that ("FOLLOW FOR DAILY SCIENCE"); 0 = off
   min_total_seconds: 20
   max_total_seconds: 45
 
@@ -85,6 +86,14 @@ youtube:
   # Three videos a day. Slot 1 = content/queue/YYYY-MM-DD.json, slot 2 = YYYY-MM-DD-2.json,
   # slot 3 = YYYY-MM-DD-3.json. Each goes public at its hour (Asia/Karachi) on its date.
   publish_slots: [6, 10, 17]
+  # Each upload is added to its series playlist (created on first use, public). Needs a
+  # refresh token with the full "youtube" scope (src/get_token.py); without it the upload
+  # still works and the playlist step is skipped with a warning.
+  playlists:
+    body_if: "What Happens to Your Body If…"
+    myth_fact: "Myth vs Fact"
+    space_if: "What If… Space"
+    nature_if: "What If… Nature"
   made_for_kids: false
 
 paths:

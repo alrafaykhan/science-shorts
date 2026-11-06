@@ -57,7 +57,7 @@ def run(json_path: str | Path, *, preview: bool = False, allow_test_voice: bool 
     # 2. word timings (Whisper -> TTS timings -> estimate), aligned to the script text
     timing = word_timings(voice.path, data["script"], voice.duration, voice.words,
                           cfg.get("captions", {}).get("whisper_model", "small.en"))
-    total = round(voice.duration + cfg["video"].get("end_padding", 0.8), 3)
+    total = round(voice.duration + cfg["video"].get("end_padding", 0.8) + cfg["video"].get("end_card", 0), 3)
     v = cfg["video"]
     if not v["min_total_seconds"] <= total <= v["max_total_seconds"]:
         print(f"[pipeline] warning: narration makes the video {total:.1f}s long", file=sys.stderr)
