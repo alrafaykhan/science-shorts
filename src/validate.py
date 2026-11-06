@@ -20,7 +20,7 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator
 
-from .config import ROOT, content_key, load_config
+from .config import ROOT, content_key, load_config, slot_of
 
 SCHEMA_PATH = ROOT / "schemas" / "content.schema.json"
 
@@ -104,7 +104,7 @@ def validate_data(data: dict, *, path: str = "<data>", queue_file: bool = True,
 
     # 3. Series vs weekly schedule
     allowed = cfg["schedule"][date.weekday()]
-    if data["series"] not in allowed:
+    if data["series"] not in allowed and slot_of(key) == 1:  # slots 2/3 mix the other series
         rep.warnings.append(
             f"series: {data['series']} is off-schedule for {date:%A} (expected {' or '.join(allowed)})")
 
