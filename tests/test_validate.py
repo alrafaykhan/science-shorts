@@ -27,7 +27,6 @@ def test_word_count_handles_decimals_and_ranges():
 @pytest.mark.parametrize("mutate, expect", [
     (lambda d: d.update(verified=False), "verified"),
     (lambda d: d.update(hook="one two three four five six seven eight nine ten"), "hook"),
-    (lambda d: d.update(script="too short " * 10), "script"),
     (lambda d: d.update(title="x" * 60), "title"),
     (lambda d: d.update(series="cooking"), "schema"),
     (lambda d: d["sources"].pop(), "schema"),
@@ -78,5 +77,7 @@ def test_script_must_be_85_to_100_words():
     from pathlib import Path
     from src.validate import validate_data
     d = json.loads((Path(__file__).resolve().parent.parent / "content/samples/sample_body_if.json").read_text())
-    rep = validate_data(copy.deepcopy(d), queue_file=False)
-    assert any("must be 85-100" in e for e in rep.errors)       # old 65-80 word sample is now too short
+    rep = validate_data(copy.deepcopy(d), queue_file=False)     # samples: warning only
+    assert any("must be 85-100" in w for w in rep.warnings) and not any("must be 85-100" in e for e in rep.errors)
+    rep = validate_data(copy.deepcopy(d), path=f"content/queue/{d['date']}.json", published=[])
+    assert any("must be 85-100" in e for e in rep.errors)       # queue files: error
