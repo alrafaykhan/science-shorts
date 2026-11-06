@@ -82,6 +82,9 @@ youtube:
   category_id: "28"
   privacy_status: "private"
   publish_hour_local: 6
+  # Three videos a day. Slot 1 = content/queue/YYYY-MM-DD.json, slot 2 = YYYY-MM-DD-2.json,
+  # slot 3 = YYYY-MM-DD-3.json. Each goes public at its hour (Asia/Karachi) on its date.
+  publish_slots: [6, 10, 17]
   made_for_kids: false
 
 paths:

@@ -40,4 +40,23 @@ def test_lists_used_topics_and_existing_file(tmp_path):
     (tmp_path / "content/queue/2026-11-07.json").write_text("{}")
     p = nt.plan(CFG, now=dt.datetime(2026, 11, 6, 6, 0, tzinfo=UTC), root=tmp_path)
     assert p["used_topics"][0]["topic"] == "Sleep loss"
+    # slot 1 exists -> next is slot 2 (10:00)
+    assert p["already_exists"] is False and p["slot"] == 2
+    assert p["output"] == "content/queue/2026-11-07-2.json" and p["publish_local"] == "10:00"
+    (tmp_path / "content/queue/2026-11-07-2.json").write_text("{}")
+    (tmp_path / "content/queue/2026-11-07-3.json").write_text("{}")
+    p = nt.plan(CFG, now=dt.datetime(2026, 11, 6, 6, 0, tzinfo=UTC), root=tmp_path)
     assert p["already_exists"] is True
+
+
+def test_three_slots_mix_series():
+    log = [{"date": "2026-11-08", "series": "space_if"}]
+    mon = dt.date(2026, 11, 9)
+    assert [nt.slot_series(mon, s, log, CFG) for s in (1, 2, 3)] == ["body_if", "myth_fact", "nature_if"]
+    thu = dt.date(2026, 11, 12)
+    assert [nt.slot_series(thu, s, log, CFG) for s in (1, 2, 3)] == ["myth_fact", "body_if", "nature_if"]
+    fri = dt.date(2026, 11, 13)
+    assert [nt.slot_series(fri, s, log, CFG) for s in (1, 2, 3)] == ["nature_if", "myth_fact", "body_if"]
+    # slot 3 alternates with what was used earlier, including yesterday's slot 3
+    log.append({"date": "2026-11-09-3", "series": "nature_if"})
+    assert nt.slot_series(dt.date(2026, 11, 10), 3, log, CFG) == "space_if"
