@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 from .captions import scene_durations, word_timings, write_ass
-from .config import ROOT, load_config
+from .config import ROOT, content_key, load_config
 from .render import accent_for, render_data, topic_seed
 from .validate import validate_data
 from .voice import synthesize
@@ -47,7 +47,7 @@ def run(json_path: str | Path, *, preview: bool = False, allow_test_voice: bool 
     if not rep.ok:
         raise SystemExit("Content failed validation:\n  " + "\n  ".join(rep.errors))
 
-    out_dir = Path(out_dir or ROOT / cfg["paths"]["output"] / data["date"])
+    out_dir = Path(out_dir or ROOT / cfg["paths"]["output"] / content_key(json_path, data))
     out_dir.mkdir(parents=True, exist_ok=True)
     suffix = "_preview" if preview else ""
 
@@ -103,7 +103,7 @@ def run(json_path: str | Path, *, preview: bool = False, allow_test_voice: bool 
 
     meta = {
         "source_json": str(json_path.relative_to(ROOT)) if json_path.is_relative_to(ROOT) else str(json_path),
-        "date": data["date"], "title": data["title"], "final": final.name, "preview": preview,
+        "date": data["date"], "key": content_key(json_path, data), "title": data["title"], "final": final.name, "preview": preview,
         "duration": total, "voice_provider": voice.provider, "test_voice": voice.is_test_voice,
         "timing_source": timing.source, "scene_timing": mode, "renderer": which,
         "renderer_fallback": fallback_reason, "music": music.name, "music_mood": mood_for(data),

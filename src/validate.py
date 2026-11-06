@@ -20,7 +20,7 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator
 
-from .config import ROOT, load_config
+from .config import ROOT, content_key, load_config
 
 SCHEMA_PATH = ROOT / "schemas" / "content.schema.json"
 
@@ -97,8 +97,10 @@ def validate_data(data: dict, *, path: str = "<data>", queue_file: bool = True,
     except ValueError:
         rep.errors.append(f"date: not a real date: {data['date']}")
         return rep
-    if queue_file and Path(path).stem != data["date"]:
-        rep.errors.append(f"date: filename {Path(path).name} does not match date {data['date']}")
+    key = content_key(path, data) if queue_file else data["date"]
+    if queue_file and key != Path(path).stem:
+        rep.errors.append(f"date: filename {Path(path).name} does not match date {data['date']} "
+                          f"(use {data['date']}.json, or {data['date']}-<name>.json for an extra video)")
 
     # 3. Series vs weekly schedule
     allowed = cfg["schedule"][date.weekday()]
@@ -175,7 +177,7 @@ def validate_data(data: dict, *, path: str = "<data>", queue_file: bool = True,
         published = load_published() if published is None else published
         t = _norm_topic(data["topic"])
         for row in published:
-            if _norm_topic(row.get("topic", "")) == t and row.get("date") != data["date"]:
+            if _norm_topic(row.get("topic", "")) == t and row.get("date") != key:
                 rep.errors.append(f"topic: already published on {row.get('date')}: {row.get('topic')}")
     return rep
 
