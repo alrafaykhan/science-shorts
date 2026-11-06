@@ -46,8 +46,8 @@ schedule:
 
 content:
   hook_max_words: 9          # "under 10 words"
-  script_min_words: 65
-  script_max_words: 80
+  script_min_words: 85      # ~30–35 s with the current voice (about 3 words/s)
+  script_max_words: 100
   title_max_chars: 59        # "under 60 chars"
   min_sources: 2
   required_hashtags: ["#shorts", "#science"]
