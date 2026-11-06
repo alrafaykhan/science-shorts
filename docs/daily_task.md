@@ -1,8 +1,12 @@
 # Daily content task — instructions
 
-This is what the scheduled Claude task does every day. It writes **one** content file for
-**tomorrow**, commits it to `main`, and GitHub Actions ("Render & upload") turns it into a
-video and schedules it for 06:00 Asia/Karachi. Accuracy is the brand: if in doubt, leave it out.
+The channel posts **three videos a day**: 06:00, 10:00 and 17:00 Asia/Karachi. The scheduled
+task runs three times a day; **each run makes ONE video**: the first of tomorrow's three slots
+that has no file yet (`next_topic` tells you which). It commits it to `main`, and GitHub Actions
+("Render & upload") turns it into a video and schedules it for that slot's time.
+Slot files: `<date>.json` (06:00), `<date>-2.json` (10:00), `<date>-3.json` (17:00).
+Below, `<file>` means the output path `next_topic` printed, without `.json`
+(e.g. `content/queue/2026-11-07-2`). Accuracy is the brand: if in doubt, leave it out.
 
 ## 0. Setup
 ```bash
@@ -11,8 +15,10 @@ pip install -q pyyaml jsonschema numpy
 python -m src.next_topic
 ```
 The shot-list check also needs Node.js 22+ and Chrome/Chromium (`CHROME=/path` if not found).
-`next_topic` prints the output file, the date, the **required series**, and every topic used
-so far. If it says the file already exists, stop: there is nothing to do.
+`next_topic` prints the output file, its slot and publish time, the date, the **required series**,
+and every topic used so far. If it says all videos for that date already exist, stop: there is
+nothing to do. Make only the one file it names; never write a different slot.
+The three videos of one day must be on **clearly different topics**.
 
 ## 1. Pick a topic
 - Must fit the series:
@@ -49,7 +55,7 @@ so far. If it says the file already exists, stop: there is nothing to do.
 - **Open on the most interesting moment**, not on background. No "In this video…".
 - **Original writing only:** never copy another creator's script, shots or catchphrases.
 
-## 3. Write `content/queue/<date>.json`
+## 3. Write `<file>.json`
 Follow the schema in CLAUDE.md exactly (`schemas/content.schema.json`). Rules the validator
 and renderer rely on:
 - `hook`: under 10 words, and the script starts with it.
@@ -74,12 +80,12 @@ and renderer rely on:
 - `sources`: one entry per source: `citation`, `url` (https), and `claim` = the exact
   claim(s) it supports.
 
-## 3b. Write the 2D shot list `content/queue/<date>.shots.js`
+## 3b. Write the 2D shot list `<file>.shots.js`
 Follow **docs/shots_guide.md**: one shot per scene, drawn with the engine components, every number
 exactly as sourced, nothing important in the caption zone. **No character unless the scene is
 about a person's own body or action** (see "The hero" in the guide); when in doubt, leave him out.
 Then run
-`python -m src.render2d check content/queue/<date>.json`, open the review sheet and look at every
+`python -m src.render2d check <file>.json`, open the review sheet and look at every
 frame; fix until it passes. (If it truly can't pass, delete the shot list and mention it in the
 report: the video will use the plain style.)
 
@@ -87,15 +93,16 @@ report: the video will use the plain style.)
 1. List every factual claim in the script and scene texts. For each, write which two sources
    support it and the exact supporting wording. Fix or remove anything that doesn't match.
 2. Only then set `"verified": true`.
-3. Run `python -m src.validate content/queue/<date>.json` and fix every error.
+3. Run `python -m src.validate <file>.json` and fix every error.
 
 ## 5. Log and commit
-1. Append one row to `content/published.csv`: `date,series,topic,title,` (leave `video_id`
-   empty; the upload workflow fills it in). Quote fields that contain commas.
+1. Append one row to `content/published.csv`: `key,series,topic,title,` where `key` is the
+   file name without `.json` (e.g. `2026-11-07` or `2026-11-07-2`); leave `video_id` empty, the
+   upload workflow fills it in. Quote fields that contain commas.
 2. Commit only these files:
    ```bash
-   git add content/queue/<date>.json content/queue/<date>.shots.js content/published.csv
-   git commit -m "Add <date> <series>: <topic>"
+   git add <file>.json <file>.shots.js content/published.csv
+   git commit -m "Add <key> <series>: <topic>"
    git push origin main
    ```
    If the push is rejected because `main` moved, `git pull --rebase origin main` and push again.

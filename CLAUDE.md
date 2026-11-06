@@ -1,11 +1,11 @@
 # Arkeon Science — Automated YouTube Shorts Pipeline
 
 ## Goal
-Publish one ~30-second, research-based science YouTube Short every day on the channel **Arkeon Science** (@arkeonscience). Main format: "What happens to your body if…" plus weekly "Myth vs Fact" and space/nature "what ifs". Accuracy is the brand: nothing false, exaggerated, fake, or unscientific is ever published.
+Publish three ~30-second, research-based science YouTube Shorts every day (06:00, 10:00, 17:00 Asia/Karachi) on the channel **Arkeon Science** (@arkeonscience). Main format: "What happens to your body if…" plus weekly "Myth vs Fact" and space/nature "what ifs". Accuracy is the brand: nothing false, exaggerated, fake, or unscientific is ever published.
 
 ## Architecture
-1. **Daily content task (Claude Code scheduled task)**: researches one topic and commits `content/queue/YYYY-MM-DD.json`.
-2. **Render + upload (GitHub Actions)**: triggered by a push to `content/queue/`, it renders the video and uploads it to YouTube scheduled for the next morning.
+1. **Daily content task (Claude Code scheduled task)**: runs three times a day; each run researches one topic and commits one of tomorrow's slot files `content/queue/YYYY-MM-DD.json`, `-2.json`, `-3.json`.
+2. **Render + upload (GitHub Actions)**: triggered by a push to `content/queue/`, it renders the video and uploads it to YouTube scheduled for its slot time the next day.
 3. **Log**: `content/published.csv` records every topic so nothing repeats.
 
 ## Accuracy rules (non-negotiable)

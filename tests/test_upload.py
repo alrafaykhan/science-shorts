@@ -122,3 +122,10 @@ def test_extra_video_publishes_now_and_logs_under_its_own_key(tmp_path, monkeypa
     up.record_upload(d, "extra456", CFG, res["key"])
     rows = list(csv.DictReader(open(tmp_path / "content/published.csv")))
     assert [(r["date"], r["video_id"]) for r in rows] == [(d["date"], "day123"), (res["key"], "extra456")]
+
+
+def test_slot_hours():
+    from src.config import slot_hour
+    assert [slot_hour(k, CFG) for k in ("2026-11-09", "2026-11-09-2", "2026-11-09-3", "2026-11-09-extra")] == [6, 10, 17, 6]
+    now = dt.datetime(2026, 11, 8, 12, 0, tzinfo=UTC)
+    assert up.publish_time("2026-11-09", CFG, now, hour=17).isoformat() == "2026-11-09T17:00:00+05:00"
