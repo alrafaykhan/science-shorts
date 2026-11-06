@@ -59,9 +59,10 @@ The three videos of one day must be on **clearly different topics**.
 Follow the schema in CLAUDE.md exactly (`schemas/content.schema.json`). Rules the validator
 and renderer rely on:
 - `hook`: under 10 words, and the script starts with it.
-- `script`: 65–80 words, plain spoken English, no symbols the voice would misread
+- `script`: 85–100 words (about 30–35 s spoken), plain spoken English, no symbols the voice would misread
   (write "percent" in the script; "%" is fine on screen).
-- `scenes`: 6–8 scenes, total about 28–32 s (`seconds` each ≤ 10).
+- `scenes`: 7–9 scenes, total about 30–35 s (`seconds` each ≤ 10). Use the extra time for one more
+  beat (a twist or a surprising sourced detail), not for padding.
   - Each scene `text` is short (≤ ~40 characters, max 90) and **shares a key word or number
     with the part of the script it illustrates** (the pipeline uses this to time scenes).
   - Put sourced numbers in the scene text exactly as in the script ("17–19 hours", "50%").
