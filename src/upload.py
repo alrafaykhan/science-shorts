@@ -4,8 +4,9 @@
     python -m src.upload content/samples/sample_body_if.json --test # private test, no schedule
     python -m src.upload content/queue/2026-11-06.json --dry-run    # print what would be sent
 
-Uploads output/<date>/final.mp4 as PRIVATE with publishAt = 06:00 Asia/Karachi on the
-content's date (the daily task writes tomorrow's date). If that time has already passed,
+Uploads output/<key>/final.mp4 as PRIVATE with publishAt on the content's date at its slot's
+hour (config youtube.publish_slots: YYYY-MM-DD.json 06:00, -2 10:00, -3 17:00, Asia/Karachi).
+"publish": "now" in the JSON uploads it public right away instead. If that time has already passed,
 the next 06:00 is used. Category 28 (Science & Technology), not made for kids.
 
 Credentials come from env vars (GitHub Actions secrets):
@@ -30,7 +31,7 @@ import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from .config import ROOT, content_key, load_config
+from .config import ROOT, content_key, load_config, slot_hour
 from .validate import validate_data
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
@@ -45,10 +46,11 @@ class UploadRefused(RuntimeError):
 
 # ------------------------------------------------------------------ schedule
 def publish_time(date_str: str, cfg: dict, now: dt.datetime | None = None,
-                 min_lead: dt.timedelta = dt.timedelta(minutes=30)) -> dt.datetime:
-    """publish_hour_local (06:00) on the content date; if that is too soon/past, the next one after now."""
+                 min_lead: dt.timedelta = dt.timedelta(minutes=30), hour: int | None = None) -> dt.datetime:
+    """`hour` (default publish_hour_local, 06:00) on the content date; if that is too soon/past,
+    the next one after now."""
     tz = ZoneInfo(cfg["channel"]["timezone"])
-    hour = cfg["youtube"]["publish_hour_local"]
+    hour = cfg["youtube"]["publish_hour_local"] if hour is None else hour
     now = (now or dt.datetime.now(dt.timezone.utc)).astimezone(tz)
     target = dt.datetime.combine(dt.date.fromisoformat(date_str), dt.time(hour), tzinfo=tz)
     if target < now + min_lead:
@@ -220,7 +222,7 @@ def upload(json_path: str | Path, *, video: str | Path | None = None, test: bool
     data = preflight(json_path, video, cfg, test=test, force=force)
 
     now_public = not test and data.get("publish") == "now"
-    when = None if (test or now_public) else publish_time(data["date"], cfg)
+    when = None if (test or now_public) else publish_time(data["date"], cfg, hour=slot_hour(key, cfg))
     body = build_body(data, cfg, test=test, publish_at=when)
     if now_public:
         body["status"]["privacyStatus"] = "public"
