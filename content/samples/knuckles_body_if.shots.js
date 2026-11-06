@@ -57,14 +57,16 @@ export function buildShots() {
   // ── 0 · HOOK: he cracks his knuckles ──────────────────────────────────────
   {
     const st = cut(0), crack = at('knuckles', 0, 0.7) - st;
-    add({ id: 'S01', at: st, cam: [540, 760], zoom: 0.12, note: 'room, host front view, CRACK on "knuckles" then excited face',
+    add({ id: 'S01', at: st, cam: [540, 760], zoom: 0.12, note: 'room, hero pushes hands together, CRACK on "knuckles"',
       draw(lt) {
         K.room();
-        K.host(lt > crack ? 'face_excited' : 'front', 540, lt > crack ? 1250 : 1500, lt > crack ? 820 : 1150,
-               { t: lt, enter: eob(seg(lt, 0, 0.3)) });
+        const press = eio(seg(lt, 0.2, crack));
+        K.man({ x: 540, y: 1300, s: 1.5, arm: K.ARM.down, eyes: lt > crack ? 'closed' : 'n', mouth: lt > crack ? 'grin' : 'flat' });
+        hand(lerp(400, 480, press), 1110, 0.7, press, 1);
+        hand(lerp(680, 600, press), 1110, 0.7, press, -1);
         if (lt > crack) {
-          bigText('CRACK!', 540, 330, 120, C.yellow, -0.12, eob(seg(lt, crack, crack + 0.18)));
-          K.shockLines(540, 800, 380, clamp((lt - crack) * 4) * (1 - clamp((lt - crack - 0.6) * 3)));
+          bigText('CRACK!', 540, 400, 120, C.yellow, -0.12, eob(seg(lt, crack, crack + 0.18)));
+          K.shockLines(540, 1000, 260, clamp((lt - crack) * 4) * (1 - clamp((lt - crack - 0.6) * 3)));
         }
       } });
     cue(st + crack, 'slam', { gain: 0.5 });
@@ -120,7 +122,8 @@ export function buildShots() {
     add({ id: 'S05', at: st, cam: [540, 760], note: 'hero worried, looks at hands, ARTHRITIS? pill',
       draw(lt) {
         K.room();
-        K.host('face_thoughtful', 540, 1250, 820, { t: lt, enter: eob(seg(lt, 0, 0.3)) });
+        K.man({ x: 540, y: 1300, s: 1.5, eyes: 'wide', mouth: 'o', brow: 1, frown: true, look: Math.sin(lt * 3) });
+        hand(400, 1110, 0.7, 0.1, 1); hand(680, 1110, 0.7, 0.1, -1);
         K.pill('ARTHRITIS?', 540, 330, 66, C.red, C.white, eob(seg(lt, 0.3, 0.6)));
       } });
     cue(st, 'whoosh'); cue(st + 0.3, 'boing', { gain: 0.5 });
@@ -167,9 +170,9 @@ export function buildShots() {
     add({ id: 'S08', at: st, cam: [540, 760], note: 'hero points, LONG-TERM EFFECTS: MORE STUDY NEEDED',
       draw(lt) {
         K.room();
-        K.host('explaining', 540, 1300, 900, { t: lt, enter: eob(seg(lt, 0, 0.3)) });
-        K.pill('LONG-TERM EFFECTS:', 540, 240, 50, C.ink, C.white, eob(seg(lt, 0.2, 0.5)));
-        K.pill('MORE STUDY NEEDED', 540, 330, 50, C.yellow, C.ink, eob(seg(lt, 0.5, 0.8)));
+        K.man({ x: 540, y: 1300, s: 1.5, arm: K.ARM.point, finger: Math.sin(lt * 9) * 0.3, eyes: 'n', mouth: 'smirk', smirk: true });
+        K.pill('LONG-TERM EFFECTS:', 540, 300, 50, C.ink, C.white, eob(seg(lt, 0.2, 0.5)));
+        K.pill('MORE STUDY NEEDED', 540, 400, 50, C.yellow, C.ink, eob(seg(lt, 0.5, 0.8)));
       } });
     cue(st, 'whoosh'); cue(st + 0.3, 'pop'); cue(st + 0.6, 'pop');
   }
