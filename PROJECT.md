@@ -23,7 +23,7 @@ Publish three ~30-second, research-based science YouTube Shorts every day (06:00
   "series": "body_if | myth_fact | space_if | nature_if",
   "topic": "string",
   "hook": "first line, under 10 words",
-  "script": "narration, 65-80 words",
+  "script": "narration, 85-100 words (about 30-35 seconds)",
   "scenes": [{"text": "on-screen line", "visual": "scene description for the animation", "seconds": 4}],
   "title": "under 60 chars, curiosity-driven, no false claims",
   "description": "2-3 sentence summary + Sources section with full citations and links",

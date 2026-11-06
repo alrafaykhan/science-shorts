@@ -70,3 +70,13 @@ def test_off_schedule_series_is_warning_only():
     d["date"] = "2026-11-12"  # Thursday -> myth_fact expected
     rep = check(d)
     assert rep.ok and any("off-schedule" in w for w in rep.warnings)
+
+
+@pytest.mark.real_limits
+def test_script_must_be_85_to_100_words():
+    import copy, json
+    from pathlib import Path
+    from src.validate import validate_data
+    d = json.loads((Path(__file__).resolve().parent.parent / "content/samples/sample_body_if.json").read_text())
+    rep = validate_data(copy.deepcopy(d), queue_file=False)
+    assert any("must be 85-100" in e for e in rep.errors)       # old 65-80 word sample is now too short
