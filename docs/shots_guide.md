@@ -51,16 +51,25 @@ Rules:
   the same flat look: flat fills, one darker shade, palette colours only.
 
 ## The host character (use him only when needed)
-The channel's host is drawn by `K.man(...)`: warm tan skin, short dark hair, full trimmed beard,
-rectangular glasses, rust button-up shirt with rolled sleeves, belt, jeans, wristwatch.
-**Show him only when the moment is about a person**:
-- the **hook** (asking the question, reacting to it),
-- **"your body" moments** (what you feel or do: yawning, cracking knuckles, x-ray of *your* body),
-- **reactions** (shocked / thinking) and the **ending line** to camera.
+The channel's host is the owner's own character design (rust rolled-sleeve shirt, glasses, trimmed
+beard, belt, jeans, watch). Use the **artwork** with `K.host(pose, x, y, h, { t: lt, enter })`:
+- `x, y` = bottom-centre of the picture, `h` = height in px; `t: lt` gives a gentle breathing bob,
+  `enter: eob(seg(lt, 0, 0.3))` pops him in at the start of the shot.
+- poses: `'front'` (full body, presenting hand), `'threequarter'` (full body, turned),
+  `'explaining'` (waist up, hand raised + tablet), `'demo'` (waist up, holding a flask),
+  `'face_cheerful'`, `'face_excited'`, `'face_thoughtful'` (head-and-shoulders close-ups).
+- sizes that work: full body `K.host('front', 540, 1500, 1150, …)`; waist up `('explaining', 540, 1300, 900)`;
+  face `('face_excited', 540, 1250, 820)`. Keep his face above y 1250 (captions).
+- `K.man({ xray: true, … })` is still the way to show **inside his body** (x-ray), and `K.man` for
+  actions the artwork can't do (sleeping, eating). Never restyle or recolour him.
 
-**Don't show him** when the scene explains a thing: a joint, an organ close-up, a planet, a clock,
-a gauge, a chart, a myth card. Those scenes show **only that thing**, full size. Typical video: him in
-1–3 of the scenes, never all of them. Never redraw or restyle him in a shots file.
+**Show him only when the moment is about a person**: the **hook**, **"your body" moments**,
+**reactions** (excited / thoughtful faces) and the **ending line**. **Don't show him** when a scene
+explains a thing — a joint, an organ, a planet, a clock, a gauge, a chart, a myth card: those show
+**only that thing**, full size. Typical video: him in 1–3 scenes, never all of them.
+
+To change the character later: put a new character sheet (plain background) through
+`python tools/host_sprites.py <sheet>` (edit its crop boxes for a different layout).
 
 ## Components (`K.`)
 **Backgrounds:** `room()` real-world room · `nightRoom(t)` same room at night with moon ·
