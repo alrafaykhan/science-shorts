@@ -76,7 +76,9 @@ and renderer rely on:
 
 ## 3b. Write the 2D shot list `content/queue/<date>.shots.js`
 Follow **docs/shots_guide.md**: one shot per scene, drawn with the engine components, every number
-exactly as sourced, nothing important in the caption zone. Then run
+exactly as sourced, nothing important in the caption zone. **No character unless the scene is
+about a person's own body or action** (see "The hero" in the guide); when in doubt, leave him out.
+Then run
 `python -m src.render2d check content/queue/<date>.json`, open the review sheet and look at every
 frame; fix until it passes. (If it truly can't pass, delete the shot list and mention it in the
 report: the video will use the plain style.)

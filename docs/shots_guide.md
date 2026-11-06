@@ -50,14 +50,21 @@ Rules:
   **inside the shots file** using `ctx` and the primitives (`rr`, `circle`, `ell`, `line`), in
   the same flat look: flat fills, one darker shade, palette colours only.
 
-## The hero (use him only when needed)
+## The hero (default: NO character)
 The channel's character is the simple flat cartoon hero drawn by `K.man({...})` (blue tee, dark
 pants, round head; poses, expressions and an x-ray mode — see Components below).
-**Show him only when the moment is about a person**: the **hook**, **"your body" moments**
-(yawning, cracking knuckles, x-ray of *your* body), **reactions** (shocked, thinking) and the
-**ending line**. **Don't show him** when a scene explains a thing — a joint, an organ close-up, a
-planet, a clock, a gauge, a chart, a myth card: those scenes show **only that thing**, full size.
-Typical video: him in 1–3 scenes, never all of them. Keep his face above y 1250 (captions).
+**Every scene starts without him.** Add him to a scene only if the narration at that moment is
+about **a person doing or feeling something with their own body**: "you crack your knuckles",
+"you yawn", "your heart races", an x-ray of *your* body. Ask: *would this scene lose its meaning
+without him?* If not, leave him out.
+- **Never** put him in a scene that explains a thing: a joint, an organ close-up, a cell, a planet,
+  space, an animal, weather, a clock, a gauge, a chart, a number, a study result, a myth card.
+  Those scenes show **only that thing**, full size.
+- **Never** add him as decoration, a narrator, a pointer, or just to fill space or react.
+- `space_if` / `nature_if`: usually **no character at all**. Only if the script literally says what
+  happens to *you* (e.g. "you'd float").
+- Even in `body_if`, use him in **at most 2–3 scenes**; many videos need him in 0–1.
+- Keep his face above y 1250 (captions).
 
 ## Components (`K.`)
 **Backgrounds:** `room()` real-world room · `nightRoom(t)` same room at night with moon ·
@@ -103,7 +110,7 @@ python -m src.render2d check content/queue/<date>.json
 ```
 It boots the engine with estimated timing, checks every shot for errors (`CHECK OK`) and writes
 `output/<date>/check/review_sheet.jpg` (a frame every 0.75 s). **Open the sheet and look at every
-frame**: Is anything under the captions (y 1250–1550)? Overlapping labels? Text cut off at the
+frame**: Is the character in a scene that doesn't need him (remove him)? Is anything under the captions (y 1250–1550)? Overlapping labels? Text cut off at the
 edges? A number that differs from the script? Something appearing before its moment? Fix and re-run
 until it's clean. If you can't make it pass, delete the `.shots.js` file (the video will use the
 plain style) and say so in your report.
