@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-07",
+  "series": "space_if",
+  "topic": "What if the Sun suddenly vanished? (light and gravity both take over 8 minutes to reach Earth)",
+  "hook": "What if the Sun suddenly vanished?",
+  "script": "What if the Sun suddenly vanished? For over 8 minutes, you wouldn't notice a thing. The Sun is about 150 million kilometers away, so its light takes over 8 minutes to reach us. But what about gravity? In 2017, gravitational waves and gamma rays from two colliding neutron stars reached Earth just 1.7 seconds apart, which showed gravity travels at the speed of light. So the darkness and the Sun's missing pull would hit Earth together. In fact, the sunlight you see now left the Sun over 8 minutes ago.",
+  "scenes": [
+    {
+      "text": "What if the Sun vanished?",
+      "visual": "bright sun in space blinks out, leaving an empty spot with a question mark",
+      "seconds": 3
+    },
+    {
+      "text": "For over 8 minutes: no change",
+      "visual": "Earth in orbit, still lit, with a stopwatch ticking past 8 minutes",
+      "seconds": 3.5
+    },
+    {
+      "text": "About 150 million km away",
+      "visual": "distance arrow between the sun and Earth labelled 150 million km",
+      "seconds": 3.5
+    },
+    {
+      "text": "Its light takes over 8 minutes",
+      "visual": "beam of light travelling from the sun to Earth with a timer showing over 8 minutes",
+      "seconds": 5
+    },
+    {
+      "text": "Gravity? 2017: gravitational waves",
+      "visual": "two neutron stars orbiting and merging, sending out gravitational wave rings",
+      "seconds": 3.5
+    },
+    {
+      "text": "Gamma rays: just 1.7 seconds apart",
+      "visual": "gravitational waves and gamma rays racing to Earth, arriving 1.7 seconds apart",
+      "seconds": 5
+    },
+    {
+      "text": "Gravity moves at the speed of light",
+      "visual": "gravity wave and light beam side by side at the same speed",
+      "seconds": 3
+    },
+    {
+      "text": "Darkness and missing pull: together",
+      "visual": "Earth goes dark and its orbit path turns into a straight line at the same moment",
+      "seconds": 3.5
+    },
+    {
+      "text": "The sunlight you see left over 8 minutes ago",
+      "visual": "sun shining on Earth with a clock showing light that left over 8 minutes ago",
+      "seconds": 4
+    }
+  ],
+  "title": "What If the Sun Vanished? You'd Have Over 8 Minutes",
+  "description": "The Sun is about 150 million km away, so its light takes a little over 8 minutes to reach us. In 2017, gravitational waves and gamma rays from two merging neutron stars arrived 1.7 seconds apart, showing gravity travels at the speed of light, so the darkness and the loss of the Sun's pull would reach Earth together.\n\nSources:\n1. Smithsonian National Air and Space Museum. How long does it take light from the Sun to get to Earth? (How Things Fly, Ask an Explainer). https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth\n2. NASA Space Place. What Is a Light-Year? https://spaceplace.nasa.gov/light-year/en/\n3. NASA Science. Sun: Facts. https://science.nasa.gov/sun/facts/\n4. Abbott BP et al. (LIGO Scientific Collaboration, Virgo Collaboration, Fermi GBM, INTEGRAL). Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A. Astrophys J Lett. 2017;848:L13. https://doi.org/10.3847/2041-8213/aa920c\n5. NASA Scientific Visualization Studio. NASA Missions Catch First Light from a Gravitational-Wave Event. https://svs.gsfc.nasa.gov/12740/\n6. Baird CS. What is the speed of gravity? Science Questions with Surprising Answers, West Texas A&M University, 2013. https://wtamu.edu/~cbaird/sq/2013/04/30/what-is-the-speed-of-gravity/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#sun",
+    "#gravity"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "Smithsonian National Air and Space Museum, How Things Fly: Ask an Explainer",
+      "url": "https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth",
+      "claim": "On average the Sun is 150 million kilometers away from Earth; a photon takes about 8 minutes and 20 seconds to travel from the Sun to Earth"
+    },
+    {
+      "citation": "NASA Space Place, What Is a Light-Year?",
+      "url": "https://spaceplace.nasa.gov/light-year/en/",
+      "claim": "The Sun's light takes about 8.3 minutes to reach us; we always see the Sun as it was about 8.3 minutes ago"
+    },
+    {
+      "citation": "NASA Science, Sun: Facts",
+      "url": "https://science.nasa.gov/sun/facts/",
+      "claim": "The Sun is about 93 million miles (150 million kilometers) from Earth"
+    },
+    {
+      "citation": "Abbott BP et al., Astrophysical Journal Letters, 2017;848:L13",
+      "url": "https://doi.org/10.3847/2041-8213/aa920c",
+      "claim": "Gravitational waves (GW170817) and gamma rays (GRB 170817A) from a binary neutron star merger arrived with a time delay of 1.74 +/- 0.05 s; this constrains the difference between the speed of gravity and the speed of light to between -3e-15 and +7e-16 times the speed of light"
+    },
+    {
+      "citation": "NASA Scientific Visualization Studio, item 12740 (2017)",
+      "url": "https://svs.gsfc.nasa.gov/12740/",
+      "claim": "On Aug. 17 (2017) gravitational waves from merging neutron stars reached Earth; just 1.7 seconds after that, NASA's Fermi saw a gamma-ray burst from the same event"
+    },
+    {
+      "citation": "Baird CS, West Texas A&M University, What is the speed of gravity? (2013)",
+      "url": "https://wtamu.edu/~cbaird/sq/2013/04/30/what-is-the-speed-of-gravity/",
+      "claim": "Gravity travels at the speed of light in vacuum; if the Sun suddenly disappeared along with its light and gravity, Earth's sky would go dark and Earth would leave its orbit at the same time"
+    }
+  ],
+  "verified": true
+}
