@@ -16,8 +16,10 @@ import argparse
 import json
 import sys
 
+# youtube.upload: upload videos · youtube: add each video to its series playlist
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
-          "https://www.googleapis.com/auth/youtube.readonly"]
+          "https://www.googleapis.com/auth/youtube.readonly",
+          "https://www.googleapis.com/auth/youtube"]
 
 
 def main(argv: list[str] | None = None) -> int:

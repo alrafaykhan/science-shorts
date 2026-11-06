@@ -27,12 +27,48 @@ function draw(t) {
   // fade from / to black on the first and last 0.25 s
   const fade = Math.min(clamp(t / 0.25), clamp((T.dur - t) / 0.35));
   if (fade < 1) { ctx.fillStyle = '#000'; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
+  // closing card (same on every video): follow prompt over a navy panel, after the narration
+  const card = T.endCard > 0 ? clamp((t - (T.dur - T.endCard)) / 0.3) : 0;
+  if (card > 0) { endCard(card, t - (T.dur - T.endCard)); return; }  // narration is over: no captions on the card
   // Arkeon Science brand tag (same on every video): small, bottom-left, above YouTube's Shorts overlay
   ctx.save(); ctx.font = '900 30px Inter'; ctx.letterSpacing = '3px'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
   const bw = ctx.measureText('ARKEON SCIENCE').width + 48;
   ctx.globalAlpha = 0.7; ctx.beginPath(); ctx.roundRect(48, 1556, bw, 54, 27); ctx.fillStyle = '#1A1A1E'; ctx.fill();
   ctx.globalAlpha = 0.95; ctx.fillStyle = '#FFFFFF'; ctx.fillText('ARKEON SCIENCE', 72, 1584); ctx.letterSpacing = '0px'; ctx.restore();
   drawCaption(t);
+}
+
+function endCard(a, lt) {
+  const pop = (d) => { const x = clamp((lt - d) / 0.35); const c1 = 1.70158, c3 = c1 + 1; return x <= 0 ? 0 : 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+  ctx.save();
+  ctx.globalAlpha = a; ctx.fillStyle = '#0E1A2B'; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1;
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  const text = (s, y, size, fill, sc) => {
+    if (sc <= 0) return;
+    ctx.save(); ctx.translate(540, y); ctx.scale(sc, sc); ctx.font = `900 ${size}px Inter`;
+    ctx.lineWidth = size * 0.2; ctx.strokeStyle = '#1A1A1E'; ctx.strokeText(s, 0, 0); ctx.fillStyle = fill; ctx.fillText(s, 0, 0);
+    ctx.restore();
+  };
+  // logo mark: ringed planet in brand yellow
+  const s = pop(0.05);
+  if (s > 0) {
+    ctx.save(); ctx.translate(540, 560); ctx.scale(s, s);
+    ctx.beginPath(); ctx.arc(0, 0, 110, 0, Math.PI * 2); ctx.fillStyle = '#FFD43B'; ctx.fill();
+    ctx.beginPath(); ctx.ellipse(0, 0, 190, 46, -0.35, 0, Math.PI * 2); ctx.lineWidth = 18; ctx.strokeStyle = '#FFFFFF'; ctx.stroke();
+    ctx.beginPath(); ctx.arc(0, 0, 110, Math.PI * 1.05, Math.PI * 1.95); ctx.fillStyle = '#FFD43B'; ctx.fill();
+    ctx.restore();
+  }
+  text('ARKEON SCIENCE', 790, 84, '#FFFFFF', pop(0.2));
+  text('FOLLOW FOR', 960, 96, '#FFD43B', pop(0.45));
+  text('DAILY SCIENCE', 1075, 96, '#FFD43B', pop(0.55));
+  const b = pop(0.8);
+  if (b > 0) {
+    ctx.save(); ctx.translate(540, 1200); ctx.scale(b, b);
+    ctx.beginPath(); ctx.roundRect(-190, -50, 380, 100, 50); ctx.fillStyle = '#D62839'; ctx.fill();
+    ctx.font = '900 50px Inter'; ctx.fillStyle = '#FFFFFF'; ctx.fillText('FOLLOW', 0, 3);
+    ctx.restore();
+  }
+  ctx.restore();
 }
 
 (async () => {
@@ -49,6 +85,7 @@ function draw(t) {
     OP.frame = (t, q = 0.92) => { draw(t); return cv.toDataURL('image/jpeg', q); };
     OP.shots = () => shots.map((s, i) => ({ id: s.id, at: +s.at.toFixed(3), end: +(i < shots.length - 1 ? shots[i + 1].at : T.dur).toFixed(3), note: s.note || '' }));
     OP.captions = () => captionList().map((c) => ({ s: +c.s.toFixed(3), e: +c.e.toFixed(3), text: c.words.map((w) => (w.hi ? '*' : '') + w.txt).join(' ') }));
+    if (T.endCard > 0) cues.push({ t: +(T.dur - T.endCard + 0.05).toFixed(3), type: 'whoosh' }, { t: +(T.dur - T.endCard + 0.85).toFixed(3), type: 'pop', gain: 0.5 });
     OP.cues = () => cues.slice().sort((a, b) => a.t - b.t);
     OP.ready = true;
     // preview mode (not capture): play in real time, ?t=12.3 to hold a frame
