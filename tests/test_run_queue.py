@@ -64,3 +64,11 @@ def test_nothing_pending_is_success(tmp_path, monkeypatch):
     make_repo(tmp_path, monkeypatch, [])
     monkeypatch.setattr(rq, "pending", lambda cfg, **kw: [])
     assert rq.main([]) == 0
+
+
+def test_extra_video_same_day_is_its_own_item(tmp_path, monkeypatch):
+    make_repo(tmp_path, monkeypatch,
+              ["2026-11-05.json", "2026-11-05-extra.json", "2026-11-05x.json", "2026-11-05-.json"],
+              ["2026-11-05,body_if,t,T,abc123"])
+    got = rq.pending(CFG, now=NOW, root=tmp_path)
+    assert names(got) == ["2026-11-05-extra.json"]

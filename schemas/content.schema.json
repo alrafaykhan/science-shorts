@@ -129,6 +129,13 @@
         "calm"
       ],
       "description": "optional; background music mood (default from series)"
+    },
+    "publish": {
+      "enum": [
+        "scheduled",
+        "now"
+      ],
+      "description": "scheduled (default): private, public at 06:00 Asia/Karachi. now: public as soon as it is uploaded (extra videos)."
     }
   }
 }
