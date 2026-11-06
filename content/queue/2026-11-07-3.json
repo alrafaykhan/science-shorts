@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-07",
+  "series": "body_if",
+  "topic": "What happens to your brain every time you blink? (blink suppression: the brain dims vision during blinks)",
+  "hook": "What happens to your brain every time you blink?",
+  "script": "What happens to your brain every time you blink? Your eyelid cuts off the light, yet you rarely notice. Most adults blink around 10 to 20 times a minute, so why isn't the world flickering? Well, as each blink starts, your brain turns down your vision. Scientists showed this by shining light past the eyelid into the eye: sensitivity still dropped during blinks. So the dimming comes from your brain, not your eyelid. And here's a twist: you blink even more while you're talking. So, did you notice your last blink?",
+  "scenes": [
+    {
+      "text": "What happens when you blink?",
+      "visual": "hero in a room blinks, eyelids snap shut and open",
+      "seconds": 3
+    },
+    {
+      "text": "Your eyelid cuts off the light",
+      "visual": "big eye close-up, eyelid slides down and the light behind it goes dark",
+      "seconds": 3
+    },
+    {
+      "text": "Yet you rarely notice",
+      "visual": "eye open again, question mark, the scene looks unchanged",
+      "seconds": 2.5
+    },
+    {
+      "text": "Most adults: about 10–20 blinks a minute",
+      "visual": "stopwatch ticking one minute while the eye blinks again and again, 10–20 counter",
+      "seconds": 4.5
+    },
+    {
+      "text": "Why no flickering?",
+      "visual": "room view flickering dark then light with a question mark",
+      "seconds": 3
+    },
+    {
+      "text": "Your brain turns down your vision",
+      "visual": "brain sends a signal to the eye, a vision dimmer slider slides down as the blink starts",
+      "seconds": 4
+    },
+    {
+      "text": "Light past the eyelid: still dimmed",
+      "visual": "lab test: light beam goes past the closed eyelid straight into the eye, sensitivity bar still drops",
+      "seconds": 5
+    },
+    {
+      "text": "The dimming comes from the brain",
+      "visual": "brain glows, eyelid crossed out, label brain not eyelid",
+      "seconds": 3.5
+    },
+    {
+      "text": "You blink even more while talking",
+      "visual": "hero talking with speech bubbles and blinking more, up arrow on blink counter",
+      "seconds": 4
+    }
+  ],
+  "title": "Why You Rarely Notice Your Own Blinks",
+  "description": "Most adults blink around 10 to 20 times a minute, yet blinks rarely get noticed. Experiments that shone light past the eyelid showed visual sensitivity still drops during a blink, so the dimming comes from the brain, and people blink more while talking.\n\nSources:\n1. Volkmann FC, Riggs LA, Moore RK. Eyeblinks and visual suppression. Science. 1980;207(4433):900-902. https://doi.org/10.1126/science.7355270\n2. Bristow D, Haynes JD, Sylvester R, Frith CD, Rees G. Blinking suppresses the neural response to unchanging retinal stimulation. Curr Biol. 2005;15(14):1296-1300. https://doi.org/10.1016/j.cub.2005.06.025\n3. Volkmann FC, Riggs LA, Ellicott AG, Moore RK. Measurements of visual suppression during opening, closing and blinking of the eyes. Vision Res. 1982;22(8):991-996. https://doi.org/10.1016/0042-6989(82)90035-9\n4. Esteban A, Traba A, Prieto J. Eyelid movements in health and disease. Neurophysiol Clin. 2004;34(1):3-15. https://doi.org/10.1016/j.neucli.2004.01.002\n5. Doughty MJ, Naase T. Further analysis of the human spontaneous eye blink rate. Eye Contact Lens. 2006;32(6):294-299. https://doi.org/10.1097/01.icl.0000224359.32709.4d\n6. Bentivoglio AR et al. Analysis of blink rate patterns in normal subjects. Mov Disord. 1997;12(6):1028-1034. https://doi.org/10.1002/mds.870120629\n7. Doughty MJ. Effects of background lighting and retinal illuminance on spontaneous eyeblink activity of human subjects in primary eye gaze. Eye Contact Lens. 2013;39(2):138-146. https://doi.org/10.1097/ICL.0b013e31827124b7",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#brain",
+    "#eyes",
+    "#vision"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Volkmann FC, Riggs LA, Moore RK, Science, 1980;207:900-902",
+      "url": "https://doi.org/10.1126/science.7355270",
+      "claim": "A technique bypassing the eyelids stimulates the retina equally before, during or after a blink; sensitivity decreases during voluntary blinks, so the deficit is neural rather than optical; may explain why most blinks go unnoticed"
+    },
+    {
+      "citation": "Bristow D et al., Current Biology, 2005;15(14):1296-1300",
+      "url": "https://doi.org/10.1016/j.cub.2005.06.025",
+      "claim": "Blinks profoundly interrupt visual input but are rarely noticed; blink suppression is a visual-sensitivity loss that begins immediately prior to blink onset; with retinal illumination kept constant during blinks, blinking still suppressed visual cortex activity (active top-down modulation)"
+    },
+    {
+      "citation": "Volkmann FC et al., Vision Research, 1982;22(8):991-996",
+      "url": "https://doi.org/10.1016/0042-6989(82)90035-9",
+      "claim": "Sensitivity of human vision, measured with a stimulus that bypasses the eyelids, is briefly impaired at the time of an eyeblink; the suppression is associated with an inhibitory signal sent out by the brain"
+    },
+    {
+      "citation": "Esteban A, Traba A, Prieto J, Neurophysiologie Clinique, 2004;34(1):3-15",
+      "url": "https://doi.org/10.1016/j.neucli.2004.01.002",
+      "claim": "Spontaneous blink rate shows high interindividual variation, among 10-20 per minute in adults"
+    },
+    {
+      "citation": "Doughty MJ, Naase T, Eye & Contact Lens, 2006;32(6):294-299",
+      "url": "https://doi.org/10.1097/01.icl.0000224359.32709.4d",
+      "claim": "In 100 healthy men the average spontaneous blink rate was 13.8 blinks per minute; rates above 20 per minute are classed as 'frequent'"
+    },
+    {
+      "citation": "Bentivoglio AR et al., Movement Disorders, 1997;12(6):1028-1034",
+      "url": "https://doi.org/10.1002/mds.870120629",
+      "claim": "In 150 healthy volunteers, mean blink rate was 17/min at rest and increased to 26/min during conversation"
+    },
+    {
+      "citation": "Doughty MJ, Eye & Contact Lens, 2013;39(2):138-146",
+      "url": "https://doi.org/10.1097/ICL.0b013e31827124b7",
+      "claim": "Spontaneous blink rate in silence averaged 12.3 per minute; conversation increased it to 22.2 per minute"
+    }
+  ],
+  "verified": true
+}
