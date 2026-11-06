@@ -4,6 +4,7 @@ import { W, H, setCtx, ctx, clamp, eo, eio } from './core/lib.js';
 import { T, loadTiming } from './core/timing.js';
 import { buildCaptions, drawCaption, captionList } from './core/captions.js';
 import { buildShots } from './shots.js';
+import * as K from './core/kit.js';
 
 const cv = document.getElementById('cv');
 setCtx(cv.getContext('2d'));
@@ -41,6 +42,7 @@ function draw(t) {
     const script = await (await fetch('script.json', { cache: 'no-store' })).json();
     await loadTiming();
     buildCaptions(script);
+    await K.loadHost();
     const { shots, cues } = buildShots();
     shots.sort((a, b) => a.at - b.at);
     OP._shots = shots; OP.script = script;

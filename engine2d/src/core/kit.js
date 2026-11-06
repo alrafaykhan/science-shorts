@@ -461,3 +461,27 @@ export function zzz(x, y, t) {
     ctx.globalAlpha = 1;
   }
 }
+
+// ═════════════════════════ HOST CHARACTER (artwork from the owner's design sheet) ═════════════════════════
+// PNG cut-outs in engine2d/host/ (made by tools/host_sprites.py). Use for every "person" moment.
+export const HOST_POSES = ['front', 'threequarter', 'explaining', 'demo', 'face_cheerful', 'face_excited', 'face_thoughtful'];
+const HOST = {};
+export async function loadHost() {
+  await Promise.all(HOST_POSES.map((n) => new Promise((res) => {
+    const im = new Image(); im.onload = () => { HOST[n] = im; res(); }; im.onerror = () => res(); im.src = `host/${n}.png`;
+  })));
+}
+/**
+ * Draw the host. pose: one of HOST_POSES. (x, y) = bottom-centre of the image, h = height in px.
+ * o = { t: time in shot (gentle breathing bob), enter: 0..1 pop-in, flip: mirror, tilt: radians }
+ */
+export function host(pose, x, y, h, o = {}) {
+  const im = HOST[pose]; if (!im) return;
+  const w = im.width * h / im.height, t = o.t || 0, e = o.enter ?? 1;
+  const breathe = Math.sin(t * 2.4), sc = 0.82 + 0.18 * e;
+  ctx.save(); ctx.translate(x, y + breathe * h * 0.004); ctx.rotate(o.tilt || 0);
+  ctx.scale((o.flip ? -1 : 1) * sc, sc * (1 + breathe * 0.006));
+  ctx.globalAlpha = Math.min(1, e * 1.6);
+  ctx.drawImage(im, -w / 2, -h, w, h);
+  ctx.restore(); ctx.globalAlpha = 1;
+}
