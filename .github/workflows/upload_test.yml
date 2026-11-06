@@ -28,9 +28,20 @@ jobs:
           node-version: "22"
 
       - name: System packages
+        timeout-minutes: 15   # a hung package mirror must never block the day's video
         run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-inter
+          # Each attempt is capped at 4 minutes; up to 3 attempts (apt network timeouts 30 s).
+          APT="-o Acquire::Retries=3 -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30"
+          for i in 1 2 3; do
+            if sudo timeout 240 apt-get $APT update && \
+               sudo timeout 240 apt-get $APT install -y --no-install-recommends \
+                 ffmpeg libcairo2-dev libpango1.0-dev pkg-config fonts-inter; then
+              exit 0
+            fi
+            echo "::warning::apt attempt $i failed or timed out; retrying"
+            sleep $((i * 10))
+          done
+          echo "::error::Could not install system packages after 3 attempts"; exit 1
 
       - name: Python packages
         run: pip install -r requirements.txt
