@@ -104,3 +104,21 @@ def test_missing_credentials(monkeypatch):
         monkeypatch.delenv(k, raising=False)
     with pytest.raises(up.UploadRefused, match="YT_CLIENT_ID"):
         up.youtube_client()
+
+
+def test_extra_video_publishes_now_and_logs_under_its_own_key(tmp_path, monkeypatch):
+    monkeypatch.setattr(up, "ROOT", tmp_path)
+    (tmp_path / "content").mkdir()
+    d = copy.deepcopy(SAMPLE)
+    d["publish"] = "now"
+    p = tmp_path / f"{d['date']}-extra.json"
+    p.write_text(json.dumps(d))
+    video = _fake_build(tmp_path)
+    up.record_upload(SAMPLE, "day123", CFG)            # the normal video that day
+    res = up.upload(p, video=video, dry_run=True)       # extra one is not blocked by it
+    assert res["key"] == f"{d['date']}-extra"
+    assert res["body"]["status"]["privacyStatus"] == "public"
+    assert "publishAt" not in res["body"]["status"]
+    up.record_upload(d, "extra456", CFG, res["key"])
+    rows = list(csv.DictReader(open(tmp_path / "content/published.csv")))
+    assert [(r["date"], r["video_id"]) for r in rows] == [(d["date"], "day123"), (res["key"], "extra456")]

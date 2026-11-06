@@ -4,7 +4,7 @@
     python -m src.run_queue             # build + upload all pending
     python -m src.run_queue --dry-run   # build, but only print the upload request
 
-"Pending" = a content/queue/YYYY-MM-DD.json whose date has no video_id in
+"Pending" = a content/queue/YYYY-MM-DD[-name].json whose key has no video_id in
 content/published.csv, and whose date is not too old (default: up to 2 days in the past;
 older files are skipped with a warning so a backlog never floods the channel).
 Each item is independent: one failure doesn't stop the others, but the exit code is 1.
@@ -36,10 +36,12 @@ def pending(cfg: dict | None = None, *, now: dt.datetime | None = None, max_age_
     today = today_local(cfg, now)
     out = []
     for p in sorted(qdir.glob("*.json")):
-        try:
-            date = dt.date.fromisoformat(p.stem)
+        try:  # YYYY-MM-DD.json, or YYYY-MM-DD-<name>.json for an extra video that day
+            date = dt.date.fromisoformat(p.stem[:10])
+            if len(p.stem) > 10 and (p.stem[10] != "-" or len(p.stem) == 11):
+                raise ValueError
         except ValueError:
-            print(f"[queue] skip {p.name}: filename is not YYYY-MM-DD.json", file=sys.stderr)
+            print(f"[queue] skip {p.name}: filename is not YYYY-MM-DD[-name].json", file=sys.stderr)
             continue
         row = published_row(p.stem, cfg)
         if row and row.get("video_id"):

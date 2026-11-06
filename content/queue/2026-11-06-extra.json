@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-06",
+  "series": "nature_if",
+  "topic": "What if Earth's ice sheets melted? (Greenland about 7.4 m, Antarctica about 58 m of sea level)",
+  "hook": "What if Earth's giant ice sheets melted?",
+  "script": "What if Earth's giant ice sheets melted? Take Greenland first. If its ice sheet melted completely, scientists estimate the oceans would rise about seven point four meters. That alone is huge. But Antarctica holds far more ice. If its whole ice sheet melted, sea level would rise about fifty-eight meters. Add the two together, and the seas would climb roughly sixty-five meters. That's a lot of ocean, locked up as ice.",
+  "scenes": [
+    {
+      "text": "What if Earth's ice sheets melted?",
+      "visual": "planet Earth globe with white ice at both poles, water shimmering, question mark",
+      "seconds": 3
+    },
+    {
+      "text": "Take Greenland first",
+      "visual": "flat map shape of Greenland covered by a white ice sheet in the ocean",
+      "seconds": 2.5
+    },
+    {
+      "text": "Oceans would rise about 7.4 m",
+      "visual": "Greenland ice shrinks, a water level gauge rises to about 7.4 meters",
+      "seconds": 5
+    },
+    {
+      "text": "But Antarctica holds far more ice",
+      "visual": "big white Antarctica ice sheet on a dark ocean, much larger than Greenland",
+      "seconds": 3.5
+    },
+    {
+      "text": "Sea level would rise about 58 m",
+      "visual": "Antarctica ice shrinks, the same water gauge rises much higher to about 58 meters",
+      "seconds": 5
+    },
+    {
+      "text": "Add the two together: roughly 65 m",
+      "visual": "stacked bar chart: 7.4 plus 58 equals about 65 meters of sea level",
+      "seconds": 4.5
+    },
+    {
+      "text": "A lot of ocean, locked up as ice",
+      "visual": "Earth globe again, ice at the poles glowing, water around it",
+      "seconds": 4
+    }
+  ],
+  "title": "What If Earth's Ice Sheets Melted?",
+  "description": "If Greenland's ice sheet melted completely, global sea level would rise about 7.4 meters; if Antarctica's melted, about 58 meters. Together that's roughly 65 meters of ocean locked up as ice on land.\n\nSources:\n1. National Snow and Ice Data Center (NSIDC). Ice Sheet Quick Facts. https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts\n2. Fretwell P et al. Bedmap2: improved ice bed, surface and thickness datasets for Antarctica. The Cryosphere. 2013;7:375-393. https://doi.org/10.5194/tc-7-375-2013\n3. Morlighem M et al. BedMachine v3: Complete Bed Topography and Ocean Bathymetry Mapping of Greenland From Multibeam Echo Sounding Combined With Mass Conservation. Geophys Res Lett. 2017;44(21):11051-11061. https://doi.org/10.1002/2017GL074954",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#antarctica",
+    "#greenland",
+    "#sealevel"
+  ],
+  "music_mood": "nature",
+  "publish": "now",
+  "sources": [
+    {
+      "citation": "National Snow and Ice Data Center (NSIDC), Ice Sheet Quick Facts",
+      "url": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts",
+      "claim": "If the entire Greenland Ice Sheet melted, sea level would rise about 7.4 meters; if the entire Antarctic Ice Sheet melted, sea level would rise about 58 meters"
+    },
+    {
+      "citation": "Fretwell P, Pritchard HD, Vaughan DG, et al. The Cryosphere, 2013;7:375-393 (Bedmap2)",
+      "url": "https://doi.org/10.5194/tc-7-375-2013",
+      "claim": "Antarctic ice sheet potential contribution to sea-level rise: 58 m"
+    },
+    {
+      "citation": "Morlighem M, Williams CN, Rignot E, et al. Geophysical Research Letters, 2017;44(21):11051-11061 (BedMachine v3)",
+      "url": "https://doi.org/10.1002/2017GL074954",
+      "claim": "Total sea level potential of the Greenland ice sheet is 7.42 ± 0.05 m"
+    }
+  ],
+  "verified": true
+}
