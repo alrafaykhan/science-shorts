@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-07",
+  "series": "myth_fact",
+  "topic": "Myth: cracking your knuckles causes arthritis (gas bubble forms in the joint fluid; studies find no extra hand arthritis)",
+  "hook": "Does cracking your knuckles give you arthritis?",
+  "script": "Does cracking your knuckles give you arthritis? It's a classic warning, but it's a myth. Here's what's really going on inside your hand. Each knuckle is a joint filled with fluid. When you pull it apart, MRI and ultrasound scans show a gas bubble suddenly forming in that fluid, right as the crack happens. And arthritis? Studies of hundreds of people found knuckle crackers had no more hand arthritis than everyone else. Researchers do say other long-term effects still need more study. So, are you a knuckle cracker?",
+  "scenes": [
+    {
+      "text": "Does cracking your knuckles give you arthritis?",
+      "visual": "hero cracks his knuckles in a room, CRACK burst",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: it's a classic warning",
+      "visual": "claim card 'cracking your knuckles causes arthritis', red X slams, MYTH pill",
+      "seconds": 3.5
+    },
+    {
+      "text": "What's really going on inside your hand",
+      "visual": "flat hand, x-ray circle zooms onto one knuckle",
+      "seconds": 2.5
+    },
+    {
+      "text": "Each knuckle: a joint filled with fluid",
+      "visual": "x-ray close-up of a finger joint, two bone ends with fluid between them",
+      "seconds": 3
+    },
+    {
+      "text": "Pull it apart: a gas bubble forms",
+      "visual": "x-ray joint: bones pulled apart, a gas bubble suddenly appears in the fluid, MRI and ultrasound labels",
+      "seconds": 4.5
+    },
+    {
+      "text": "Right as the crack happens",
+      "visual": "burst at the joint as the bubble forms, CRACK label",
+      "seconds": 2.5
+    },
+    {
+      "text": "FACT: no more hand arthritis",
+      "visual": "two hands side by side, crackers equals non-crackers, studies of hundreds of people, FACT pill",
+      "seconds": 5.5
+    },
+    {
+      "text": "Researchers: more study needed on other effects",
+      "visual": "magnifying glass over a joint, pill more study needed",
+      "seconds": 3.5
+    },
+    {
+      "text": "So, are you a knuckle cracker?",
+      "visual": "hero shrugs with a big question mark",
+      "seconds": 2.5
+    }
+  ],
+  "title": "Does Cracking Your Knuckles Cause Arthritis?",
+  "description": "MRI and ultrasound scans show a gas bubble suddenly forming in the joint fluid as a knuckle is pulled apart and cracks. Studies of hundreds of people found habitual knuckle crackers had no more hand arthritis than non-crackers, though other long-term effects still need more research.\n\nSources:\n1. Kawchuk GN et al. Real-time visualization of joint cavitation. PLoS One. 2015;10(4):e0119470. https://doi.org/10.1371/journal.pone.0119470\n2. Boutin RD et al. \"Knuckle Cracking\": Can Blinded Observers Detect Changes with Physical Examination and Sonography? Clin Orthop Relat Res. 2017;475(4):1265-1271. https://doi.org/10.1007/s11999-016-5215-3\n3. Rizvi A et al. Let's get a hand on this: Review of the clinical anatomy of \"knuckle cracking\". Clin Anat. 2018;31(6):942-945. https://doi.org/10.1002/ca.23243\n4. deWeber K et al. Knuckle cracking and hand osteoarthritis. J Am Board Fam Med. 2011;24(2):169-174. https://doi.org/10.3122/jabfm.2011.02.100156\n5. Castellanos J, Axelrod D. Effect of habitual knuckle cracking on hand function. Ann Rheum Dis. 1990;49(5):308-309. https://doi.org/10.1136/ard.49.5.308",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#knucklecracking",
+    "#humanbody"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Kawchuk GN, Fryer J, Jaremko JL, et al. PLoS One, 2015;10(4):e0119470",
+      "url": "https://doi.org/10.1371/journal.pone.0119470",
+      "claim": "Real-time MRI of metacarpophalangeal (knuckle) joints under traction: rapid cavity inception at the time of joint separation and sound production; synovial joints"
+    },
+    {
+      "citation": "Boutin RD, Netto AP, Nakamura D, et al. Clinical Orthopaedics and Related Research, 2017;475(4):1265-1271",
+      "url": "https://doi.org/10.1007/s11999-016-5215-3",
+      "claim": "Ultrasound: during cracking an echogenic focus appears de novo in the joint during distraction (audible crack as reference); future studies should examine long-term outcomes"
+    },
+    {
+      "citation": "Rizvi A, Loukas M, Oskouian RJ, Tubbs RS. Clinical Anatomy, 2018;31(6):942-945",
+      "url": "https://doi.org/10.1002/ca.23243",
+      "claim": "Review: agreement that a bubble forms as part of knuckle cracking; observational studies have failed to show an association with osteoarthritis; other associations come from fewer, small studies"
+    },
+    {
+      "citation": "deWeber K, Olszewski M, Ortolano R. Journal of the American Board of Family Medicine, 2011;24(2):169-174",
+      "url": "https://doi.org/10.3122/jabfm.2011.02.100156",
+      "claim": "Case-control study of 215 people: OA prevalence similar in knuckle crackers (18.1%) and non-crackers (21.5%); habitual knuckle cracking does not seem to be a risk factor for hand OA"
+    },
+    {
+      "citation": "Castellanos J, Axelrod D. Annals of the Rheumatic Diseases, 1990;49(5):308-309",
+      "url": "https://doi.org/10.1136/ard.49.5.308",
+      "claim": "300 patients: no increased preponderance of hand arthritis in habitual knuckle crackers vs non-crackers (other hand effects reported; disputed by Boutin 2017)"
+    }
+  ],
+  "verified": true
+}
