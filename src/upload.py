@@ -30,7 +30,7 @@ import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from .config import ROOT, load_config
+from .config import ROOT, content_key, load_config
 from .validate import validate_data
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
@@ -113,8 +113,10 @@ def published_row(date: str, cfg: dict) -> dict | None:
     return None
 
 
-def record_upload(data: dict, video_id: str, cfg: dict) -> None:
-    """Fill in video_id for the date's row in published.csv (adding the row if missing)."""
+def record_upload(data: dict, video_id: str, cfg: dict, key: str | None = None) -> None:
+    """Fill in video_id for this video's row in published.csv (adding the row if missing).
+    The `date` column holds the video's key: the date, or "<date>-<name>" for an extra video."""
+    key = key or data["date"]
     path = ROOT / cfg["paths"]["published_log"]
     fields = ["date", "series", "topic", "title", "video_id"]
     rows = []
@@ -122,11 +124,11 @@ def record_upload(data: dict, video_id: str, cfg: dict) -> None:
         with open(path, newline="", encoding="utf-8") as f:
             rows = list(csv.DictReader(f))
     for r in rows:
-        if r.get("date") == data["date"]:
+        if r.get("date") == key:
             r["video_id"] = video_id
             break
     else:
-        rows.append({"date": data["date"], "series": data["series"], "topic": data["topic"],
+        rows.append({"date": key, "series": data["series"], "topic": data["topic"],
                      "title": data["title"], "video_id": video_id})
     with open(path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
@@ -155,9 +157,10 @@ def preflight(json_path: Path, video: Path, cfg: dict, *, test: bool, force: boo
     if meta.get("final") and meta["final"] != video.name:
         raise UploadRefused(f"meta.json describes {meta['final']}, not {video.name}")
     if not test and not force:
-        row = published_row(data["date"], cfg)
+        key = content_key(json_path, data)
+        row = published_row(key, cfg)
         if row and row.get("video_id"):
-            raise UploadRefused(f"{data['date']} already uploaded as {row['video_id']} (use --force)")
+            raise UploadRefused(f"{key} already uploaded as {row['video_id']} (use --force)")
     return data
 
 
@@ -212,13 +215,17 @@ def upload(json_path: str | Path, *, video: str | Path | None = None, test: bool
     cfg = load_config()
     json_path = Path(json_path)
     data_peek = json.loads(json_path.read_text(encoding="utf-8"))
-    video = Path(video or ROOT / cfg["paths"]["output"] / data_peek["date"] / "final.mp4")
+    key = content_key(json_path, data_peek)
+    video = Path(video or ROOT / cfg["paths"]["output"] / key / "final.mp4")
     data = preflight(json_path, video, cfg, test=test, force=force)
 
-    when = None if test else publish_time(data["date"], cfg)
+    now_public = not test and data.get("publish") == "now"
+    when = None if (test or now_public) else publish_time(data["date"], cfg)
     body = build_body(data, cfg, test=test, publish_at=when)
-    result = {"date": data["date"], "video": str(video), "test": test, "body": body,
-              "publish_at_local": when.isoformat() if when else None}
+    if now_public:
+        body["status"]["privacyStatus"] = "public"
+    result = {"date": data["date"], "key": key, "video": str(video), "test": test, "body": body,
+              "publish_at_local": "now (public)" if now_public else (when.isoformat() if when else None)}
     if dry_run:
         result["dry_run"] = True
         return result
@@ -229,7 +236,7 @@ def upload(json_path: str | Path, *, video: str | Path | None = None, test: bool
     (video.parent / ("upload_test.json" if test else "upload.json")).write_text(
         json.dumps(result, indent=2), encoding="utf-8")
     if record and not test:
-        record_upload(data, vid, cfg)
+        record_upload(data, vid, cfg, key)
     return result
 
 
