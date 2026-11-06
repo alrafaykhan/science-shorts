@@ -4,6 +4,7 @@
 // L(i) = line i start · Le(i) = line i end · Wd(word, line) = start of the first word in that line matching
 // the prefix (case/punctuation ignored; throws if it isn't there, so a rewritten script can't silently drift).
 export const T = { dur: 0, lines: [], words: [] };
+export const NOW = { t: 0 };   // current film time (set by main.js each frame; used by the animated host)
 const norm = (w) => String(w).toLowerCase().replace(/[^a-z0-9']+/g, '');
 
 export async function loadTiming() {
