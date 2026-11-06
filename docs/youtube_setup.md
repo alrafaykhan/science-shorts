@@ -68,6 +68,16 @@ Keep these private. Don't paste them in chats, issues, or commits.
 
 ---
 
+## Series playlists (one-time token refresh)
+Each upload is also added to its series playlist ("What Happens to Your Body If…", "Myth vs Fact",
+"What If… Space", "What If… Nature"; created automatically, public). Adding to playlists needs
+one more permission than uploading, so a token made before this feature only uploads (the playlist
+step is skipped with a warning; videos still go up normally). To turn playlists on:
+1. Re-run Step 5 with the latest `src/get_token.py` (it now also asks for "Manage your YouTube
+   account"; allow it).
+2. Replace the GitHub secret `YT_REFRESH_TOKEN` with the new value (Step 6). The client ID and
+   secret stay the same.
+
 ## ⚠️ Important: Google's API audit (videos stuck on private)
 Google locks videos uploaded through the API to **private** for new, unaudited projects.
 Until your project passes the free **YouTube API Services audit**, a scheduled video will

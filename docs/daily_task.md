@@ -54,6 +54,12 @@ The three videos of one day must be on **clearly different topics**.
   "and", "where"), so the visuals keep moving while the voice flows.
 - **Open on the most interesting moment**, not on background. No "In this video…".
 - **Original writing only:** never copy another creator's script, shots or catchphrases.
+- **End question (about 1 in 3 videos, only when it fits naturally):** the last line may be a short
+  question to the viewer that invites a comment, e.g. "Would you rather lose the Sun's light or its
+  gravity first?" or "Did you already know this one?". Rules: it is an opinion / would-you-rather /
+  "did you know" question, never a factual claim and never misleading; it comes after the payoff;
+  it counts toward the 85–100 words. Don't write "subscribe" or "follow" in the script: the
+  closing card asks for that automatically.
 
 ## 3. Write `<file>.json`
 Follow the schema in CLAUDE.md exactly (`schemas/content.schema.json`). Rules the validator

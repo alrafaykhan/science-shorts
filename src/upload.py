@@ -176,7 +176,7 @@ def youtube_client():
         raise UploadRefused(f"missing env vars: {', '.join(missing)} (see docs/youtube_setup.md)")
     creds = Credentials(None, refresh_token=os.environ["YT_REFRESH_TOKEN"], token_uri=TOKEN_URI,
                         client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
-                        scopes=SCOPES)
+                        scopes=None)  # no scope on refresh = everything the token was granted
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
@@ -212,6 +212,39 @@ def do_upload(youtube, video: Path, body: dict, max_retries: int = 8) -> str:
     return response["id"]
 
 
+def find_or_create_playlist(youtube, title: str, description: str) -> str:
+    req = youtube.playlists().list(part="snippet", mine=True, maxResults=50)
+    while req is not None:
+        resp = req.execute()
+        for item in resp.get("items", []):
+            if item["snippet"]["title"].strip().lower() == title.strip().lower():
+                return item["id"]
+        req = youtube.playlists().list_next(req, resp)
+    created = youtube.playlists().insert(part="snippet,status", body={
+        "snippet": {"title": title, "description": description, "defaultLanguage": "en"},
+        "status": {"privacyStatus": "public"},
+    }).execute()
+    return created["id"]
+
+
+def add_to_series_playlist(youtube, video_id: str, data: dict, cfg: dict) -> dict:
+    """Best effort: never fails the upload. Returns what happened, for upload.json."""
+    title = (cfg["youtube"].get("playlists") or {}).get(data["series"])
+    if not title:
+        return {"skipped": "no playlist configured for this series"}
+    try:
+        pid = find_or_create_playlist(youtube, _clean(title),
+                                      f"Arkeon Science Shorts: {_clean(title)}. Every fact sourced; sources in each video.")
+        youtube.playlistItems().insert(part="snippet", body={"snippet": {
+            "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
+        return {"playlist_id": pid, "title": title}
+    except Exception as e:  # e.g. 403 insufficientPermissions with an upload-only token
+        msg = f"{type(e).__name__}: {str(e)[:300]}"
+        print(f"[upload] WARNING: could not add to playlist '{title}' ({msg}). "
+              "Re-run src/get_token.py for a token with the 'youtube' scope.", file=sys.stderr)
+        return {"error": msg, "title": title}
+
+
 def upload(json_path: str | Path, *, video: str | Path | None = None, test: bool = False,
            dry_run: bool = False, force: bool = False, record: bool = True) -> dict:
     cfg = load_config()
@@ -232,9 +265,12 @@ def upload(json_path: str | Path, *, video: str | Path | None = None, test: bool
         result["dry_run"] = True
         return result
 
-    vid = do_upload(youtube_client(), video, body)
+    yt = youtube_client()
+    vid = do_upload(yt, video, body)
     result.update(video_id=vid, url=f"https://youtube.com/shorts/{vid}",
                   uploaded_at=dt.datetime.now(dt.timezone.utc).isoformat())
+    if not test:
+        result["playlist"] = add_to_series_playlist(yt, vid, data, cfg)
     (video.parent / ("upload_test.json" if test else "upload.json")).write_text(
         json.dumps(result, indent=2), encoding="utf-8")
     if record and not test:

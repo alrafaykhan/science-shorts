@@ -21,7 +21,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from .config import ROOT
+from .config import ROOT, load_config
 from .voice import Word
 
 ENGINE = ROOT / "engine2d"
@@ -134,7 +134,9 @@ def render2d(data: dict, shots_file: Path, words: list[Word], durations: list[fl
         "lines": [{"text": ln["text"], "caps": caps_for([w for w in words if scene_index(w) == ln["i"]])}
                   for ln in lines],
     }, indent=1), encoding="utf-8")
-    (proj / "data" / "lines.json").write_text(json.dumps({"duration": total, "lines": lines}, indent=1), encoding="utf-8")
+    end_card = float(load_config()["video"].get("end_card", 0))
+    (proj / "data" / "lines.json").write_text(json.dumps({"duration": total, "end_card": end_card, "lines": lines},
+                                                         indent=1), encoding="utf-8")
     (proj / "data" / "words.json").write_text(json.dumps(wj, indent=1), encoding="utf-8")
     shutil.copy(voice_wav, proj / "data" / "narration.wav")
 
@@ -162,7 +164,6 @@ def check(json_path: str | Path, out_dir: str | Path | None = None) -> Path:
     """Fast check of a shot list WITHOUT voice: estimated timing, engine check, contact sheet.
     Prints the sheet path; look at every frame before committing."""
     from .captions import estimate_words, scene_durations
-    from .config import load_config
 
     json_path = Path(json_path).resolve()
     data = json.loads(json_path.read_text(encoding="utf-8"))
@@ -179,7 +180,7 @@ def check(json_path: str | Path, out_dir: str | Path | None = None) -> Path:
     tokens = data["script"].split()
     speech = len(tokens) / 2.6                       # ~2.6 words/s narration
     words = estimate_words(tokens, 0.0, speech)
-    total = round(speech + cfg["video"].get("end_padding", 0.8), 3)
+    total = round(speech + cfg["video"].get("end_padding", 0.8) + cfg["video"].get("end_card", 0), 3)
     durs, mode = scene_durations(data["scenes"], words, total)
 
     proj = out_dir / "engine2d_build"
@@ -193,7 +194,8 @@ def check(json_path: str | Path, out_dir: str | Path | None = None) -> Path:
     (proj / "script.json").write_text(json.dumps({"title": data["title"], "music": "none", "lines": [
         {"text": ln["text"], "caps": caps_for([w for w in words if line_of[id(w)] == ln["i"]])} for ln in lines]}),
         encoding="utf-8")
-    (proj / "data" / "lines.json").write_text(json.dumps({"duration": total, "lines": lines}), encoding="utf-8")
+    (proj / "data" / "lines.json").write_text(json.dumps(
+        {"duration": total, "end_card": float(cfg["video"].get("end_card", 0)), "lines": lines}), encoding="utf-8")
     (proj / "data" / "words.json").write_text(json.dumps(wj), encoding="utf-8")
     env = dict(os.environ, CHROME=chrome)
     out = _run(["node", "tools/capture.mjs", "check"], proj, env, "2D shot check")

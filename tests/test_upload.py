@@ -129,3 +129,45 @@ def test_slot_hours():
     assert [slot_hour(k, CFG) for k in ("2026-11-09", "2026-11-09-2", "2026-11-09-3", "2026-11-09-extra")] == [6, 10, 17, 6]
     now = dt.datetime(2026, 11, 8, 12, 0, tzinfo=UTC)
     assert up.publish_time("2026-11-09", CFG, now, hour=17).isoformat() == "2026-11-09T17:00:00+05:00"
+
+
+class _Exec:
+    def __init__(self, v): self.v = v
+    def execute(self): return self.v() if callable(self.v) else self.v
+
+
+class _FakeYT:
+    def __init__(self, existing=(), deny=False):
+        self.existing, self.deny, self.created, self.added = list(existing), deny, [], []
+    def playlists(self): return self
+    def playlistItems(self): return _Items(self)
+    def list(self, **kw): return _Exec({"items": [{"id": i, "snippet": {"title": t}} for i, t in self.existing]})
+    def list_next(self, req, resp): return None
+    def insert(self, part, body):
+        def go():
+            if self.deny:
+                raise PermissionError("insufficientPermissions")
+            self.created.append(body["snippet"]["title"]); return {"id": "PLnew"}
+        return _Exec(go)
+
+
+class _Items:
+    def __init__(self, yt): self.yt = yt
+    def insert(self, part, body):
+        def go():
+            if self.yt.deny:
+                raise PermissionError("insufficientPermissions")
+            self.yt.added.append((body["snippet"]["playlistId"], body["snippet"]["resourceId"]["videoId"])); return {}
+        return _Exec(go)
+
+
+def test_playlist_reuses_existing_or_creates_and_never_fails():
+    d = dict(SAMPLE, series="body_if")
+    yt = _FakeYT(existing=[("PLbody", "What Happens to Your Body If…")])
+    assert up.add_to_series_playlist(yt, "vid1", d, CFG)["playlist_id"] == "PLbody"
+    assert yt.added == [("PLbody", "vid1")] and yt.created == []
+    yt = _FakeYT()
+    assert up.add_to_series_playlist(yt, "vid2", dict(SAMPLE, series="myth_fact"), CFG)["playlist_id"] == "PLnew"
+    assert yt.created == ["Myth vs Fact"]
+    res = up.add_to_series_playlist(_FakeYT(deny=True), "vid3", d, CFG)   # upload-only token
+    assert "error" in res
