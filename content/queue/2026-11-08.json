@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-08",
+  "series": "nature_if",
+  "topic": "What if all bees and pollinators vanished? (over 3/4 of leading food crops rely partly on animal pollination; about 35% of crop production volume)",
+  "hook": "What if every bee and pollinator on Earth vanished?",
+  "script": "What if every bee and pollinator on Earth vanished? Your plate would look very different. More than three quarters of the world's leading food crops rely, at least in part, on animals like bees to pollinate them. Think fruits, vegetables and seeds. And together, those crops make up about 35 percent of the world's crop production by volume. Here's the twist: it's not just honeybees. There are more than 20,000 species of bees, plus other insects and animals that pollinate too. So, which food would you miss most?",
+  "scenes": [
+    {
+      "text": "What if every bee vanished?",
+      "visual": "bee buzzing around a flower in a sunny field, then it fades away leaving an empty flower",
+      "seconds": 3.5
+    },
+    {
+      "text": "Your plate would look different",
+      "visual": "a dinner plate full of fruit and vegetables, items start disappearing",
+      "seconds": 2.5
+    },
+    {
+      "text": "More than three quarters (3/4) of leading crops",
+      "visual": "pie chart filling to more than three quarters, crop icons around it",
+      "seconds": 4.5
+    },
+    {
+      "text": "Rely at least in part on animals like bees",
+      "visual": "bee flying from flower to flower carrying pollen dots",
+      "seconds": 3
+    },
+    {
+      "text": "Fruits, vegetables and seeds",
+      "visual": "apple, tomato and seed icons popping in one by one",
+      "seconds": 3
+    },
+    {
+      "text": "About 35% of crop production by volume",
+      "visual": "bar chart: 35 percent bar of total crop volume",
+      "seconds": 4.5
+    },
+    {
+      "text": "Twist: not just honeybees",
+      "visual": "one honeybee, then many different bee shapes appear",
+      "seconds": 3
+    },
+    {
+      "text": "More than 20,000 bee species",
+      "visual": "counter climbing to 20,000 with many small bees swarming",
+      "seconds": 4
+    },
+    {
+      "text": "Which food would you miss most?",
+      "visual": "plate with fruit and a question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "What If Every Bee Disappeared?",
+  "description": "More than three quarters of the world's leading food crops rely at least in part on animal pollination, and those crops make up about 35% of global crop production by volume. Honeybees are not alone: there are more than 20,000 species of bees, plus other insects and animals that pollinate.\n\nSources:\n1. Klein AM et al. Importance of pollinators in changing landscapes for world crops. Proc R Soc B. 2007;274(1608):303-313. https://doi.org/10.1098/rspb.2006.3721\n2. FAO. Pollination. Food and Agriculture Organization of the United Nations. https://www.fao.org/pollination/en/\n3. IPBES. Press release: Pollinators vital to our food supply under threat (2016). https://www.ipbes.net/article/press-release-pollinators-vital-our-food-supply-under-threat\n4. The University of Queensland. 7 things you didn't know about bees (Contact magazine, 2023). https://stories.uq.edu.au/contact-magazine/2023/7-things-you-didnt-know-about-bees/index.html",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#bees",
+    "#nature",
+    "#food"
+  ],
+  "music_mood": "nature",
+  "sources": [
+    {
+      "citation": "Klein AM et al., Proceedings of the Royal Society B, 2007;274:303-313",
+      "url": "https://doi.org/10.1098/rspb.2006.3721",
+      "claim": "Fruit, vegetable or seed production from 87 of the leading global food crops is dependent upon animal pollination, while 28 crops do not rely on it (87 of 115, about 76%); 35% of global production volume comes from crops that depend on pollinators"
+    },
+    {
+      "citation": "FAO, Pollination (Food and Agriculture Organization of the United Nations)",
+      "url": "https://www.fao.org/pollination/en/",
+      "claim": "3/4 of the world's most productive crop plants depend, at least in part, on pollinators; 35% of world crop production (volume) is affected by bees, birds, bats and other pollinators"
+    },
+    {
+      "citation": "IPBES, press release on the pollinators assessment, 2016",
+      "url": "https://www.ipbes.net/article/press-release-pollinators-vital-our-food-supply-under-threat",
+      "claim": "More than three-quarters of the world's food crops rely at least in part on pollination by insects and other animals; pollinated crops include fruit, vegetables, seeds, nuts and oils; there are more than 20,000 species of wild bees alone"
+    },
+    {
+      "citation": "The University of Queensland, Contact magazine, 2023",
+      "url": "https://stories.uq.edu.au/contact-magazine/2023/7-things-you-didnt-know-about-bees/index.html",
+      "claim": "There are over 20,700 different bee species that have been discovered and described by science"
+    }
+  ],
+  "verified": true
+}
