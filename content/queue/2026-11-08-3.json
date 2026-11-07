@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-08",
+  "series": "body_if",
+  "topic": "What happens to your body when you get goosebumps? (arrector pili muscles; the same nerve also wakes hair stem cells in mice)",
+  "hook": "What happens to your body when you get goosebumps?",
+  "script": "What happens to your body when you get goosebumps? Each hair on your skin has a tiny muscle attached to it. When you're cold, nerves signal those muscles to contract, and they pull your hairs upright, making little bumps. In animals with thick fur, raised hair traps a layer of air that helps keep them warm. But here's the twist: a 2020 study in mice found that same nerve also reaches hair stem cells. With longer cold, those stem cells woke up and grew new hair. Do you get goosebumps easily?",
+  "scenes": [
+    {
+      "text": "What happens when you get goosebumps?",
+      "visual": "hero in a cold snowy scene, shivering, arm close-up",
+      "seconds": 3.5
+    },
+    {
+      "text": "Each hair has a tiny muscle",
+      "visual": "skin cross-section: hair follicle with a tiny muscle attached",
+      "seconds": 3.5
+    },
+    {
+      "text": "Cold: nerves signal the muscle",
+      "visual": "thermometer drops, nerve signal travels to the muscle",
+      "seconds": 3
+    },
+    {
+      "text": "Muscle contracts, hair stands up",
+      "visual": "muscle squeezes and the hair tilts upright",
+      "seconds": 3
+    },
+    {
+      "text": "Little bumps",
+      "visual": "skin surface rises into small bumps around each hair",
+      "seconds": 2.5
+    },
+    {
+      "text": "Thick fur traps warm air",
+      "visual": "furry animal with fur fluffed up, warm air layer",
+      "seconds": 4
+    },
+    {
+      "text": "Twist (2020): same nerve reaches stem cells",
+      "visual": "nerve branches to hair stem cells glowing, mouse icon, 2020",
+      "seconds": 4.5
+    },
+    {
+      "text": "Longer cold: they woke up and grew",
+      "visual": "stem cells glow and a new hair grows, IN MICE label",
+      "seconds": 3.5
+    },
+    {
+      "text": "Do you get goosebumps easily?",
+      "visual": "arm with goosebumps and a question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "The Surprising Science of Goosebumps",
+  "description": "Goosebumps happen when tiny muscles attached to your hair follicles contract after a nerve signal, pulling hairs upright. In furry animals the raised hair traps insulating air. A 2020 study in mice found the same nerve also connects directly to hair follicle stem cells, and longer cold made them grow new hair.\n\nSources:\n1. Shwartz Y et al. Cell types promoting goosebumps form a niche to regulate hair follicle stem cells. Cell. 2020;182(3):578-593. https://doi.org/10.1016/j.cell.2020.06.031\n2. Pascalau R, Kuruvilla R. A hairy end to a chilling event. Cell. 2020;182(3):539-541. https://doi.org/10.1016/j.cell.2020.07.004\n3. Harvard Gazette. The hair-raising reason for goosebumps is revealed (July 2020). https://news.harvard.edu/gazette/story/2020/07/the-hair-raising-reason-for-goosebumps-is-revealed/\n4. Fujiwara H et al. The basement membrane of hair follicle stem cells is a muscle cell niche. Cell. 2011;144(4):577-589. https://doi.org/10.1016/j.cell.2011.01.014",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#body",
+    "#skin",
+    "#biology"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Shwartz Y et al., Cell, 2020;182(3):578-593",
+      "url": "https://doi.org/10.1016/j.cell.2020.06.031",
+      "claim": "Goosebumps require the hair follicle, the arrector pili muscle and the sympathetic nerve; with cold, sympathetic nerve impulses trigger APM contraction; the erected hair traps air to create a layer of insulation; sympathetic nerves form synapse-like structures with hair follicle stem cells; mice exposed to cold produced new hairs within less than 2 weeks"
+    },
+    {
+      "citation": "Pascalau R, Kuruvilla R (Johns Hopkins), Cell, 2020;182(3):539-541",
+      "url": "https://doi.org/10.1016/j.cell.2020.07.004",
+      "claim": "Sympathetic nerves, arrector pili muscles and hair follicles form a unit that causes goosebumps; muscle-anchored nerves form synapse-like connections with hair follicle stem cells to promote hair regeneration in response to cold"
+    },
+    {
+      "citation": "Harvard Gazette, July 2020",
+      "url": "https://news.harvard.edu/gazette/story/2020/07/the-hair-raising-reason-for-goosebumps-is-revealed/",
+      "claim": "The muscle contracts, causing the hair to stand on end; cold triggers sympathetic neurons to send a nerve signal; goosebumps might protect animals with thick fur from the cold; the nerve formed a direct connection to hair follicle stem cells; with prolonged cold the stem cells activate and grow new hair; findings in mice"
+    },
+    {
+      "citation": "Fujiwara H et al., Cell, 2011;144(4):577-589",
+      "url": "https://doi.org/10.1016/j.cell.2011.01.014",
+      "claim": "The hair follicle associates with the arrector pili muscle that is responsible for piloerection (goosebumps)"
+    }
+  ],
+  "verified": true
+}
