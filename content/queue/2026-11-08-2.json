@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-08",
+  "series": "myth_fact",
+  "topic": "Myth: lightning never strikes the same place twice (it often does; the Empire State Building is hit more than 20 times a year on average)",
+  "hook": "Does lightning really never strike the same place twice?",
+  "script": "Does lightning really never strike the same place twice? That old saying is a myth. In fact, lightning often strikes the same place again and again, especially tall, pointy, isolated objects. The best example is a famous skyscraper, the Empire State Building in New York. On average, it gets hit by lightning more than 20 times every single year. So if a place has been struck before, it can absolutely be struck again. Weather scientists at NOAA and NASA both agree. So, did you believe this one?",
+  "scenes": [
+    {
+      "text": "Never the same place twice?",
+      "visual": "night storm, lightning bolt hits a spot on the ground",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: the old saying",
+      "visual": "myth card with the saying, red X slams, MYTH pill",
+      "seconds": 2.5
+    },
+    {
+      "text": "FACT: it often strikes the same place again",
+      "visual": "same spot hit by a bolt again and again, FACT pill",
+      "seconds": 3.5
+    },
+    {
+      "text": "Especially tall, pointy, isolated objects",
+      "visual": "tall lone tower on flat ground attracting bolts",
+      "seconds": 3
+    },
+    {
+      "text": "A famous skyscraper: Empire State Building",
+      "visual": "generic tall skyscraper silhouette with antenna at night",
+      "seconds": 3
+    },
+    {
+      "text": "On average: more than 20 times a year",
+      "visual": "skyscraper antenna hit by bolts while a counter climbs past 20, calendar year",
+      "seconds": 4.5
+    },
+    {
+      "text": "Struck before? Can be struck again",
+      "visual": "tall tree on a hill hit twice",
+      "seconds": 4.5
+    },
+    {
+      "text": "NOAA and NASA agree",
+      "visual": "two labels agreeing with check marks under a storm cloud",
+      "seconds": 3
+    },
+    {
+      "text": "Did you believe this one?",
+      "visual": "storm cloud with a question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "Lightning Never Strikes Twice? Myth Busted",
+  "description": "The saying 'lightning never strikes the same place twice' is a myth: lightning often strikes the same place repeatedly, especially tall, pointy, isolated objects. The Empire State Building is hit by lightning more than 20 times a year on average.\n\nSources:\n1. NOAA National Weather Service. Lightning Myths. https://www.weather.gov/safety/lightning-myths\n2. NOAA National Severe Storms Laboratory. Severe Weather 101: Lightning FAQ. https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/\n3. NASA Scientific Visualization Studio. Where Does Lightning Strike? https://svs.gsfc.nasa.gov/30872/\n4. Empire State Building. Through Still and Storm: Our Favorite ESB Weather Shots. https://esbnyc.com/blog/through-still-and-storm-our-favorite-esb-weather-shots-empire-state-building",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#lightning",
+    "#mythbusting",
+    "#weather"
+  ],
+  "music_mood": "mystery",
+  "sources": [
+    {
+      "citation": "NOAA National Weather Service, Lightning Myths",
+      "url": "https://www.weather.gov/safety/lightning-myths",
+      "claim": "Myth: lightning never strikes the same place twice. Fact: lightning often strikes the same place repeatedly, especially if it's a tall, pointy, isolated object; the Empire State Building is hit an average of 23 times a year"
+    },
+    {
+      "citation": "NOAA National Severe Storms Laboratory, Severe Weather 101: Lightning FAQ",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/",
+      "claim": "Lightning does hit the same spot (or almost the same spot) more than once, contrary to folk wisdom; partly chance, partly site features such as height"
+    },
+    {
+      "citation": "NASA Scientific Visualization Studio, Where Does Lightning Strike?",
+      "url": "https://svs.gsfc.nasa.gov/30872/",
+      "claim": "Lightning often strikes the same place repeatedly, especially tall, pointy, and isolated objects; according to NOAA the Empire State Building is hit approximately 23 times a year"
+    },
+    {
+      "citation": "Empire State Building official blog",
+      "url": "https://esbnyc.com/blog/through-still-and-storm-our-favorite-esb-weather-shots-empire-state-building",
+      "claim": "Lightning strikes the Empire State Building an average of 25 times per year"
+    }
+  ],
+  "verified": true
+}
