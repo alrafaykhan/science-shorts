@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-09",
+  "series": "body_if",
+  "topic": "What happens to your body's cells over time? (red blood cells last about 120 days, gut lining renews every 4-5 days, cortex neurons are as old as you)",
+  "hook": "What happens to your body's cells over time?",
+  "script": "What happens to your body's cells over time? Many are constantly replaced. Your red blood cells last about 120 days before they're removed. The lining of your intestine is renewed even faster, about every 4 to 5 days. But here's the twist: some of your cells stay with you for life. Using carbon left in the air by Cold War nuclear bomb tests, scientists dated the neurons in the outer layer of the human brain, and found they're as old as the person. Did you know this one?",
+  "scenes": [
+    {
+      "text": "What happens to your cells over time?",
+      "visual": "hero standing with an x-ray body full of tiny cells and a clock",
+      "seconds": 3.5
+    },
+    {
+      "text": "Many are constantly replaced",
+      "visual": "cells popping out and new ones popping in, cycling arrows",
+      "seconds": 3
+    },
+    {
+      "text": "Red blood cells: about 120 days",
+      "visual": "red blood cell discs flowing, calendar 120 days",
+      "seconds": 4.5
+    },
+    {
+      "text": "Intestine lining: renewed even faster (4–5)",
+      "visual": "intestine lining with finger-like villi, new cells sliding up, 4-5 days",
+      "seconds": 4.5
+    },
+    {
+      "text": "Twist: some cells stay for life",
+      "visual": "brain glowing, lock icon, twist label",
+      "seconds": 3.5
+    },
+    {
+      "text": "Cold War bomb-test carbon dated them",
+      "visual": "carbon atom labelled C-14 and a timeline of the 1950s and 1960s",
+      "seconds": 5
+    },
+    {
+      "text": "Cortex neurons: as old as the person",
+      "visual": "brain outer layer with neurons, label as old as you, birthday cake candles",
+      "seconds": 5
+    },
+    {
+      "text": "Did you know this one?",
+      "visual": "question mark over the brain",
+      "seconds": 3.5
+    }
+  ],
+  "title": "Which Cells in Your Body Never Get Replaced?",
+  "description": "Many of your cells are constantly replaced: red blood cells last about 120 days and the intestinal lining renews every 4-5 days. But carbon-14 dating, made possible by Cold War nuclear bomb tests, showed that neurons in the human cerebral cortex are as old as the person.\n\nSources:\n1. Piomelli S, Seaman C. Mechanism of red blood cell aging: relationship of cell density and cell age. Am J Hematol. 1993;42(1):46-52. https://doi.org/10.1002/ajh.2830420110\n2. el-Mekawi S, Yagil R, Meyerstein N. Effect of oxidative stress on avian erythrocytes. J Basic Clin Physiol Pharmacol. 1993;4(3):199-211. https://doi.org/10.1515/jbcpp.1993.4.3.199\n3. van der Flier LG, Clevers H. Stem cells, self-renewal, and differentiation in the intestinal epithelium. Annu Rev Physiol. 2009;71:241-260. https://doi.org/10.1146/annurev.physiol.010908.163145\n4. Zhang Z, Huang J. Intestinal stem cells - types and markers. Cell Biol Int. 2013;37(5):406-414. https://doi.org/10.1002/cbin.10049\n5. Spalding KL et al. Retrospective birth dating of cells in humans. Cell. 2005;122(1):133-143. https://doi.org/10.1016/j.cell.2005.04.028\n6. Bhardwaj RD et al. Neocortical neurogenesis in humans is restricted to development. PNAS. 2006;103(33):12564-12568. https://doi.org/10.1073/pnas.0605177103\n7. Rakic P. Neurogenesis in adult primate neocortex: an evaluation of the evidence. Nat Rev Neurosci. 2002;3(1):65-71. https://doi.org/10.1038/nrn700",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#body",
+    "#cells",
+    "#brain"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Piomelli S, Seaman C, American Journal of Hematology, 1993",
+      "url": "https://doi.org/10.1002/ajh.2830420110",
+      "claim": "The human red cell has a life span of 120 days, after which it is removed from the circulation"
+    },
+    {
+      "citation": "el-Mekawi S et al., Journal of Basic and Clinical Physiology and Pharmacology, 1993",
+      "url": "https://doi.org/10.1515/jbcpp.1993.4.3.199",
+      "claim": "Human red blood cells survive 120 days in the circulation"
+    },
+    {
+      "citation": "van der Flier LG, Clevers H, Annual Review of Physiology, 2009",
+      "url": "https://doi.org/10.1146/annurev.physiol.010908.163145",
+      "claim": "The mammalian intestine is covered by a single layer of epithelial cells that is renewed every 4-5 days"
+    },
+    {
+      "citation": "Zhang Z, Huang J, Cell Biology International, 2013",
+      "url": "https://doi.org/10.1002/cbin.10049",
+      "claim": "Intestinal epithelium is a rapidly cycling tissue, renewing every 4-5 days under normal conditions"
+    },
+    {
+      "citation": "Spalding KL et al., Cell, 2005",
+      "url": "https://doi.org/10.1016/j.cell.2005.04.028",
+      "claim": "Nuclear weapons testing increased atmospheric 14C; 14C in genomic DNA dates when cells were born; in the adult human cortex nonneuronal cells are exchanged, but occipital neurons are as old as the individual"
+    },
+    {
+      "citation": "Bhardwaj RD et al., PNAS, 2006",
+      "url": "https://doi.org/10.1073/pnas.0605177103",
+      "claim": "Using 14C from Cold War nuclear bomb tests integrated in DNA, neurons in the human cerebral neocortex are not generated in adulthood at detectable levels but are generated perinatally"
+    },
+    {
+      "citation": "Rakic P, Nature Reviews Neuroscience, 2002",
+      "url": "https://doi.org/10.1038/nrn700",
+      "claim": "Reviews and questions the scientific basis of claims of continuous neuron genesis and turnover in the adult primate neocortex"
+    }
+  ],
+  "verified": true
+}
