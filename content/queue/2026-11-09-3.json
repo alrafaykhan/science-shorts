@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-09",
+  "series": "space_if",
+  "topic": "What if you stood on Mars? (about 38% of Earth's gravity, 687-day year, ~95% CO2 air at under 1% of Earth's pressure, average below -50 C)",
+  "hook": "What if you stood on the surface of Mars?",
+  "script": "What if you stood on the surface of Mars? First, you'd feel much lighter, because Mars's gravity is only about 38 percent of Earth's. A day there lasts just over 24 and a half hours, but one Mars year takes 687 Earth days, almost twice as long as ours. Now take a deep breath. Actually, don't. The air is about 95 percent carbon dioxide, and its pressure is less than 1 percent of Earth's. And it's cold: the average temperature is below minus 50 degrees Celsius. So, would you still visit Mars?",
+  "scenes": [
+    {
+      "text": "What if you stood on Mars?",
+      "visual": "red Mars landscape with rocks and a small flag pole, planet in the sky",
+      "seconds": 3
+    },
+    {
+      "text": "Gravity: about 38% of Earth's",
+      "visual": "two scales: Earth 100% bar vs Mars 38% bar, feather-light jump arc",
+      "seconds": 4.5
+    },
+    {
+      "text": "A day: just over 24 and a half hours",
+      "visual": "24-hour clock sweeping a little past 24.5 hours",
+      "seconds": 4
+    },
+    {
+      "text": "A year: 687 Earth days",
+      "visual": "Mars orbit around the sun, calendar 687 days, almost twice as long",
+      "seconds": 4.5
+    },
+    {
+      "text": "Take a deep breath? Don't",
+      "visual": "lungs icon with a red X, thin air dots",
+      "seconds": 2.5
+    },
+    {
+      "text": "Air: about 95% carbon dioxide",
+      "visual": "pie chart 95 percent CO2",
+      "seconds": 3.5
+    },
+    {
+      "text": "Pressure: less than 1% of Earth's",
+      "visual": "two pressure gauges: Earth full, Mars almost empty",
+      "seconds": 4
+    },
+    {
+      "text": "Average: below −50 °C",
+      "visual": "thermometer dropping below minus 50 with frost",
+      "seconds": 3.5
+    },
+    {
+      "text": "Would you still visit Mars?",
+      "visual": "Mars with a question mark",
+      "seconds": 2.5
+    }
+  ],
+  "title": "What If You Stood on Mars?",
+  "description": "Mars's gravity is about 38% of Earth's, a day lasts just over 24.5 hours, and a year takes 687 Earth days. The air is about 95% carbon dioxide at less than 1% of Earth's surface pressure, and the average temperature is below -50 C.\n\nSources:\n1. NASA Goddard Space Flight Center (NSSDCA). Mars Fact Sheet. https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html\n2. ESA. Facts about Mars (Mars Express). https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Facts_about_Mars\n3. NASA Science. Mars: Facts. https://science.nasa.gov/mars/facts/\n4. NASA Goddard Space Flight Center (NSSDCA). Earth Fact Sheet. https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mars",
+    "#space",
+    "#astronomy"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA NSSDCA, Mars Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+      "claim": "Surface gravity 3.73 m/s2, ratio to Earth 0.380; length of day 24.6597 hours; orbital period 686.980 days (ratio 1.881); surface pressure 6.36 mb; CO2 95.1% of the atmosphere; average temperature about -59 C"
+    },
+    {
+      "citation": "ESA, Facts about Mars",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Facts_about_Mars",
+      "claim": "Gravity 3.711 m/s2 (about one third of Earth's); Martian day 24 hours 37 minutes; Martian year 687 Earth days; average temperature -55 C; atmosphere 95.32% carbon dioxide; pressure 6.35 mbar, less than one hundredth of Earth's"
+    },
+    {
+      "citation": "NASA Science, Mars: Facts",
+      "url": "https://science.nasa.gov/mars/facts/",
+      "claim": "Mars rotates once every 24.6 hours; a year on Mars is 687 Earth days; thin atmosphere mostly carbon dioxide, nitrogen and argon"
+    },
+    {
+      "citation": "NASA NSSDCA, Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+      "claim": "Earth surface gravity and surface pressure (about 1014 mb), used for the Mars-to-Earth comparison"
+    }
+  ],
+  "verified": true
+}
