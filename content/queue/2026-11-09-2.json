@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-09",
+  "series": "myth_fact",
+  "topic": "Myth: the Great Wall of China is visible from space (not to the naked eye from low Earth orbit; photos need long lenses)",
+  "hook": "Can you really see the Great Wall from space?",
+  "script": "Can you really see the Great Wall from space? It's often called the only human-made structure you can see from orbit, but that's actually a myth. NASA says the wall generally can't be seen with the unaided eye, even from low Earth orbit. Astronauts who have looked for it say it's next to impossible to spot with the naked eye. Photos from the space station only caught small sections of it, and only by using long, powerful camera lenses. So, did you believe this one too?",
+  "scenes": [
+    {
+      "text": "The Great Wall from space?",
+      "visual": "Earth from orbit with the space station passing over, magnifier over a thin wall line",
+      "seconds": 3.5
+    },
+    {
+      "text": "MYTH: the only structure visible from orbit",
+      "visual": "myth card with the saying, red X slams, MYTH pill",
+      "seconds": 5
+    },
+    {
+      "text": "FACT: NASA says not to the unaided eye",
+      "visual": "orbit window view of land, eye icon with a cross, FACT pill, NASA label",
+      "seconds": 5
+    },
+    {
+      "text": "Astronauts: next to impossible to spot",
+      "visual": "space station window, an eye searching the ground, question marks",
+      "seconds": 4.5
+    },
+    {
+      "text": "Photos caught only small sections",
+      "visual": "photo frame showing a tiny thin wall segment",
+      "seconds": 4
+    },
+    {
+      "text": "Using long, powerful lenses",
+      "visual": "long telephoto camera lens at the window zooming in",
+      "seconds": 4
+    },
+    {
+      "text": "Did you believe this one?",
+      "visual": "Earth with a question mark",
+      "seconds": 3.5
+    }
+  ],
+  "title": "Can You See the Great Wall From Space? Myth Busted",
+  "description": "The Great Wall of China is often called the only human-made structure visible from space, but NASA says it generally can't be seen with the unaided eye even from low Earth orbit. Astronauts describe it as next to impossible to spot, and space-station photos caught only small sections using long lenses.\n\nSources:\n1. NASA. China's Wall Less Great in View from Space (2005). https://www.nasa.gov/vision/space/workinginspace/great_wall.html\n2. NASA. Great Wall (image article, Expedition 10). https://www.nasa.gov/image-article/great-wall/\n3. ESA. Great Wall of China (image, 2018, astronaut Alexander Gerst). https://www.esa.int/ESA_Multimedia/Images/2018/06/Great_Wall_of_China",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#mythbusting",
+    "#greatwall"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA, China's Wall Less Great in View from Space, 2005",
+      "url": "https://www.nasa.gov/vision/space/workinginspace/great_wall.html",
+      "claim": "The Great Wall, frequently billed as the only man-made object visible from space, generally isn't, at least to the unaided eye in low Earth orbit; China's astronaut Yang Liwei said he couldn't see it and Leroy Chiao said he didn't see it; the first confirmed photo from the ISS used a 180mm lens and showed small sections of the wall"
+    },
+    {
+      "citation": "NASA, Great Wall (image article)",
+      "url": "https://www.nasa.gov/image-article/great-wall/",
+      "claim": "Despite myths to the contrary, the wall is difficult or impossible to see from Earth orbit without the high-powered lenses used for this photo"
+    },
+    {
+      "citation": "ESA, Great Wall of China (image, June 2018)",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2018/06/Great_Wall_of_China",
+      "claim": "ESA astronaut Alexander Gerst: 'Next to impossible with the naked eye. But I tried with an 800 mm tele lens.'"
+    }
+  ],
+  "verified": true
+}
