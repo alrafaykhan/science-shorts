@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-10",
+  "series": "nature_if",
+  "topic": "What if a tsunami crossed the ocean? (jet-plane speed but barely noticeable in deep water; slows and grows near land; sea can drain away first; first wave often not the largest)",
+  "hook": "What if a tsunami crossed the ocean?",
+  "script": "What if a tsunami crossed the ocean? Most start with a big earthquake under the sea, which suddenly shoves the water up. Out in the deep ocean, the waves can move as fast as a jet plane, but they're barely noticeable. Then, near land, they slow down and grow taller. Sometimes the sea drains away first, showing the ocean floor, reefs and fish. That's a natural warning sign. And a tsunami is a series of waves, where the first often isn't the largest, and they can keep coming for hours. Would you have spotted the warning?",
+  "scenes": [
+    {
+      "text": "Tsunami crosses the ocean?",
+      "visual": "ocean at night-blue, small wave ring spreading across a globe-like ocean map",
+      "seconds": 3
+    },
+    {
+      "text": "Big earthquake shoves the water up",
+      "visual": "cross-section: sea floor block jumps up, water column bulges above it, shock lines",
+      "seconds": 4
+    },
+    {
+      "text": "Deep ocean: fast as a jet plane",
+      "visual": "long low wave racing across deep water while a jet plane flies alongside at the same pace",
+      "seconds": 4
+    },
+    {
+      "text": "Barely noticeable",
+      "visual": "small boat bobbing over a very gentle bump in deep water, magnifier on the tiny bump",
+      "seconds": 3
+    },
+    {
+      "text": "Near land: slows and grows taller",
+      "visual": "cross-section: sea floor rises toward the coast, the wave shortens and towers higher, speed arrow shrinks",
+      "seconds": 4
+    },
+    {
+      "text": "Sea drains away: reefs and fish",
+      "visual": "beach with water pulling back, exposing sea floor, coral reef and flopping fish",
+      "seconds": 5
+    },
+    {
+      "text": "A natural warning sign",
+      "visual": "warning triangle over the exposed beach, people icon running uphill arrow",
+      "seconds": 3
+    },
+    {
+      "text": "Series of waves: first often not the largest",
+      "visual": "three wave crests in a row arriving at the coast, the second taller than the first, clock ticking hours",
+      "seconds": 6
+    },
+    {
+      "text": "Would you spot the warning?",
+      "visual": "exposed beach with question mark and warning triangle",
+      "seconds": 3
+    }
+  ],
+  "title": "What If a Tsunami Crossed the Ocean?",
+  "description": "Most tsunamis start with a big earthquake under the sea. In the deep ocean they can move as fast as a jet plane yet are barely noticeable; near land they slow down and grow taller. Sometimes the sea drains away first, a natural warning sign, and a tsunami is a series of waves where the first is often not the largest.\n\nSources:\n1. NOAA National Weather Service. Tsunami: About Tsunamis. https://www.weather.gov/safety/tsunami-about\n2. NOAA U.S. Tsunami Warning Centers. Tsunami FAQ. https://www.tsunami.gov/?page=tsunamiFAQ\n3. U.S. Geological Survey, Pacific Coastal and Marine Science Center. Life of a Tsunami. https://www.usgs.gov/centers/pcmsc/life-tsunami\n4. U.S. Geological Survey. In depth: Surprising tsunamis caused by explosive eruption in Tonga. https://www.usgs.gov/centers/pcmsc/news/depth-surprising-tsunamis-caused-explosive-eruption-tonga\n5. UNESCO Intergovernmental Oceanographic Commission. What are tsunamis? https://tsunami.ioc.unesco.org/whataretsunamis",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#tsunami",
+    "#ocean",
+    "#nature"
+  ],
+  "music_mood": "mystery",
+  "sources": [
+    {
+      "citation": "NOAA National Weather Service, Tsunami: About Tsunamis",
+      "url": "https://www.weather.gov/safety/tsunami-about",
+      "claim": "'Most tsunamis are caused by large earthquakes below or near the ocean floor'; 'In the deep ocean, tsunamis are barely noticeable but can move as fast as a jet plane, over 500 mph'; 'As the waves slow down, they can grow in height'; 'before the water rushes on land, it will drain away suddenly, showing the ocean floor, reefs and fish'; 'The first wave to reach the shore may not be the largest'; 'may last for hours'"
+    },
+    {
+      "citation": "NOAA U.S. Tsunami Warning Centers, Tsunami FAQ",
+      "url": "https://www.tsunami.gov/?page=tsunamiFAQ",
+      "claim": "'can move as fast as a jet plane, over 500 mph'; waves 'may be barely noticeable'; 'As the waves enter shallow water near land and slow down... they grow in height'; water 'will suddenly recede, showing the ocean floor, reefs, and fish'; 'A tsunami is a series of waves'; 'The first wave may not be the last or the largest'"
+    },
+    {
+      "citation": "USGS Pacific Coastal and Marine Science Center, Life of a Tsunami",
+      "url": "https://www.usgs.gov/centers/pcmsc/life-tsunami",
+      "claim": "near submarine earthquakes the seafloor is uplifted, 'pushing the entire water column up and down'; speed 'varies as the square root of the water depth'; amplitude increases near shore; trough first 'will appear as the sea receeding far from shore. This is a common natural warning sign'; 'the first amplitude and surge (runup) of a tsunami is often not the largest'; 'many arrivals... rather than... a single wave'"
+    },
+    {
+      "citation": "USGS, In depth: Surprising tsunamis caused by explosive eruption in Tonga (2022)",
+      "url": "https://www.usgs.gov/centers/pcmsc/news/depth-surprising-tsunamis-caused-explosive-eruption-tonga",
+      "claim": "Pacific tsunami waves travel 'between 450 and 500 miles per hour, comparable to the speed of a commercial airliner'; speed depends on depth"
+    },
+    {
+      "citation": "UNESCO IOC Tsunami Programme, What are tsunamis?",
+      "url": "https://tsunami.ioc.unesco.org/whataretsunamis",
+      "claim": "earthquakes that move the seafloor vertically cause tsunamis; 'barely noticeable in the open ocean'; speeds over 800 km/h falling to around 40 km/h at the shore; 'waves build in height as they approach the shore'; receding water is a natural warning sign; a series of waves, 'often the first isn't the largest', arriving for several hours"
+    }
+  ],
+  "verified": true
+}
