@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-10",
+  "series": "body_if",
+  "topic": "What happens in your body when you hiccup? (diaphragm contracts, vocal cords snap shut; babies hiccup in the womb)",
+  "hook": "What happens in your body when you hiccup?",
+  "script": "What happens in your body when you hiccup? Your diaphragm, your main breathing muscle, suddenly contracts on its own and pulls in a quick breath. A split second later, your vocal cords snap shut and stop the air, and that sudden stop makes the hic sound. Here's the twist: you were doing this before you were born. Babies hiccup in the womb, and it can be seen on ultrasound. Hiccups are most common early in life, and scientists still haven't proven exactly why we have them. Do you hiccup a lot?",
+  "scenes": [
+    {
+      "text": "What happens when you hiccup?",
+      "visual": "hero in a room jolts with a hic, speech bubble HIC",
+      "seconds": 3.5
+    },
+    {
+      "text": "Your diaphragm: main breathing muscle",
+      "visual": "x-ray chest with lungs and the dome-shaped diaphragm highlighted",
+      "seconds": 3.5
+    },
+    {
+      "text": "It suddenly contracts on its own",
+      "visual": "diaphragm jerks down, air rushes into the lungs",
+      "seconds": 3.5
+    },
+    {
+      "text": "Vocal cords snap shut: HIC!",
+      "visual": "throat close-up, vocal cords slam closed, air arrows stop, big HIC burst",
+      "seconds": 5
+    },
+    {
+      "text": "Twist: before you were born",
+      "visual": "simple womb shape with a curled baby silhouette",
+      "seconds": 3
+    },
+    {
+      "text": "Babies hiccup in the womb (ultrasound)",
+      "visual": "ultrasound-style fan image with the baby hiccupping, small jolts",
+      "seconds": 4
+    },
+    {
+      "text": "Most common early in life",
+      "visual": "timeline baby to adult with hiccup marks thickest at the baby end",
+      "seconds": 3
+    },
+    {
+      "text": "Why? Not proven yet",
+      "visual": "question marks around the diaphragm",
+      "seconds": 3
+    },
+    {
+      "text": "Do you hiccup a lot?",
+      "visual": "hero with a question mark",
+      "seconds": 2.5
+    }
+  ],
+  "title": "What Actually Happens When You Hiccup?",
+  "description": "A hiccup is a sudden, involuntary contraction of the diaphragm followed a split second later by the vocal cords snapping shut, which makes the 'hic' sound. Babies hiccup before birth, hiccups are most common early in life, and why we have them is still not proven.\n\nSources:\n1. Howes D. Hiccups: a new explanation for the mysterious reflex. BioEssays. 2012;34(6):451-453. https://doi.org/10.1002/bies.201100194\n2. Whitehead K et al. Event-related potentials following contraction of respiratory muscles in pre-term and full-term infants. Clin Neurophysiol. 2019;130(12):2216-2221. https://doi.org/10.1016/j.clinph.2019.09.008\n3. Szigeti N, Fábián G. Prolonged hiccups causing worsened quality of life. Orv Hetil. 2005;146(41):2117-2119. https://pubmed.ncbi.nlm.nih.gov/16304805/\n4. Gaertner VD et al. Intrapulmonary volume changes during hiccups versus spontaneous breaths in a preterm infant. Neonatology. 2022;119(4):525-529. https://doi.org/10.1159/000524194\n5. Ito T et al. Influence of fetal hiccups on Doppler blood flow waveform of fetal arteries. J Neonatal Perinatal Med. 2023;16(2):221-226. https://doi.org/10.3233/NPM-210929",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#body",
+    "#hiccups",
+    "#biology"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Howes D, BioEssays, 2012",
+      "url": "https://doi.org/10.1002/bies.201100194",
+      "claim": "A hiccup activates the respiratory muscles, mainly the diaphragm; the name comes from the sound made by the abrupt closure of the vocal cords about 35 ms after inspiration starts; hiccups are seen on ultrasound in the fetus in utero; most prevalent in newborns; the proposed purpose has no proof yet"
+    },
+    {
+      "citation": "Whitehead K et al., Clinical Neurophysiology, 2019",
+      "url": "https://doi.org/10.1016/j.clinph.2019.09.008",
+      "claim": "Hiccups are involuntary contractions of respiratory muscles, primarily the diaphragm, frequent throughout the human perinatal period"
+    },
+    {
+      "citation": "Szigeti N, Fábián G, Orvosi Hetilap, 2005 (English abstract)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16304805/",
+      "claim": "Hiccups are involuntary spasmodic contractions of the diaphragm and intercostal muscles leading to cessation of inspiration due to an abrupt closure of the glottis"
+    },
+    {
+      "citation": "Gaertner VD et al., Neonatology, 2022",
+      "url": "https://doi.org/10.1159/000524194",
+      "claim": "Hiccups occur at all ages but are most common during fetal development; the physiologic correlate of hiccups has never been established"
+    },
+    {
+      "citation": "Ito T et al., Journal of Neonatal-Perinatal Medicine, 2023",
+      "url": "https://doi.org/10.3233/NPM-210929",
+      "claim": "Fetal hiccups recorded in normal fetuses between the 34th and 40th gestational weeks using Doppler ultrasound"
+    }
+  ],
+  "verified": true
+}
