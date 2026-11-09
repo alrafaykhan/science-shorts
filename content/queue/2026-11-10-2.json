@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-10",
+  "series": "myth_fact",
+  "topic": "Myth: bats are blind (bats can see; many also use echolocation)",
+  "hook": "Are bats really blind?",
+  "script": "Are bats really blind? You've probably heard people say blind as a bat, but that's a myth. Bats are not blind. They have small eyes with very sensitive vision, and some bats can see better than we can in dim light. But many bats also have a second trick called echolocation. They send out calls and use the echoes to find obstacles and catch insects in the dark. Many bats use both. Next time someone says blind as a bat, you'll know better. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "Are bats really blind?",
+      "visual": "bat silhouette flying in front of the moon at night",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: the saying people repeat",
+      "visual": "myth card with the saying, red X, MYTH pill",
+      "seconds": 3.5
+    },
+    {
+      "text": "FACT: bats can see",
+      "visual": "cute bat face with big open eyes, FACT pill",
+      "seconds": 2.5
+    },
+    {
+      "text": "Small eyes, very sensitive vision",
+      "visual": "close-up of a bat eye with a glow, dim night scene",
+      "seconds": 3
+    },
+    {
+      "text": "Some see better than us in dim light",
+      "visual": "dim forest scene: human eye sees little, bat sees shapes",
+      "seconds": 4
+    },
+    {
+      "text": "Second trick: echolocation",
+      "visual": "bat sends out sound arcs",
+      "seconds": 3
+    },
+    {
+      "text": "Calls and echoes find obstacles and insects",
+      "visual": "sound waves bounce off a moth and a branch back to the bat",
+      "seconds": 5
+    },
+    {
+      "text": "Many: both at once",
+      "visual": "eye icon plus sound waves icon combined",
+      "seconds": 3
+    },
+    {
+      "text": "Did you believe this one?",
+      "visual": "bat with a question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "Are Bats Really Blind? Myth Busted",
+  "description": "'Blind as a bat' is a myth: bats are not blind. They have small eyes with very sensitive vision, some can see better than humans in dim light, and many also use echolocation to find obstacles and catch insects in the dark.\n\nSources:\n1. U.S. Geological Survey. Are bats blind? (FAQ). https://www.usgs.gov/faqs/are-bats-blind\n2. U.S. National Park Service. Bat Myth Busters. https://www.nps.gov/subjects/bats/myth-busters.htm\n3. U.S. National Park Service. Bats and Bear Gulch Cave (Pinnacles National Park). https://www.nps.gov/articles/bats-bear-gulch-cave.htm",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#bats",
+    "#mythbusting",
+    "#animals"
+  ],
+  "music_mood": "mystery",
+  "sources": [
+    {
+      "citation": "USGS FAQ, Are bats blind?",
+      "url": "https://www.usgs.gov/faqs/are-bats-blind",
+      "claim": "No, bats are not blind; bats have small eyes with very sensitive vision, which helps them see in conditions we might consider pitch black; they don't have the sharp and colorful vision humans have; bats raise the pulse rate of their echolocation calls when catching insects"
+    },
+    {
+      "citation": "U.S. National Park Service, Bat Myth Busters",
+      "url": "https://www.nps.gov/subjects/bats/myth-busters.htm",
+      "claim": "Myth: bats are blind. Bats can see and have pretty good eyesight; some bats use echolocation to 'see' obstacles and catch prey in low light conditions"
+    },
+    {
+      "citation": "U.S. National Park Service, Bats and Bear Gulch Cave",
+      "url": "https://www.nps.gov/articles/bats-bear-gulch-cave.htm",
+      "claim": "Bats not only 'see' the world with echolocation, but they have good eyesight; some bats can see better than humans in dim light"
+    }
+  ],
+  "verified": true
+}
