@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-11",
+  "series": "space_if",
+  "topic": "What if you fell into a black hole? (event horizon traps even light; spaghettification; a small black hole stretches you apart before the edge, a supermassive one lets you cross first)",
+  "hook": "What if you fell into a black hole?",
+  "script": "What if you fell into a black hole? Its gravity is so strong that past its edge, the event horizon, nothing, not even light, can escape. As you fall, gravity pulls harder on your feet than on your head, so you'd get stretched like a noodle. Scientists really call it spaghettification. Near a small black hole, that would rip you apart before you even reached the edge. But near a supermassive one, you could cross the edge in one piece, though deeper inside, the stretching would still win. Which one would you pick?",
+  "scenes": [
+    {
+      "text": "Falling into a black hole?",
+      "visual": "space with stars, black hole with glowing orange ring, small astronaut drifting toward it",
+      "seconds": 3
+    },
+    {
+      "text": "Gravity this strong",
+      "visual": "gravity well arrows pulling inward toward the black hole",
+      "seconds": 2
+    },
+    {
+      "text": "Event horizon: not even light escapes",
+      "visual": "dashed circle labelled event horizon; light rays curve in and vanish",
+      "seconds": 5
+    },
+    {
+      "text": "Feet pulled harder than head",
+      "visual": "astronaut feet-first, long arrow at feet, short arrow at head",
+      "seconds": 4
+    },
+    {
+      "text": "Stretched like a noodle",
+      "visual": "astronaut stretches tall and thin like a noodle",
+      "seconds": 3
+    },
+    {
+      "text": "Scientists call it spaghettification",
+      "visual": "big word SPAGHETTIFICATION with a noodle-stretched astronaut",
+      "seconds": 3
+    },
+    {
+      "text": "Small black hole: ripped apart first",
+      "visual": "small black hole; astronaut stretched thin and breaks into dots before the dashed edge (non-graphic)",
+      "seconds": 4
+    },
+    {
+      "text": "Supermassive: one piece at first",
+      "visual": "huge black hole edge filling the screen; astronaut crosses intact, then stretches further in",
+      "seconds": 7
+    },
+    {
+      "text": "Small or supermassive: your pick?",
+      "visual": "small and huge black holes side by side with question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "What If You Fell Into a Black Hole?",
+  "description": "Past a black hole's event horizon nothing, not even light, can escape. Falling in, gravity pulls harder on the part of you nearer the hole, stretching you like a noodle: spaghettification. A small black hole would stretch you apart before the horizon, while at a supermassive one you could cross the horizon in one piece before the stretching takes over deeper inside.\n\nSources:\n1. NASA Science. What Happens When Something Gets 'Too Close' to a Black Hole? https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole/\n2. NASA Science. New NASA Black Hole Visualization Takes Viewers Beyond the Brink (2024). https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/\n3. NASA Science. Black Holes. https://science.nasa.gov/universe/black-holes/\n4. Chandra X-ray Center (Harvard-Smithsonian). Black Hole Primer. https://chandra.cfa.harvard.edu/blackhole/\n5. Chandra X-ray Center. Q&A: Would an astronaut be crushed by a black hole? https://chandra.cfa.harvard.edu/resources/faq/black_hole/bhole-48.html\n6. Pinochet J. The little robot, black holes, and spaghettification. 2022. arXiv:2203.04759. https://arxiv.org/abs/2203.04759",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#blackhole",
+    "#astronomy"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Science, What Happens When Something Gets 'Too Close' to a Black Hole?",
+      "url": "https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole/",
+      "claim": "event horizon: 'This is the point of no return, or the boundary surrounding a black hole beyond which nothing, not even light, can escape.' Spaghettification: 'the part closer to the black hole will feel a stronger gravitational pull', stretching an object into 'a long, thin shape'."
+    },
+    {
+      "citation": "NASA Science, New NASA Black Hole Visualization Takes Viewers Beyond the Brink (2024)",
+      "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+      "claim": "'Infalling objects stretch out like noodles, a process astrophysicists call spaghettification.' Stellar-mass black holes have 'stronger tidal forces, which can rip apart approaching objects before they get to the horizon.' 'If you have the choice, you want to fall into a supermassive black hole.' 'Once the camera crosses the horizon, its destruction by spaghettification is just 12.8 seconds away.'"
+    },
+    {
+      "citation": "NASA Science, Black Holes",
+      "url": "https://science.nasa.gov/universe/black-holes/",
+      "claim": "gravity so strong that 'nothing – not even light – can escape'; spaghettification: matter 'squeezed horizontally and stretched vertically, resembling a noodle'"
+    },
+    {
+      "citation": "Chandra X-ray Center (Harvard-Smithsonian Center for Astrophysics), Black Hole Primer",
+      "url": "https://chandra.cfa.harvard.edu/blackhole/",
+      "claim": "'This boundary is called the event horizon.' No visible light, X-rays, other radiation 'nor any particle' can get out; event horizon described as the 'point of no return'"
+    },
+    {
+      "citation": "Chandra X-ray Center, Q&A on astronauts falling into a black hole",
+      "url": "https://chandra.cfa.harvard.edu/resources/faq/black_hole/bhole-48.html",
+      "claim": "gravity is stronger on the side of the astronaut nearest the black hole, stretching the body (tidal forces); for a 10-solar-mass black hole 'the gravity in the vicinity of the black hole would pull a person apart before it crushed him/her'"
+    },
+    {
+      "citation": "Pinochet J., The little robot, black holes, and spaghettification, 2022 (arXiv:2203.04759, physics education)",
+      "url": "https://arxiv.org/abs/2203.04759",
+      "claim": "tidal stretching 'known as spaghettification'; 'supermassive holes do not generate spaghetti, at least in the outer region of the horizon'; for a stellar black hole 'long before reaching the horizon, LR will be spaghettified'; an astronaut crossing a supermassive horizon 'would not at first feel anything... but the tidal forces would gradually increase and the astronaut would begin to spaghettified'"
+    }
+  ],
+  "verified": true
+}
