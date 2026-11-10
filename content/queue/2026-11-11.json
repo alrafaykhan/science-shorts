@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-11",
+  "series": "body_if",
+  "topic": "What happens to your ears on a plane? (middle-ear air space, pressure difference across the eardrum, eardrum bulges or pulls in, swallowing or yawning opens the eustachian tube)",
+  "hook": "What happens to your ears on a plane?",
+  "script": "What happens to your ears on a plane? Behind each eardrum is a small air space called the middle ear. When the plane climbs or comes down, the air pressure outside changes, so the pressure on both sides of your eardrum stops matching. The eardrum can bulge out or get pulled in, and your ears may feel full, sound muffled, or even hurt. Then you swallow or yawn, a tiny tube to your throat opens, and air flows until the pressure evens out. A stuffy nose from a cold makes this more likely. Does this happen every flight?",
+  "scenes": [
+    {
+      "text": "Your ears on a plane?",
+      "visual": "plane in the sky, then a person's head in profile with the ear glowing",
+      "seconds": 3
+    },
+    {
+      "text": "Small air space behind the eardrum",
+      "visual": "ear cross-section: ear canal, eardrum membrane, air pocket of the middle ear highlighted",
+      "seconds": 4
+    },
+    {
+      "text": "Plane climbs or comes down",
+      "visual": "plane climbing then descending along a path with an altitude gauge",
+      "seconds": 3
+    },
+    {
+      "text": "Pressure outside changes: both sides stop matching",
+      "visual": "ear cross-section with pressure arrows outside growing larger than the arrows inside the middle ear",
+      "seconds": 5
+    },
+    {
+      "text": "Bulges out or gets pulled in",
+      "visual": "the eardrum membrane flexing out then in",
+      "seconds": 4
+    },
+    {
+      "text": "Full, muffled, or even hurting",
+      "visual": "head profile with muffled sound waves and a small pain burst at the ear",
+      "seconds": 4
+    },
+    {
+      "text": "Swallow or yawn: tiny tube opens",
+      "visual": "cross-section: the tube from the middle ear to the throat opens, air dots flow, eardrum flattens, gauges match",
+      "seconds": 6
+    },
+    {
+      "text": "Stuffy nose from a cold: more likely",
+      "visual": "the tube shown blocked by congestion with a tissue icon",
+      "seconds": 3
+    },
+    {
+      "text": "Does this happen every flight?",
+      "visual": "plane with question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "What Happens to Your Ears on a Plane?",
+  "description": "When a plane climbs or descends, the air pressure outside changes and no longer matches the air in your middle ear, so the eardrum can bulge or be pulled in, making ears feel full, muffled or sore. Swallowing or yawning opens the eustachian tube so air can flow in or out and even out the pressure.\n\nSources:\n1. MedlinePlus (U.S. National Library of Medicine). Ear - blocked at high altitudes. https://medlineplus.gov/ency/article/002077.htm\n2. MedlinePlus (U.S. National Library of Medicine). Ear barotrauma. https://medlineplus.gov/ency/article/001064.htm\n3. Bhattacharya S, Singh A, Marzo RR. \"Airplane ear\" - A neglected yet preventable problem. AIMS Public Health. 2019;6(3):320-325. https://pmc.ncbi.nlm.nih.gov/articles/PMC6779601/\n4. National Institute on Deafness and Other Communication Disorders (NIH). Ear Infections in Children. https://www.nidcd.nih.gov/health/ear-infections-children",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#ears",
+    "#flying"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "MedlinePlus, Ear - blocked at high altitudes (U.S. National Library of Medicine)",
+      "url": "https://medlineplus.gov/ency/article/002077.htm",
+      "claim": "'The air pressure outside of your body changes as altitude changes.' 'This creates a difference in pressure on the two sides of the eardrum.' The middle ear is the space behind the eardrum; the eustachian tube connects it to the back of the nose and upper throat. 'Swallowing or yawning opens the eustachian tube and allows air to flow into or out of the middle ear.' 'This helps equalize pressure on either side of the eardrum.'"
+    },
+    {
+      "citation": "MedlinePlus, Ear barotrauma (U.S. National Library of Medicine)",
+      "url": "https://medlineplus.gov/ency/article/001064.htm",
+      "claim": "pressure differences between the inside and outside of the eardrum during flying; exam may show 'a slight outward bulge or inward pull of the eardrum'; symptoms include ear discomfort or pain, slight hearing loss, a feeling of fullness or stuffiness; a congested nose from allergies or colds raises the risk"
+    },
+    {
+      "citation": "Bhattacharya S, Singh A, Marzo RR. AIMS Public Health, 2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6779601/",
+      "claim": "'the air pressure in our middle ear cavity is nearly equivalent to that of the external ear canal'; occurs 'when the airplane is ascending or descending'; 'the tympanic membrane may be pulled inside due to the pressure gradient'; 'outward bulging of the tympanic membrane'; symptoms 'discomfort, pain, and fullness in ear', 'muffled sounds'; 'chewing gum and swallowing activate the muscles that make patent the eustachian tubes'; common cold and nasal congestion listed as risk factors"
+    },
+    {
+      "citation": "NIDCD (NIH), Ear Infections in Children",
+      "url": "https://www.nidcd.nih.gov/health/ear-infections-children",
+      "claim": "'The eustachian tube is a small passageway that connects the upper part of the throat to the middle ear.' Its job is to supply fresh air to the middle ear and keep air pressure at a steady level between the nose and the ear."
+    }
+  ],
+  "verified": true
+}
