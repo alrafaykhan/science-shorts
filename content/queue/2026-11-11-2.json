@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-11",
+  "series": "myth_fact",
+  "topic": "Myth: ostriches bury their heads in the sand (they lie low with head and neck flat on the ground; from a distance it looks buried)",
+  "hook": "Do ostriches really bury their heads in sand?",
+  "script": "Do ostriches really bury their heads in sand? It's a popular myth, but ostriches don't do it. So where did the idea come from? When danger is near, an ostrich may lie down low and press its head and long neck flat to the ground to be less visible. Its pale head and neck blend in with the soil, so from a distance, it looks like the head is buried. But hiding isn't its only move. It can sprint up to 43 miles per hour and fight back with a powerful kick. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "Heads buried in sand?",
+      "visual": "savanna with an ostrich whose head disappears into a sand mound, big question mark",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: a popular saying",
+      "visual": "myth card with the sand-mound ostrich, red X and MYTH pill",
+      "seconds": 3
+    },
+    {
+      "text": "FACT: ostriches don't do it",
+      "visual": "ostrich standing tall, head up, FACT pill",
+      "seconds": 3
+    },
+    {
+      "text": "Where did the idea come from?",
+      "visual": "ostrich looking around, question mark",
+      "seconds": 2.5
+    },
+    {
+      "text": "Danger: lie low, neck flat to the ground",
+      "visual": "ostrich lowers its body and lays its head and neck flat on the ground as a predator silhouette appears far away",
+      "seconds": 5
+    },
+    {
+      "text": "Pale colour blends with the soil",
+      "visual": "close view: the pale head and neck fade into soil-coloured ground",
+      "seconds": 4
+    },
+    {
+      "text": "From a distance: looks buried",
+      "visual": "zoom out: from far away only the body is visible, as if the head were buried",
+      "seconds": 4
+    },
+    {
+      "text": "Not just hiding: up to 43 miles per hour",
+      "visual": "ostrich sprinting with speed lines and a speed gauge, then a powerful kick burst",
+      "seconds": 6
+    },
+    {
+      "text": "Did you believe this one?",
+      "visual": "standing ostrich with question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "Do Ostriches Really Bury Their Heads? Myth Busted",
+  "description": "Ostriches don't bury their heads in the sand. When danger is near they may lie low with their head and long neck pressed flat to the ground, and their pale head and neck blend with the soil, so from a distance the head looks buried. They can also sprint up to 43 miles per hour and defend themselves with a powerful kick.\n\nSources:\n1. San Diego Zoo Wildlife Alliance. Ostrich (Animals and Plants). https://animals.sandiegozoo.org/animals/ostrich\n2. Smithsonian's National Zoo & Conservation Biology Institute. How Fast Is an Ostrich? And More Fun Facts. https://nationalzoo.si.edu/animals/news/how-fast-ostrich-and-more-fun-facts\n3. Smithsonian's National Zoo & Conservation Biology Institute. Ostrich. https://nationalzoo.si.edu/animals/ostrich\n4. National Geographic. Ostrich (Animals). https://www.nationalgeographic.com/animals/birds/facts/ostrich",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#ostrich",
+    "#mythbusting",
+    "#animals"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "San Diego Zoo Wildlife Alliance, Ostrich",
+      "url": "https://animals.sandiegozoo.org/animals/ostrich",
+      "claim": "'Contrary to the popular myth, ostriches do not bury their heads in the sand!' When threatened it 'flops to the ground and remains still, with its head and neck flat on the ground in front of it.' 'Because the head and neck are lightly colored, they blend in with the color of the soil.' 'From a distance, it just looks like the ostrich has buried its head in the sand, because only the body is visible.' 'Ostriches can sprint in short bursts up to 43 miles per hour (70 kilometers per hour).' An adult 'attacks with a clawed foot that delivers a kick powerful enough to kill a lion.'"
+    },
+    {
+      "citation": "Smithsonian's National Zoo, How Fast Is an Ostrich? And More Fun Facts",
+      "url": "https://nationalzoo.si.edu/animals/news/how-fast-ostrich-and-more-fun-facts",
+      "claim": "Do ostriches bury their heads in the sand? 'No, this is a common misconception!' 'they may lie down low and press their long necks to the ground to become less visible.' 'Both of these behaviors have led to the myth that ostriches bury their heads in the sand.' 'sprint up to 43 mph'; 'ostriches stop predators with a powerful kick.'"
+    },
+    {
+      "citation": "Smithsonian's National Zoo, Ostrich",
+      "url": "https://nationalzoo.si.edu/animals/ostrich",
+      "claim": "head-lowering behavior 'may account for the popular myth that ostriches bury their heads in the sand'; ostriches can 'sprint up to 43 miles (69 kilometers) per hour'"
+    },
+    {
+      "citation": "National Geographic, Ostrich",
+      "url": "https://www.nationalgeographic.com/animals/birds/facts/ostrich",
+      "claim": "'Contrary to popular belief, ostriches do not bury their heads in the sand.' 'ostriches will lie low and press their long necks to the ground in an attempt to become less visible. Their plumage blends well with sandy soil and, from a distance, gives the appearance that they have buried their heads in the sand.' 'They can sprint up to 43 miles an hour'; kicks can kill a lion"
+    }
+  ],
+  "verified": true
+}
