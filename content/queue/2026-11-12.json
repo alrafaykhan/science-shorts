@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-12",
+  "series": "myth_fact",
+  "topic": "Myth: bananas grow on trees (the banana plant is a tree-like herb; its trunk is a pseudostem of leaf sheaths; each stem fruits once, then suckers replace it)",
+  "hook": "Do bananas really grow on trees?",
+  "script": "Do bananas really grow on trees? It looks that way, but it's a myth. A banana plant is not a tree. It's actually an herb, a very tree-like one. That trunk isn't wood at all. It's a soft fake stem, called a pseudostem, made of leaf sheaths packed tightly together. And here's the twist: each stem makes fruit only once. After that, it dies down, and new shoots called suckers grow up from underground to take its place. So next time, call it a banana plant. Did you know this one?",
+  "scenes": [
+    {
+      "text": "Bananas on trees?",
+      "visual": "tropical scene with a tall banana plant holding a bunch of bananas; big question mark",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: it only looks that way",
+      "visual": "myth card with a 'banana tree' drawing, red X and MYTH pill",
+      "seconds": 3
+    },
+    {
+      "text": "FACT: not a tree",
+      "visual": "banana plant with FACT pill; a real tree with wooden trunk crossed out beside it",
+      "seconds": 3
+    },
+    {
+      "text": "Actually an herb",
+      "visual": "herb leaf icon next to the banana plant, label HERB",
+      "seconds": 3
+    },
+    {
+      "text": "The trunk isn't wood",
+      "visual": "zoom on the trunk, wood-grain icon crossed out",
+      "seconds": 3
+    },
+    {
+      "text": "Soft pseudostem: leaf sheaths packed tight",
+      "visual": "cross-section of the pseudostem showing rings of leaf sheaths wrapped together",
+      "seconds": 6
+    },
+    {
+      "text": "Twist: fruit only once",
+      "visual": "the stem holds one bunch, counter ONCE",
+      "seconds": 3
+    },
+    {
+      "text": "Then it dies down; suckers take over",
+      "visual": "old stem wilts, small new shoots rise from the underground corm",
+      "seconds": 5
+    },
+    {
+      "text": "Did you know this one?",
+      "visual": "banana plant with question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "Do Bananas Really Grow on Trees? Myth Busted",
+  "description": "The banana plant is not a tree: it's a tree-like herb. Its 'trunk' is a soft pseudostem made of tightly packed leaf sheaths, and each stem fruits only once before dying down, when suckers from underground take its place.\n\nSources:\n1. UF/IFAS Extension Indian River County. Banana Growing - Florida (2020). https://blogs.ifas.ufl.edu/indianriverco/2020/06/03/growing-bananas-in-florida/\n2. University of California Agriculture and Natural Resources, Under the Solano Sun. Banana. https://ucanr.edu/blog/under-solano-sun/article/banana\n3. ProMusa (Bioversity International). Musapedia: the banana plant. https://www.promusa.org/musapedia",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#bananas",
+    "#mythbusting",
+    "#plants"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "UF/IFAS Extension Indian River County, Banana Growing - Florida, 2020",
+      "url": "https://blogs.ifas.ufl.edu/indianriverco/2020/06/03/growing-bananas-in-florida/",
+      "claim": "'Not really a tree, Banana plants have a trunk called the pseudostem.' 'Leaves are on a petiole which is wrapped around the pseudostem in layers forming a leaf sheath'; after fruiting 'that pseudostem will not produce any more fruit.' 'That trunk will die off.' 'This pseudostem rises from a corm from underground'; rhizomes that 'pop up above ground and begin making leaves... are called suckers or pups.'"
+    },
+    {
+      "citation": "UC Agriculture and Natural Resources, Under the Solano Sun: Banana",
+      "url": "https://ucanr.edu/blog/under-solano-sun/article/banana",
+      "claim": "'The banana (Musa) is not a tree.' 'It is a fast-growing herbaceous plant with a thick, but soft, pseudostem that is actually the unfurled leaves.'"
+    },
+    {
+      "citation": "ProMusa / Bioversity International, Musapedia",
+      "url": "https://www.promusa.org/musapedia",
+      "claim": "'The banana is a tree-like perennial herb.' 'It is an herb because the fruit-bearing stem dies down after the growing season.' 'What looks like a trunk is in fact a pseudostem formed by tightly packed leaf sheaths.' 'suckers, shoots arising from lateral buds on the rhizome, take over and develop into fruit-bearing stems'"
+    }
+  ],
+  "verified": true
+}
