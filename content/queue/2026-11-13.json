@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-13",
+  "series": "nature_if",
+  "topic": "What if you stood in the eye of a hurricane? (calm, light winds and often clear sky from sinking air; eyewall has the strongest winds; winds return from the opposite direction)",
+  "hook": "What if you stood in a hurricane's eye?",
+  "script": "What if you stood in a hurricane's eye? To be a hurricane, a storm's winds must reach 74 miles per hour, but right in the middle, it's surprisingly calm. The eye has light winds, and the sky is often clear, because the air there is sinking, which stops clouds from forming. Around it is the eyewall, a ring of tall thunderstorms with the strongest winds in the storm. And here's the catch: the calm doesn't last. When the other side of the eyewall arrives, the strongest winds come back, from the opposite direction. Would you trust that calm?",
+  "scenes": [
+    {
+      "text": "Standing in a hurricane's eye?",
+      "visual": "satellite-style top view of a spiral hurricane with a clear round eye; tiny person marker in the eye",
+      "seconds": 3
+    },
+    {
+      "text": "Winds of 74 miles per hour",
+      "visual": "wind gauge needle swinging to 74 mph with speed streaks",
+      "seconds": 4
+    },
+    {
+      "text": "The middle: surprisingly calm",
+      "visual": "zoom into the eye: calm blue patch, still flag",
+      "seconds": 3
+    },
+    {
+      "text": "Light winds, clear sky",
+      "visual": "inside the eye: blue sky overhead, gentle breeze, walls of cloud around",
+      "seconds": 3
+    },
+    {
+      "text": "Sinking air stops clouds",
+      "visual": "side cross-section: arrows of air sinking down the middle, clouds fade there",
+      "seconds": 4
+    },
+    {
+      "text": "Eyewall: the strongest winds",
+      "visual": "cross-section: tall thunderstorm ring around the eye with big wind arrows",
+      "seconds": 4
+    },
+    {
+      "text": "The catch: calm doesn't last",
+      "visual": "clock ticking over the calm eye, warning sign",
+      "seconds": 3
+    },
+    {
+      "text": "Other side arrives: opposite direction",
+      "visual": "top view: storm moves over the marker; wind arrows flip to the opposite direction",
+      "seconds": 5
+    },
+    {
+      "text": "Would you trust that calm?",
+      "visual": "calm eye with a question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "What If You Stood in a Hurricane's Eye?",
+  "description": "A hurricane's winds reach at least 74 mph, yet its eye is calm, with light winds and often clear skies because the air there sinks. The surrounding eyewall holds the strongest winds, and when the far side of the eyewall arrives, those winds return from the opposite direction.\n\nSources:\n1. NOAA JetStream. Tropical Cyclone Structure. https://www.noaa.gov/jetstream/tropical/tropical-cyclone-introduction/tropical-cyclone-structure\n2. NOAA National Hurricane Center. Glossary of NHC Terms. https://www.nhc.noaa.gov/aboutgloss.shtml\n3. NASA Earth Observatory. Hurricanes: The Greatest Storms on Earth. https://science.nasa.gov/earth/earth-observatory/hurricanes-the-greatest-storms-on-earth\n4. Environment and Climate Change Canada (archived). Hurricanes: Structure and Motion. https://www.canada.ca/en/environment-climate-change/services/archive/hurricanes/structure-and-motion.html\n5. University of Wisconsin-Madison SSEC, Wx Guys. Do all hurricanes have an eye? (2026). https://wxguys.ssec.wisc.edu/2026/08/31/hurricane-eye/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#hurricane",
+    "#weather",
+    "#nature"
+  ],
+  "music_mood": "nature",
+  "sources": [
+    {
+      "citation": "NOAA JetStream, Tropical Cyclone Structure",
+      "url": "https://www.noaa.gov/jetstream/tropical/tropical-cyclone-introduction/tropical-cyclone-structure",
+      "claim": "the eye is 'a relatively calm, generally clear area of sinking air and light winds'; 'This sinking air suppresses cloud formation, creating a pocket of generally clear air in the center.' 'The eyewall consists of a ring of tall thunderstorms that produce heavy rains and usually the strongest winds.' 'the storm is only half over, with dangerous eyewall winds returning shortly, this time from the opposite direction.'"
+    },
+    {
+      "citation": "NOAA National Hurricane Center, Glossary",
+      "url": "https://www.nhc.noaa.gov/aboutgloss.shtml",
+      "claim": "Hurricane: maximum sustained surface wind 'is 64 kt (74 mph or 119 km/hr) or more'; Eye: 'comparatively light winds'"
+    },
+    {
+      "citation": "NASA Earth Observatory, Hurricanes: The Greatest Storms on Earth",
+      "url": "https://science.nasa.gov/earth/earth-observatory/hurricanes-the-greatest-storms-on-earth",
+      "claim": "'when wind speeds reach 119 kilometers (74 miles) per hour, the storm is classified as a hurricane.' The eye is 'a cloud-free area of sinking air and light winds'; 'The eye is the calmest part of the storm.' The eyewall is 'a ring of tall thunderstorms that produce heavy rains and very strong winds.'"
+    },
+    {
+      "citation": "Environment and Climate Change Canada (archived), Hurricanes: Structure and Motion",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/archive/hurricanes/structure-and-motion.html",
+      "claim": "eye: 'an area of warm subsiding air that is generally free of clouds and weather'; 'Winds then drop to calm in the eye.' Eyewall: 'This is where the highest surface winds are found.' 'When the eyewall at the other side of the storm arrives, the winds increase almost instantaneously to their maximum value, and from the opposite direction.'"
+    },
+    {
+      "citation": "UW-Madison SSEC Wx Guys, Do all hurricanes have an eye? (2026)",
+      "url": "https://wxguys.ssec.wisc.edu/2026/08/31/hurricane-eye/",
+      "claim": "eye: 'comparatively calm weather, light winds, and low pressure'; 'Inside the eye, by contrast, air sinks gradually from above.' Eyewall 'contains the hurricane's strongest winds and most intense weather'"
+    }
+  ],
+  "verified": true
+}
