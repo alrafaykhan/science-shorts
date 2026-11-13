@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-14",
+  "series": "body_if",
+  "topic": "What happens to your eyes in the dark? (pupils widen; cones recover first, rods slower as their pigment rebuilds; full dark adaptation about 40 minutes or more)",
+  "hook": "What happens to your eyes in the dark?",
+  "script": "What happens to your eyes in the dark? First, muscles in your iris pull your pupils wider, letting more light into your eye. Then the light-sensing cells in your retina start adjusting. Your cones, which see color, recover first, but they can only improve so much. Your rods, which handle dim light, take longer, because they have to rebuild their light-sensing pigment. That's why you see better and better the longer you wait. Fully adjusting can take about 40 minutes or more. Have you ever timed it?",
+  "scenes": [
+    {
+      "text": "Eyes in the dark?",
+      "visual": "bedroom light switch flicks off, room goes dark, two eyes glowing",
+      "seconds": 3
+    },
+    {
+      "text": "Pupils pulled wider",
+      "visual": "close-up eye: iris muscles pull the pupil wide",
+      "seconds": 4
+    },
+    {
+      "text": "More light gets in",
+      "visual": "light rays entering the wide pupil",
+      "seconds": 2
+    },
+    {
+      "text": "Retina cells start adjusting",
+      "visual": "side view of the eye; retina at the back lights up",
+      "seconds": 3
+    },
+    {
+      "text": "Cones: color, recover first",
+      "visual": "cone cells, colored, sensitivity bar rises fast then flattens",
+      "seconds": 4
+    },
+    {
+      "text": "Rods: dim light, slower",
+      "visual": "rod cells, sensitivity bar rising slowly",
+      "seconds": 3
+    },
+    {
+      "text": "Rebuilding their pigment",
+      "visual": "pigment molecules refilling inside the rods",
+      "seconds": 3
+    },
+    {
+      "text": "Better and better: about 40 minutes or more",
+      "visual": "dark room slowly revealing more detail, clock to 40 minutes",
+      "seconds": 5
+    },
+    {
+      "text": "Ever timed it?",
+      "visual": "dark room with eyes and a stopwatch, question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "What Happens to Your Eyes in the Dark?",
+  "description": "In the dark, iris muscles widen your pupils to let in more light. Then your retina adapts: cones recover first but level off, while rods, built for dim light, take longer because their light-sensing pigment has to regenerate. Full dark adaptation can take about 40 minutes or more.\n\nSources:\n1. Kalloniatis M, Luu C. Light and Dark Adaptation. Webvision: The Organization of the Retina and Visual System (University of Utah). https://www.webvision.pitt.edu/book/part-viii-psychophysics-of-vision/light-and-dark-adaptation/\n2. Nigalye AK, Hess K, Pundlik SJ, Jeffrey BG, Cukras CA, Husain D. Dark Adaptation and Its Role in Age-Related Macular Degeneration. J Clin Med. 2022;11(5):1358. https://pmc.ncbi.nlm.nih.gov/articles/PMC8911214/\n3. Hall CA, Chilcott RP. Eyeing up the Future of the Pupillary Light Reflex in Neurodiagnostics. Diagnostics (Basel). 2018;8(1):19. https://pmc.ncbi.nlm.nih.gov/articles/PMC5872002/\n4. National Eye Institute (NIH). How the Eyes Work. https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#eyes",
+    "#vision"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Nigalye AK et al., J Clin Med, 2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8911214/",
+      "claim": "'The diameter of pupil increases with decreasing illumination'; 'Dark adaptation (DA) refers to the slow recovery of visual sensitivity in darkness'; 'the cone sensitivity recovers faster, however it cannot go beyond a threshold value'; rods 'take longer to recover'; 'rods modulate the responses to lower levels of light'; recovery of photopigment (recycling to 11-cis retinal); full recovery 'can be as about 40 to 50 min in rods after full photopigment bleach'"
+    },
+    {
+      "citation": "Hall CA, Chilcott RP, Diagnostics, 2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5872002/",
+      "claim": "pupil size is controlled by 'the antagonistic actions of the iris sphincter and dilator muscles'; 'the most powerful determinant of pupil size is ambient light level'"
+    },
+    {
+      "citation": "Kalloniatis M, Luu C, Webvision: Light and Dark Adaptation",
+      "url": "https://www.webvision.pitt.edu/book/part-viii-psychophysics-of-vision/light-and-dark-adaptation/",
+      "claim": "'The first curve reflects the cone mechanism'; 'The sensitivity of the rod pathway improves considerably after 5-10 minutes in the dark'; rods provide 'scotopic (night) vision'; 'the time course for dark adaptation and rhodopsin regeneration was the same'; minimum threshold reached 'after about forty minutes in the dark'"
+    },
+    {
+      "citation": "National Eye Institute (NIH), How the Eyes Work",
+      "url": "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work",
+      "claim": "'The iris (the colored part of the eye) controls how much light the pupil lets in.' The retina is 'a light-sensitive layer of tissue at the back of the eye'; photoreceptors turn light into electrical signals"
+    }
+  ],
+  "verified": true
+}
