@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-14",
+  "series": "space_if",
+  "topic": "What if you tried to land on Jupiter? (nowhere to land: gas giant of hydrogen and helium; pressure turns hydrogen liquid, then metal-like; day under 10 hours; Great Red Spot bigger than Earth)",
+  "hook": "What if you tried to land on Jupiter?",
+  "script": "What if you tried to land on Jupiter? You couldn't, because there's nowhere to land. Jupiter is a gas giant, mostly hydrogen and helium, and 11 times wider than Earth. As you sink below the clouds, the pressure keeps rising, until the hydrogen is squeezed into a liquid. Deeper still, it becomes a liquid that conducts electricity like a metal. And while you fall, the planet spins so fast that a day there lasts just under 10 hours. Oh, and there's a storm bigger than Earth that has raged for centuries. Would you risk the trip?",
+  "scenes": [
+    {
+      "text": "Landing on Jupiter?",
+      "visual": "spacecraft approaching the striped planet Jupiter",
+      "seconds": 3
+    },
+    {
+      "text": "You couldn't: no ground",
+      "visual": "lander's legs searching over endless clouds, no ground below",
+      "seconds": 3
+    },
+    {
+      "text": "Gas giant: hydrogen and helium",
+      "visual": "Jupiter with H and He bubbles, labelled gas giant",
+      "seconds": 3
+    },
+    {
+      "text": "11 times wider than Earth",
+      "visual": "Earth beside Jupiter for scale, ruler showing 11 Earths across",
+      "seconds": 4
+    },
+    {
+      "text": "Sinking: pressure keeps rising",
+      "visual": "cross-section: probe sinking through cloud layers, pressure gauge climbing",
+      "seconds": 4
+    },
+    {
+      "text": "Hydrogen squeezed into a liquid",
+      "visual": "gas dots packing together into a liquid layer",
+      "seconds": 3
+    },
+    {
+      "text": "Deeper: like a metal",
+      "visual": "deeper layer glowing, electricity sparks: metallic hydrogen",
+      "seconds": 4
+    },
+    {
+      "text": "Spins fast: a day just under 10 hours",
+      "visual": "Jupiter spinning quickly with a clock",
+      "seconds": 4
+    },
+    {
+      "text": "Storm bigger than Earth, for centuries",
+      "visual": "Great Red Spot with Earth drawn inside for scale",
+      "seconds": 5
+    }
+  ],
+  "title": "What If You Tried to Land on Jupiter?",
+  "description": "Jupiter has nowhere to land: it's a gas giant, mostly hydrogen and helium, 11 times wider than Earth. Sinking deeper, pressure squeezes the hydrogen into a liquid and then into a liquid that conducts electricity like a metal. A day there lasts just under 10 hours, and its Great Red Spot is a storm bigger than Earth that has raged for centuries.\n\nSources:\n1. NASA Science. Jupiter Facts. https://science.nasa.gov/jupiter/jupiter-facts/\n2. ESA. Facts about Jupiter (Juice mission). https://esa.int/Science_Exploration/Space_Science/Juice/Facts_about_Jupiter\n3. NASA JPL. Juno Jupiter Orbit Insertion Press Kit: Jupiter. https://www.jpl.nasa.gov/news/press_kits/juno/jupiter/\n4. Caltech IPAC Cool Cosmos. Does Jupiter have a solid surface? https://coolcosmos.ipac.caltech.edu/ask/102-Does-Jupiter-have-a-solid-surface-\n5. Caltech IPAC Cool Cosmos. How long is a day on Jupiter? https://coolcosmos.ipac.caltech.edu/ask/89-How-long-is-a-day-on-Jupiter-\n6. Caltech IPAC Cool Cosmos. What is the Great Red Spot on Jupiter? https://coolcosmos.ipac.caltech.edu/ask/91-What-is-the-Great-Red-Spot-on-Jupiter-",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#jupiter",
+    "#astronomy"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Science, Jupiter Facts",
+      "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+      "claim": "'As a gas giant, Jupiter doesn't have a true surface'; 'a spacecraft would have nowhere to land on Jupiter'; 'mostly hydrogen and helium'; 'Jupiter is 11 times wider than Earth'; 'about 9.9 hours to spin around once'; 'Deep in the atmosphere, pressure and temperature increase, compressing the hydrogen gas into a liquid'; 'Great Red Spot is a giant storm bigger than Earth that has raged for hundreds of years'"
+    },
+    {
+      "citation": "ESA, Facts about Jupiter",
+      "url": "https://esa.int/Science_Exploration/Space_Science/Juice/Facts_about_Jupiter",
+      "claim": "'the largest gas giant'; atmosphere 'mostly hydrogen (approx. 90%) and helium (10%)'; 'Diameter: 142 984 km (11 times that of Earth)'; 'Length of day: 9.93 hours'; Great Red Spot 'raging for several centuries', 'still larger than Earth'"
+    },
+    {
+      "citation": "NASA JPL, Juno press kit: Jupiter",
+      "url": "https://www.jpl.nasa.gov/news/press_kits/juno/jupiter/",
+      "claim": "'Jupiter is a giant ball of gas 11 times wider than Earth'; 'the pressure and temperature increase, compressing the hydrogen gas into a liquid'; 'the hydrogen becomes a liquid that conducts electricity like a metal'; 'its day is only 10 hours long'"
+    },
+    {
+      "citation": "Caltech IPAC Cool Cosmos, Does Jupiter have a solid surface?",
+      "url": "https://coolcosmos.ipac.caltech.edu/ask/102-Does-Jupiter-have-a-solid-surface-",
+      "claim": "hydrogen and helium change from gas to liquid as pressure rises, above a deep layer of liquid metallic hydrogen; any solid surface would be 'not something you could walk on'"
+    },
+    {
+      "citation": "Caltech IPAC Cool Cosmos, How long is a day on Jupiter?",
+      "url": "https://coolcosmos.ipac.caltech.edu/ask/89-How-long-is-a-day-on-Jupiter-",
+      "claim": "Jupiter rotates 'on average once in just under 10 hours'"
+    },
+    {
+      "citation": "Caltech IPAC Cool Cosmos, What is the Great Red Spot on Jupiter?",
+      "url": "https://coolcosmos.ipac.caltech.edu/ask/91-What-is-the-Great-Red-Spot-on-Jupiter-",
+      "claim": "'The Great Red Spot is a giant, spinning storm'; 'more than twice the size of Earth'; seen 'ever since people started looking through telescopes about 400 years ago'"
+    }
+  ],
+  "verified": true
+}
