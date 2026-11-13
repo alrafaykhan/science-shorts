@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-14",
+  "series": "myth_fact",
+  "topic": "Myth: camels store water in their humps (humps store fat; the hump droops when the fat is used; camels go long without drinking, then drink a huge amount at once)",
+  "hook": "Do camels really store water in their humps?",
+  "script": "Do camels really store water in their humps? It's a popular idea, but it's a myth. A camel's hump stores fat, not water. When food runs short, the camel's body uses that fat for energy, and the hump can lean over and droop. So how do camels survive the desert? They can go a long time without drinking, and their bodies cope well with losing a lot of water. Then, when they finally find water, they can drink a huge amount in one go. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "Water in the humps?",
+      "visual": "desert with a camel; hump shown as a water tank with a question mark",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: a popular idea",
+      "visual": "myth card with a water-filled hump, red X and MYTH pill",
+      "seconds": 3
+    },
+    {
+      "text": "FACT: the hump stores fat",
+      "visual": "hump cross-section filled with yellow fat cells, FACT pill",
+      "seconds": 3
+    },
+    {
+      "text": "Food runs short: energy",
+      "visual": "fat cells shrinking into energy sparks",
+      "seconds": 4
+    },
+    {
+      "text": "The hump can droop",
+      "visual": "hump leans over and droops",
+      "seconds": 3
+    },
+    {
+      "text": "How do camels survive the desert?",
+      "visual": "camel walking in hot desert with sun",
+      "seconds": 3
+    },
+    {
+      "text": "A long time without drinking",
+      "visual": "calendar pages flipping, empty water trough",
+      "seconds": 4
+    },
+    {
+      "text": "Cope with losing a lot of water",
+      "visual": "camel body water gauge dropping while camel keeps walking",
+      "seconds": 3
+    },
+    {
+      "text": "Then: a huge drink in one go",
+      "visual": "camel drinking at an oasis, water gauge filling fast; question mark",
+      "seconds": 5
+    }
+  ],
+  "title": "Do Camels Store Water in Their Humps? Myth Busted",
+  "description": "A camel's hump stores fat, not water. When food is scarce the body uses that fat and the hump can lean over and droop. Camels survive the desert by going long periods without drinking, coping well with dehydration, and drinking huge amounts at once when they find water.\n\nSources:\n1. San Diego Zoo Wildlife Alliance. Camel (Animals and Plants). https://animals.sandiegozoo.org/animals/camel\n2. The Franklin Institute. Bad Science (camels' humps). https://fi.edu/en/science-and-education/bad-science",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#camels",
+    "#mythbusting",
+    "#animals"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "San Diego Zoo Wildlife Alliance, Camel",
+      "url": "https://animals.sandiegozoo.org/animals/camel",
+      "claim": "humps 'store fat, not water. The fat becomes an energy source for the camel.' 'When food is scarce, the camel's body uses the fat stored in the hump, causing the hump to lean over and droop.' 'A camel can go a week or more without water'; it 'can survive a 40 percent weight loss and then drink up to 32 gallons (145 liters) of water in one drinking session'"
+    },
+    {
+      "citation": "The Franklin Institute, Bad Science",
+      "url": "https://fi.edu/en/science-and-education/bad-science",
+      "claim": "'camels' humps store fat, not water'; 'As the fat is depleted, a camel's hump will become limp, and actually droop toward the ground.' 'camels can go for long periods without drinking'; they drink large amounts at once (up to 20 gallons) and tolerate dehydration well"
+    }
+  ],
+  "verified": true
+}
