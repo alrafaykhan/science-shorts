@@ -13,6 +13,7 @@ Full working example: `content/samples/sample_body_if.shots.js`. Start from it.
 | **main action** | **250 – 1250** | the hero, organs, gauges, charts, big numbers |
 | captions | 1250 – 1550 | drawn automatically. **Never put anything important here** |
 | brand tag | 1550 – 1610, left | "ARKEON SCIENCE", drawn automatically |
+| cover line | first 1.1 s, y ≈ 300 – 560 | the JSON `cover` words, drawn automatically (also the thumbnail). Keep scene 0's important things below y 600 or let them appear after 1.1 s |
 | closing card | last 2 s, full screen | "ARKEON SCIENCE · FOLLOW FOR DAILY SCIENCE", drawn automatically after the narration. Don't draw your own follow / subscribe text |
 | bottom | 1610 – 1920 | covered by YouTube's overlay. Background only |
 

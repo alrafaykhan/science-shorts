@@ -171,3 +171,27 @@ def test_playlist_reuses_existing_or_creates_and_never_fails():
     assert yt.created == ["Myth vs Fact"]
     res = up.add_to_series_playlist(_FakeYT(deny=True), "vid3", d, CFG)   # upload-only token
     assert "error" in res
+
+
+def test_series_number_and_title(tmp_path, monkeypatch):
+    monkeypatch.setattr(up, "ROOT", tmp_path)
+    (tmp_path / "content").mkdir()
+    (tmp_path / "content/published.csv").write_text(
+        "date,series,topic,title,video_id\n"
+        "2026-11-06,myth_fact,a,A,v1\n2026-11-07,myth_fact,b,B,v2\n"
+        "2026-11-08,myth_fact,c,C,\n2026-11-08-2,body_if,d,D,v3\n")
+    assert up.series_number("myth_fact", CFG, "2026-11-08") == 3      # two uploaded before it
+    assert up.series_number("space_if", CFG) == 1
+    d = dict(SAMPLE, series="myth_fact", title="Can Porcupines Shoot Their Quills?")
+    b = up.build_body(d, CFG, test=False, publish_at=None, number=3)
+    assert b["snippet"]["title"] == "Can Porcupines Shoot Their Quills? | Myth vs Fact #3"
+    assert not up.build_body(d, CFG, test=True, publish_at=None, number=3)["snippet"]["title"].endswith("#3")
+
+
+def test_thumbnail_is_best_effort(tmp_path):
+    class Boom:
+        def thumbnails(self): raise PermissionError("needs a verified channel")
+    img = tmp_path / "thumbnail.jpg"
+    assert up.set_thumbnail(Boom(), "v", img) == {"skipped": "no thumbnail.jpg"}
+    img.write_bytes(b"\xff\xd8\xff")
+    assert "error" in up.set_thumbnail(Boom(), "v", img)

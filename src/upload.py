@@ -69,9 +69,29 @@ def _clean(s: str) -> str:
     return s.replace("<", "‹").replace(">", "›")  # YouTube rejects angle brackets
 
 
-def build_body(data: dict, cfg: dict, *, test: bool, publish_at: dt.datetime | None) -> dict:
+def series_number(series: str, cfg: dict, key: str | None = None) -> int:
+    """How many videos of this series are already uploaded (have a video_id), plus one."""
+    path = ROOT / cfg["paths"]["published_log"]
+    if not path.exists():
+        return 1
+    with open(path, newline="", encoding="utf-8") as f:
+        done = [r for r in csv.DictReader(f)
+                if r.get("series") == series and (r.get("video_id") or "").strip() and r.get("date") != key]
+    return len(done) + 1
+
+
+def series_title(title: str, data: dict, cfg: dict, number: int | None) -> str:
+    label = (cfg["youtube"].get("series_titles") or {}).get(data["series"])
+    if not label or not number:
+        return title
+    full = f"{title} | {label} #{number}"
+    return full if len(full) <= 100 else title
+
+
+def build_body(data: dict, cfg: dict, *, test: bool, publish_at: dt.datetime | None,
+               number: int | None = None) -> dict:
     yt = cfg["youtube"]
-    title = _clean(data["title"])
+    title = series_title(_clean(data["title"]), data, cfg, None if test else number)
     if test:
         title = f"[TEST] {title}"
     tags_line = " ".join(data["hashtags"])
@@ -245,6 +265,22 @@ def add_to_series_playlist(youtube, video_id: str, data: dict, cfg: dict) -> dic
         return {"error": msg, "title": title}
 
 
+def set_thumbnail(youtube, video_id: str, image: Path) -> dict:
+    """Best effort: custom thumbnails need a verified channel, and YouTube may not show them in
+    the Shorts feed. Never fails the upload."""
+    if not image.exists():
+        return {"skipped": "no thumbnail.jpg"}
+    try:
+        from googleapiclient.http import MediaFileUpload
+        youtube.thumbnails().set(videoId=video_id,
+                                 media_body=MediaFileUpload(str(image), mimetype="image/jpeg")).execute()
+        return {"set": image.name}
+    except Exception as e:
+        msg = f"{type(e).__name__}: {str(e)[:300]}"
+        print(f"[upload] WARNING: could not set thumbnail ({msg})", file=sys.stderr)
+        return {"error": msg}
+
+
 def upload(json_path: str | Path, *, video: str | Path | None = None, test: bool = False,
            dry_run: bool = False, force: bool = False, record: bool = True) -> dict:
     cfg = load_config()
@@ -256,7 +292,7 @@ def upload(json_path: str | Path, *, video: str | Path | None = None, test: bool
 
     now_public = not test and data.get("publish") == "now"
     when = None if (test or now_public) else publish_time(data["date"], cfg, hour=slot_hour(key, cfg))
-    body = build_body(data, cfg, test=test, publish_at=when)
+    body = build_body(data, cfg, test=test, publish_at=when, number=series_number(data["series"], cfg, key))
     if now_public:
         body["status"]["privacyStatus"] = "public"
     result = {"date": data["date"], "key": key, "video": str(video), "test": test, "body": body,
@@ -271,6 +307,7 @@ def upload(json_path: str | Path, *, video: str | Path | None = None, test: bool
                   uploaded_at=dt.datetime.now(dt.timezone.utc).isoformat())
     if not test:
         result["playlist"] = add_to_series_playlist(yt, vid, data, cfg)
+        result["thumbnail"] = set_thumbnail(yt, vid, video.parent / "thumbnail.jpg")
     (video.parent / ("upload_test.json" if test else "upload.json")).write_text(
         json.dumps(result, indent=2), encoding="utf-8")
     if record and not test:

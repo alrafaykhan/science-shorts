@@ -94,6 +94,9 @@ else {
       const dir = path.resolve(ROOT, rest[0] || 'review/frames'); fs.mkdirSync(dir, { recursive: true });
       for (const t of (rest[1] || '0').split(',').map(Number)) { fs.writeFileSync(path.join(dir, `t${t.toFixed(2)}.jpg`), jpg(await P.ev(FRAME(t, 0.92)))); }
       console.log(dir);
+    } else if (mode === 'cover') {
+      const out = path.resolve(ROOT, rest[0] || 'renders/thumbnail.jpg'); fs.mkdirSync(path.dirname(out), { recursive: true });
+      fs.writeFileSync(out, jpg(await P.ev('OP.cover(0.9)'))); console.log(out);
     } else if (mode === 'sheet') {
       const out = path.resolve(ROOT, rest[0] || 'review/all.jpg'), step = +(rest[1] || 0.5), cols = +(rest[2] || 9);
       const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'fs-sheet-')); let n = 0;
@@ -117,6 +120,6 @@ else {
       }
       ff.stdin.end(); await new Promise((r) => ff.on('close', r));
       console.log(`\r${out} (${n} frames, ${hasMix ? 'with data/mix.wav' : 'SILENT: no data/mix.wav'}, ${((Date.now() - t0) / 1000).toFixed(0)} s)`);
-    } else console.log('modes: check · cues · sheet · frames · video · preview');
+    } else console.log('modes: check · cues · sheet · frames · cover · video · preview');
   } finally { P.close(); srv.close(); }
 }

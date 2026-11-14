@@ -9,7 +9,29 @@ const cv = document.getElementById('cv');
 setCtx(cv.getContext('2d'));
 const OP = (window.OP = { ready: false });
 
-function draw(t) {
+const COVER = 1.1;   // seconds the cover line stays on the first frames (fades out over the last 0.25 s)
+
+// cover line: big bold words over a dark band, same style on every video; also the thumbnail
+function drawCover(a) {
+  const text = (OP.script && OP.script.cover || '').toUpperCase().trim();
+  if (!text || a <= 0) return;
+  const words = text.split(/\s+/), lines = [];
+  for (const w of words) { const l = lines[lines.length - 1]; if (l && (l + ' ' + w).length <= 12) lines[lines.length - 1] = l + ' ' + w; else lines.push(w); }
+  const size = lines.length > 2 ? 104 : 124, gap = size * 1.08, y0 = 420 - (lines.length - 1) * gap / 2;   // above the hero's head, below the top UI
+  ctx.save(); ctx.globalAlpha = 0.55 * a; ctx.fillStyle = '#0E1A2B';
+  ctx.fillRect(0, y0 - gap * 0.85, W, gap * (lines.length - 1) + gap * 1.7); ctx.restore();
+  ctx.save(); ctx.globalAlpha = a; ctx.font = `900 ${size}px Inter`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  lines.forEach((ln, i) => {
+    const y = y0 + i * gap, fill = i === lines.length - 1 ? '#FFD43B' : '#FFFFFF';
+    let s = 1; const wdt = ctx.measureText(ln).width; if (wdt > W - 100) s = (W - 100) / wdt;
+    ctx.save(); ctx.translate(540, y); ctx.scale(s, s);
+    ctx.lineWidth = size * 0.2; ctx.strokeStyle = '#1A1A1E'; ctx.strokeText(ln, 0, 0); ctx.fillStyle = fill; ctx.fillText(ln, 0, 0);
+    ctx.restore();
+  });
+  ctx.restore();
+}
+
+function draw(t, opts = {}) {
   t = clamp(t, 0, T.dur - 1e-4);
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.letterSpacing = '0px';
   ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
@@ -25,7 +47,8 @@ function draw(t) {
   ctx.globalAlpha = 1; ctx.letterSpacing = '0px';
   if (i > 0 && lt < 0.12) { ctx.fillStyle = '#FFFFFF'; ctx.globalAlpha = 0.55 * (1 - lt / 0.12); ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
   // fade from / to black on the first and last 0.25 s
-  const fade = Math.min(clamp(t / 0.25), clamp((T.dur - t) / 0.35));
+  const hasCover = !!(OP.script && OP.script.cover);
+  const fade = Math.min(hasCover ? 1 : clamp(t / 0.25), clamp((T.dur - t) / 0.35));
   if (fade < 1) { ctx.fillStyle = '#000'; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
   // closing card (same on every video): follow prompt over a navy panel, after the narration
   const card = T.endCard > 0 ? clamp((t - (T.dur - T.endCard)) / 0.3) : 0;
@@ -35,7 +58,8 @@ function draw(t) {
   const bw = ctx.measureText('ARKEON SCIENCE').width + 48;
   ctx.globalAlpha = 0.7; ctx.beginPath(); ctx.roundRect(48, 1556, bw, 54, 27); ctx.fillStyle = '#1A1A1E'; ctx.fill();
   ctx.globalAlpha = 0.95; ctx.fillStyle = '#FFFFFF'; ctx.fillText('ARKEON SCIENCE', 72, 1584); ctx.letterSpacing = '0px'; ctx.restore();
-  drawCaption(t);
+  if (hasCover && t < COVER) drawCover(opts.cover ? 1 : 1 - clamp((t - (COVER - 0.25)) / 0.25));
+  if (!opts.noCaptions) drawCaption(t);
 }
 
 function endCard(a, lt) {
@@ -83,6 +107,7 @@ function endCard(a, lt) {
     OP.duration = () => T.dur;
     OP.draw = draw;
     OP.frame = (t, q = 0.92) => { draw(t); return cv.toDataURL('image/jpeg', q); };
+    OP.cover = (q = 0.9) => { draw(0.6, { cover: true, noCaptions: true }); return cv.toDataURL('image/jpeg', q); };
     OP.shots = () => shots.map((s, i) => ({ id: s.id, at: +s.at.toFixed(3), end: +(i < shots.length - 1 ? shots[i + 1].at : T.dur).toFixed(3), note: s.note || '' }));
     OP.captions = () => captionList().map((c) => ({ s: +c.s.toFixed(3), e: +c.e.toFixed(3), text: c.words.map((w) => (w.hi ? '*' : '') + w.txt).join(' ') }));
     if (T.endCard > 0) cues.push({ t: +(T.dur - T.endCard + 0.05).toFixed(3), type: 'whoosh' }, { t: +(T.dur - T.endCard + 0.85).toFixed(3), type: 'pop', gain: 0.5 });

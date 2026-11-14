@@ -130,7 +130,7 @@ def render2d(data: dict, shots_file: Path, words: list[Word], durations: list[fl
         shutil.copy(music, proj / "audio" / music.name)
         music_ref = f"audio/{music.name}"
     (proj / "script.json").write_text(json.dumps({
-        "title": data["title"], "music": music_ref,
+        "title": data["title"], "music": music_ref, "cover": data.get("cover", ""),
         "lines": [{"text": ln["text"], "caps": caps_for([w for w in words if scene_index(w) == ln["i"]])}
                   for ln in lines],
     }, indent=1), encoding="utf-8")
@@ -150,6 +150,12 @@ def render2d(data: dict, shots_file: Path, words: list[Word], durations: list[fl
     if review_sheet:  # contact sheet: one frame per second, for checking every shot by eye
         _run(["node", "tools/capture.mjs", "sheet", str((out_mp4.parent / "review_sheet.jpg").resolve()), "1", "8"],
              proj, env, "2D review sheet")
+    if data.get("cover"):  # thumbnail: the cover frame without captions (best effort)
+        try:
+            _run(["node", "tools/capture.mjs", "cover", str((out_mp4.parent / "thumbnail.jpg").resolve())],
+                 proj, env, "2D thumbnail")
+        except Render2DError as e:
+            print(f"[render2d] WARNING: no thumbnail: {str(e)[:300]}", file=sys.stderr)
     raw = proj / "renders" / "raw.mp4"
     _run(["node", "tools/capture.mjs", "video", str(raw)] + (["--draft"] if preview else []), proj, env, "2D video capture")
 
@@ -191,7 +197,7 @@ def check(json_path: str | Path, out_dir: str | Path | None = None) -> Path:
     (proj / "data").mkdir(exist_ok=True)
     lines, wj = build_timing(data["scenes"], durs, words, total)
     line_of = {id(w): j["line"] for w, j in zip(words, wj)}
-    (proj / "script.json").write_text(json.dumps({"title": data["title"], "music": "none", "lines": [
+    (proj / "script.json").write_text(json.dumps({"title": data["title"], "music": "none", "cover": data.get("cover", ""), "lines": [
         {"text": ln["text"], "caps": caps_for([w for w in words if line_of[id(w)] == ln["i"]])} for ln in lines]}),
         encoding="utf-8")
     (proj / "data" / "lines.json").write_text(json.dumps(

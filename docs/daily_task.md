@@ -76,6 +76,10 @@ and renderer rely on:
     brain, heart, lungs, dna, neurons, thermometer, moon/night, sun, planet/orbit, water).
   - `myth_fact`: one scene text must start with `MYTH:` and one with `FACT:`.
 - `title`: under 60 characters, curious but true; the video must deliver on it.
+  The upload adds the series number automatically (e.g. " | Myth vs Fact #4"): don't add it yourself.
+- `cover`: **required.** 2–5 punchy words (max 32 characters) shown big on the first second of the
+  video and on the thumbnail, e.g. `"CRACKING = ARTHRITIS?"`, `"WHAT IF THE SUN VANISHED?"`. It must be
+  true to the video (a question or the topic, never a claim the video doesn't support), no clickbait.
 - `description`: 2–3 sentence summary, then a line `Sources:` and a numbered list with full
   citations **and every source URL**.
 - `hashtags`: include `#shorts` and `#science`, plus 2–4 topic tags.

@@ -89,6 +89,12 @@ youtube:
   # Each upload is added to its series playlist (created on first use, public). Needs a
   # refresh token with the full "youtube" scope (src/get_token.py); without it the upload
   # still works and the playlist step is skipped with a warning.
+  # Title suffix " | <label> #<n>": n = this series' uploads so far + 1 (counted from published.csv)
+  series_titles:
+    body_if: "Your Body If"
+    myth_fact: "Myth vs Fact"
+    space_if: "Space What If"
+    nature_if: "Nature What If"
   playlists:
     body_if: "What Happens to Your Body If…"
     myth_fact: "Myth vs Fact"
