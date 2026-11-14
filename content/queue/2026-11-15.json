@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-15",
+  "series": "nature_if",
+  "topic": "What if you dug to the center of the Earth? (thin crust; deepest hole about 12 km, stopped by heat; thick slowly moving mantle; liquid iron-nickel outer core; solid inner core)",
+  "hook": "What if you dug to Earth's center?",
+  "script": "What if you dug to Earth's center? You'd start in the crust, a thin outer layer of rock. But even the deepest hole ever drilled reached only about 12 kilometers, before it got too hot for the equipment. Below the crust is the mantle, the thickest layer, made of hot rock that slowly moves, a bit like thick caramel. Next comes the outer core, made of liquid iron and nickel. And at the very center sits the inner core, a solid ball of iron and nickel. Would you volunteer to dig?",
+  "scenes": [
+    {
+      "text": "Dig to Earth's center?",
+      "visual": "person with a shovel on a globe, dotted line to the center",
+      "seconds": 3
+    },
+    {
+      "text": "The crust: a thin outer layer",
+      "visual": "cutaway Earth, thin crust highlighted",
+      "seconds": 3
+    },
+    {
+      "text": "Deepest hole: about 12 kilometers",
+      "visual": "drill going down a tiny distance into the cutaway, counter to 12 km",
+      "seconds": 4
+    },
+    {
+      "text": "Too hot for the equipment",
+      "visual": "drill bit glowing red, warning sign",
+      "seconds": 3
+    },
+    {
+      "text": "Mantle: the thickest layer",
+      "visual": "mantle layer highlighted, thickest band",
+      "seconds": 3
+    },
+    {
+      "text": "Hot rock that slowly moves",
+      "visual": "mantle with slow swirling flow arrows like caramel",
+      "seconds": 4
+    },
+    {
+      "text": "Outer core: liquid iron and nickel",
+      "visual": "outer core glowing orange, liquid ripples",
+      "seconds": 4
+    },
+    {
+      "text": "Inner: a solid ball of metal",
+      "visual": "inner core bright solid sphere at the center",
+      "seconds": 4
+    },
+    {
+      "text": "Volunteer to dig?",
+      "visual": "shovel and globe with question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "What If You Dug to the Center of the Earth?",
+  "description": "Digging down, you'd start in Earth's thin crust, but the deepest hole ever drilled, the Kola Superdeep Borehole, reached only about 12 km before it got too hot for the equipment. Below lie the thick, slowly moving mantle, the liquid iron-nickel outer core, and a solid iron-nickel inner core.\n\nSources:\n1. NASA Science. Facts About Earth. https://science.nasa.gov/earth/facts/\n2. Boise State University News. Is it possible to dig all the way through the Earth to the other side? (2024). https://www.boisestate.edu/news/2024/11/25/is-it-possible-to-dig-all-the-way-through-the-earth-to-the-other-side/\n3. Smithsonian Magazine. Ask Smithsonian: What's the Deepest Hole Ever Dug? https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-whats-deepest-hole-ever-dug-180954349/\n4. Braile L. Earth's Interior Structure (Purdue University). https://web.ics.purdue.edu/~braile/edumod/earthint/earthint.htm",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#earth",
+    "#geology",
+    "#nature"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "NASA Science, Facts About Earth",
+      "url": "https://science.nasa.gov/earth/facts/",
+      "claim": "crust 'goes about 19 miles (30 kilometers) deep on average on land', thinner under the ocean; mantle: 'This hot, viscous mixture of molten rock is about 1,800 miles (2,900 kilometers) thick and has the consistency of caramel'; outer core 'about 1,400 miles (2,300 kilometers) thick, made of iron and nickel fluids'; 'The inner core is a solid sphere made of iron and nickel metals about 759 miles (1,221 kilometers) in radius'"
+    },
+    {
+      "citation": "Boise State University, Is it possible to dig all the way through the Earth? (2024)",
+      "url": "https://www.boisestate.edu/news/2024/11/25/is-it-possible-to-dig-all-the-way-through-the-earth-to-the-other-side/",
+      "claim": "the Kola Superdeep Borehole 'extends 7.5 miles (12.2 kilometers) deep'; abandoned with temperatures 'too hot for the equipment to function'; 'The outer skin, called the crust, is a very thin layer of light rock.' 'The mantle... is much thicker.'"
+    },
+    {
+      "citation": "Smithsonian Magazine, Ask Smithsonian: What's the Deepest Hole Ever Dug?",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-whats-deepest-hole-ever-dug-180954349/",
+      "claim": "Kola 'at 40,230 feet (12,262 meters) reigns as the deepest hole'; 'abandoned in 1992 when drillers encountered higher-than-expected temperatures'; 'The crust is just a tiny portion of the planet'; the mantle 'heaves up and down'"
+    },
+    {
+      "citation": "Braile L., Earth's Interior Structure, Purdue University",
+      "url": "https://web.ics.purdue.edu/~braile/edumod/earthint/earthint.htm",
+      "claim": "layers table: crust 0-35 km, mantle 35-2885 km (thickest), outer core 'liquid iron', inner core 'solid iron'"
+    }
+  ],
+  "verified": true
+}
