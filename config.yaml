@@ -56,6 +56,10 @@ content:
 voice:
   # Free Microsoft voice for now. To switch to ElevenLabs later: set provider to
   # "elevenlabs", fill in elevenlabs_voice_id, and add the ELEVENLABS_API_KEY secret.
+  # Tried in order; a provider without its key is skipped. azure = official Microsoft voice (same
+  # Andrew voice, commercial use OK, free tier); needs secret AZURE_SPEECH_KEY (+ AZURE_SPEECH_REGION).
+  providers: ["azure", "edge-tts", "elevenlabs"]
+  azure_region: "eastus"
   provider: "edge-tts"
   fallback_provider: "elevenlabs"   # only used if edge-tts fails and a key is set
   edge_tts_voice: "en-US-AndrewNeural"   # alternatives: en-US-BrianNeural, en-US-AvaNeural

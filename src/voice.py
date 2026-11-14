@@ -160,6 +160,62 @@ def edge_tts_tts(text: str, out_wav: Path, cfg: dict) -> VoiceResult:
     return VoiceResult(out_wav, "edge-tts", ffprobe_duration(out_wav), words)
 
 
+def edge_tts_retry(text: str, out_wav: Path, cfg: dict) -> VoiceResult:
+    """edge-tts with a few retries: Microsoft's free endpoint sometimes fails for a while."""
+    import time
+    waits = [0, 10, 30]
+    last = None
+    for i, w in enumerate(waits):
+        if w:
+            print(f"[voice] edge-tts retry {i} in {w}s ({last})", file=sys.stderr)
+            time.sleep(w)
+        try:
+            return edge_tts_tts(text, out_wav, cfg)
+        except VoiceError as e:
+            last = e
+    raise last
+
+
+def _xml(s: str) -> str:
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+def azure_tts(text: str, out_wav: Path, cfg: dict) -> VoiceResult:
+    """Official Microsoft Azure Speech (same neural voices as edge-tts, licensed for commercial use;
+    free tier 0.5M characters/month). Needs secret AZURE_SPEECH_KEY; region from AZURE_SPEECH_REGION
+    or voice.azure_region in config.yaml."""
+    import urllib.error
+    import urllib.request
+    key = os.environ.get("AZURE_SPEECH_KEY", "").strip()
+    if not key:
+        raise VoiceError("AZURE_SPEECH_KEY not set")
+    vc = cfg["voice"]
+    region = os.environ.get("AZURE_SPEECH_REGION", "").strip() or vc.get("azure_region", "eastus")
+    voice = vc.get("azure_voice") or vc.get("edge_tts_voice", "en-US-AndrewNeural")
+    rate = vc.get("edge_tts_rate", "+0%")
+    lang = "-".join(voice.split("-")[:2])
+    ssml = (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="{lang}">'
+            f'<voice name="{voice}"><prosody rate="{rate}">{_xml(text)}</prosody></voice></speak>')
+    req = urllib.request.Request(
+        f"https://{region}.tts.speech.microsoft.com/cognitiveservices/v1", data=ssml.encode("utf-8"),
+        headers={"Ocp-Apim-Subscription-Key": key, "Content-Type": "application/ssml+xml",
+                 "X-Microsoft-OutputFormat": "riff-44100hz-16bit-mono-pcm", "User-Agent": "arkeon-shorts"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            audio = r.read()
+    except urllib.error.HTTPError as e:
+        raise VoiceError(f"azure HTTP {e.code}: {e.read()[:200]!r}") from e
+    except OSError as e:
+        raise VoiceError(f"azure request failed: {e}") from e
+    if len(audio) < 1000:
+        raise VoiceError("azure returned no audio")
+    with tempfile.TemporaryDirectory() as td:
+        raw = Path(td) / "raw.wav"
+        raw.write_bytes(audio)
+        to_wav(raw, out_wav)
+    return VoiceResult(out_wav, "azure", ffprobe_duration(out_wav), [])   # word timing comes from Whisper
+
+
 def espeak_tts(text: str, out_wav: Path, cfg: dict) -> VoiceResult:
     exe = shutil.which("espeak-ng") or shutil.which("espeak")
     if not exe:
@@ -171,7 +227,7 @@ def espeak_tts(text: str, out_wav: Path, cfg: dict) -> VoiceResult:
     return VoiceResult(out_wav, "espeak-ng", ffprobe_duration(out_wav), [])
 
 
-PROVIDERS = {"elevenlabs": elevenlabs_tts, "edge-tts": edge_tts_tts, "espeak-ng": espeak_tts}
+PROVIDERS = {"azure": azure_tts, "elevenlabs": elevenlabs_tts, "edge-tts": edge_tts_retry, "espeak-ng": espeak_tts}
 
 
 def synthesize(text: str, out_wav: str | Path, *, allow_test_voice: bool = False,
@@ -179,7 +235,8 @@ def synthesize(text: str, out_wav: str | Path, *, allow_test_voice: bool = False
     cfg = cfg or load_config()
     out_wav = Path(out_wav)
     out_wav.parent.mkdir(parents=True, exist_ok=True)
-    order = [cfg["voice"].get("provider", "elevenlabs"), cfg["voice"].get("fallback_provider", "edge-tts")]
+    vc = cfg["voice"]
+    order = list(vc.get("providers") or [vc.get("provider", "elevenlabs"), vc.get("fallback_provider", "edge-tts")])
     if allow_test_voice:
         order.append("espeak-ng")
     errors = []
