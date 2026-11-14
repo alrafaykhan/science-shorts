@@ -195,3 +195,14 @@ def test_thumbnail_is_best_effort(tmp_path):
     assert up.set_thumbnail(Boom(), "v", img) == {"skipped": "no thumbnail.jpg"}
     img.write_bytes(b"\xff\xd8\xff")
     assert "error" in up.set_thumbnail(Boom(), "v", img)
+
+
+def test_voice_order_skips_missing_keys(monkeypatch, tmp_path):
+    import src.voice as v
+    monkeypatch.delenv("AZURE_SPEECH_KEY", raising=False)
+    calls = []
+    def fake_edge(text, out, cfg):
+        calls.append("edge"); out.write_bytes(b"x"); return v.VoiceResult(out, "edge-tts", 1.0, [])
+    monkeypatch.setitem(v.PROVIDERS, "edge-tts", fake_edge)
+    res = v.synthesize("hello", tmp_path / "v.wav", cfg=CFG)
+    assert res.provider == "edge-tts" and calls == ["edge"]       # azure skipped (no key), edge used
