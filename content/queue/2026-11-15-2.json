@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-15",
+  "series": "myth_fact",
+  "topic": "Myth: porcupines shoot their quills (quills are modified hairs raised when threatened; released only on contact; barbs make them hard to remove)",
+  "hook": "Can porcupines really shoot their quills?",
+  "script": "Can porcupines really shoot their quills? It's an old myth, but they can't. A porcupine's quills are actually modified hairs. Normally they lie flat in its fur, but when it feels threatened, muscles make them stand up, and it can give off a strong smell as a warning. The quills only come out on contact. Touch one, and it pulls loose easily and sticks in the attacker, where tiny barbs make it hard to remove. So, no shooting, just very sticky hairs. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "Shooting quills?",
+      "visual": "porcupine in a forest with quills flying out like arrows and a question mark",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: an old story",
+      "visual": "myth card of quills flying, red X, MYTH pill",
+      "seconds": 3
+    },
+    {
+      "text": "FACT: quills are modified hairs",
+      "visual": "close-up of a single quill drawn like a hair, FACT pill",
+      "seconds": 3
+    },
+    {
+      "text": "Normally flat in its fur",
+      "visual": "porcupine relaxed with quills lying flat",
+      "seconds": 3
+    },
+    {
+      "text": "Threatened: muscles make them stand up",
+      "visual": "quills raise up in all directions",
+      "seconds": 4
+    },
+    {
+      "text": "Strong smell as a warning",
+      "visual": "stink lines rising from the porcupine",
+      "seconds": 3
+    },
+    {
+      "text": "Only on contact",
+      "visual": "a fox nose touches the quills; quills stay put until contact",
+      "seconds": 3
+    },
+    {
+      "text": "Barbs: hard to remove",
+      "visual": "zoom on quill tip with backward barbs hooked in",
+      "seconds": 5
+    },
+    {
+      "text": "Did you believe this one?",
+      "visual": "porcupine with question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "Can Porcupines Shoot Their Quills? Myth Busted",
+  "description": "Porcupines can't shoot their quills. The quills are modified hairs that lie flat until the animal feels threatened, when muscles raise them and it may give off a warning smell. Quills only come out on contact, pulling loose easily and sticking in an attacker, where tiny barbs make them hard to remove.\n\nSources:\n1. San Diego Zoo Wildlife Alliance. Porcupine (Animals and Plants). https://animals.sandiegozoo.org/animals/porcupine\n2. U.S. National Park Service. Acadia Porcupines. https://www.nps.gov/articles/acadia-porcupines.htm\n3. Alaska Department of Fish and Game. Alaska's Thorny Pig. https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=284\n4. Smithsonian's National Zoo. 11 Fascinating Facts About North American Porcupines. https://nationalzoo.si.edu/animals/news/11-fascinating-facts-about-north-american-porcupines",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#porcupine",
+    "#mythbusting",
+    "#animals"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "San Diego Zoo Wildlife Alliance, Porcupine",
+      "url": "https://animals.sandiegozoo.org/animals/porcupine",
+      "claim": "'Porcupines cannot shoot their quills!' (myth dating to Aristotle); 'Quills are just modified hairs made out of keratin'; muscles let the porcupine raise its quills 'when the porcupine is excited or alarmed'; 'The end of each quill has a small barb (like a fish hook)' that keeps it in place"
+    },
+    {
+      "citation": "U.S. National Park Service, Acadia Porcupines",
+      "url": "https://www.nps.gov/articles/acadia-porcupines.htm",
+      "claim": "'Porcupines cannot shoot their quills!'; when threatened it 'will tense to cause the quills to stand at attention'; 'The quills will then easily dislodge from the porcupine and embed into the tissue of their attacker upon contact'; 'The barbs prevent the quill from being removed easily'; quills are 'specialized hairs'"
+    },
+    {
+      "citation": "Alaska Department of Fish and Game, Alaska's Thorny Pig",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=284",
+      "claim": "'Contrary to myth, porcupines do not shoot their quills.' 'There must be contact for quills to be released.' Quills 'are actually modified hairs'; 'Until a porcupine feels threatened, the quills lay flat interspersed among its fur'; 'When frightened, the quills become erect spikes'; a gland 'releases a pungent odor'; pull on a quill and there is resistance, push and it comes out easily"
+    },
+    {
+      "citation": "Smithsonian's National Zoo, 11 Fascinating Facts About North American Porcupines",
+      "url": "https://nationalzoo.si.edu/animals/news/11-fascinating-facts-about-north-american-porcupines",
+      "claim": "'It's a persistent myth, but porcupines don't actually fling their quills when attacked.' Quills have 'hundreds of tiny hook-like barbs at the tip'; 'A porcupine with its quills up will give off a stinky smell', thought to serve 'as a warning to potential predators'"
+    }
+  ],
+  "verified": true
+}
