@@ -62,6 +62,8 @@ jobs:
       - name: Build video (both styles, to compare)
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
         run: |
           J="${{ github.event.inputs.json_path || 'content/samples/sample_body_if.json' }}"
           python -m src.pipeline "$J" --renderer manim --out preview/manim

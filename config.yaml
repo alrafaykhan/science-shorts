@@ -56,6 +56,10 @@ content:
 voice:
   # Free Microsoft voice for now. To switch to ElevenLabs later: set provider to
   # "elevenlabs", fill in elevenlabs_voice_id, and add the ELEVENLABS_API_KEY secret.
+  # Tried in order; a provider without its key is skipped. azure = official Microsoft voice (same
+  # Andrew voice, commercial use OK, free tier); needs secret AZURE_SPEECH_KEY (+ AZURE_SPEECH_REGION).
+  providers: ["azure", "edge-tts", "elevenlabs"]
+  azure_region: "eastus"
   provider: "edge-tts"
   fallback_provider: "elevenlabs"   # only used if edge-tts fails and a key is set
   edge_tts_voice: "en-US-AndrewNeural"   # alternatives: en-US-BrianNeural, en-US-AvaNeural
@@ -89,6 +93,12 @@ youtube:
   # Each upload is added to its series playlist (created on first use, public). Needs a
   # refresh token with the full "youtube" scope (src/get_token.py); without it the upload
   # still works and the playlist step is skipped with a warning.
+  # Title suffix " | <label> #<n>": n = this series' uploads so far + 1 (counted from published.csv)
+  series_titles:
+    body_if: "Your Body If"
+    myth_fact: "Myth vs Fact"
+    space_if: "Space What If"
+    nature_if: "Nature What If"
   playlists:
     body_if: "What Happens to Your Body If…"
     myth_fact: "Myth vs Fact"

@@ -169,6 +169,10 @@ def validate_data(data: dict, *, path: str = "<data>", queue_file: bool = True,
         if req.lower() not in tags_lower:
             rep.errors.append(f"hashtags: missing {req}")
 
+    # 9b. Cover line (first frame + thumbnail)
+    if queue_file and not data.get("cover"):
+        rep.warnings.append("cover: missing; add 2-5 punchy words for the first frame and thumbnail")
+
     # 10. Verified flag
     if data["verified"] is not True:
         rep.errors.append("verified: must be true (re-check every claim against sources first)")

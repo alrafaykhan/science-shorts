@@ -93,7 +93,10 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
         run: |
+          set -o pipefail   # a failed video must turn the run red (tee would hide the exit code)
           python -m src.run_queue ${{ inputs.dry_run && '--dry-run' || '' }} | tee run_result.json
           {
             echo "## Render & upload"
@@ -124,6 +127,7 @@ jobs:
           path: |
             output/*/final.mp4
             output/*/meta.json
+            output/*/thumbnail.jpg
             output/*/upload.json
           if-no-files-found: ignore
           retention-days: 14
