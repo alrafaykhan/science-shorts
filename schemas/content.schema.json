@@ -136,6 +136,12 @@
         "now"
       ],
       "description": "scheduled (default): private, public at 06:00 Asia/Karachi. now: public as soon as it is uploaded (extra videos)."
+    },
+    "cover": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 32,
+      "description": "Cover line: 2-5 punchy words shown big on the first frame and on the thumbnail, e.g. 'CRACKING = ARTHRITIS?'"
     }
   }
 }
