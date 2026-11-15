@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-16",
+  "series": "body_if",
+  "topic": "What happens to your skin when you get sunburned? (UV damages skin-cell DNA; badly damaged cells self-destruct; inflammation makes skin red and sore after a few hours; peeling days later; more melanin)",
+  "hook": "What happens to your skin when you get sunburned?",
+  "cover": "WHAT DOES SUNBURN DO?",
+  "script": "What happens to your skin when you get sunburned? Ultraviolet light from the sun gets into your skin cells and damages their DNA. Some cells are so badly damaged that they destroy themselves. Then your skin becomes inflamed, turning red and sore, but that can take a few hours to show up. A few days later, the burned skin may start to peel. Your skin also makes more melanin, a pigment that absorbs ultraviolet light, which helps protect it. Did you know all that was going on?",
+  "scenes": [
+    {
+      "text": "Sunburned skin?",
+      "visual": "sun over a person's shoulder, then a magnifier on the skin",
+      "seconds": 3
+    },
+    {
+      "text": "Ultraviolet light damages DNA",
+      "visual": "UV rays enter skin cells; DNA helix inside gets kinks",
+      "seconds": 5
+    },
+    {
+      "text": "So badly hit, they self-destruct",
+      "visual": "some cells crack and fade away: sunburn cells",
+      "seconds": 4
+    },
+    {
+      "text": "Inflamed: red and sore",
+      "visual": "skin layer turns red, heat lines",
+      "seconds": 3
+    },
+    {
+      "text": "A few hours to show up",
+      "visual": "clock moving forward a few hours while redness grows",
+      "seconds": 3
+    },
+    {
+      "text": "Days later: peeling",
+      "visual": "top layer of skin flakes off, calendar",
+      "seconds": 4
+    },
+    {
+      "text": "More melanin: absorbs ultraviolet, helps protect",
+      "visual": "pigment granules appear above cell nuclei catching UV rays",
+      "seconds": 5
+    },
+    {
+      "text": "All that going on?",
+      "visual": "skin and sun with question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "What Happens to Your Skin When You Get Sunburned?",
+  "description": "Ultraviolet light damages the DNA in your skin cells, and the most damaged cells destroy themselves. The skin becomes inflamed, red and sore, which can take a few hours to show, may peel a few days later, and makes more melanin, a pigment that absorbs ultraviolet light.\n\nSources:\n1. Merin KA, Shaji M, Kameswaran R. A Review on Sun Exposure and Skin Diseases. Indian J Dermatol. 2022;67(5):625. https://pmc.ncbi.nlm.nih.gov/articles/PMC9971785/\n2. Brenner M, Hearing VJ. The Protective Role of Melanin Against UV Damage in Human Skin. Photochem Photobiol. 2008;84(3):539-549. https://pmc.ncbi.nlm.nih.gov/articles/PMC2671032/\n3. Ciążyńska M, et al. Ultraviolet Radiation and Chronic Inflammation: Molecules and Mechanisms Involved in Skin Carcinogenesis. Life (Basel). 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8068112/\n4. MedlinePlus (U.S. National Library of Medicine). Sunburn. https://medlineplus.gov/ency/article/003227.htm\n5. NHS. Sunburn. https://www.nhs.uk/conditions/sunburn/\n6. Cleveland Clinic. Sunburn. https://my.clevelandclinic.org/health/diseases/21858-sunburn",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#skin",
+    "#sunburn"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Merin KA et al., Indian J Dermatol, 2022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9971785/",
+      "claim": "'UVB is known to induce DNA damage through the creation of pyrimidine dimers'; 'The term sunburn cell refers to keratinocytes undergoing apoptosis'; sunburn is 'caused by an inflammatory reaction in the skin'; 'a rapid elevation in the level of melanin, the photoprotective pigment'"
+    },
+    {
+      "citation": "Brenner M, Hearing VJ, Photochem Photobiol, 2008",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2671032/",
+      "claim": "'One of the most important acute effects of UVR is DNA photodamage'; erythema is associated with 'the appearance of apoptotic keratinocytes (sunburn cells)'; melanin functions 'as a broadband UV absorbent'"
+    },
+    {
+      "citation": "Ciążyńska M et al., Life (Basel), 2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8068112/",
+      "claim": "UV 'causes burns and skin erythema'; acute inflammation responds to the damage; 'the keratinocyte is transformed into a sunburn cell, which is an early morphologic indicator of epidermal cell apoptosis'"
+    },
+    {
+      "citation": "MedlinePlus, Sunburn",
+      "url": "https://medlineplus.gov/ency/article/003227.htm",
+      "claim": "'A sunburn is reddening of the skin that occurs after you are overexposed to the sun or other ultraviolet light.' 'The first signs of a sunburn may not appear for a few hours.' 'Skin peeling on sunburned areas several days after the sunburn'"
+    },
+    {
+      "citation": "NHS, Sunburn",
+      "url": "https://www.nhs.uk/conditions/sunburn/",
+      "claim": "skin may 'flake or peel – this usually happens a few days after you get sunburn'"
+    },
+    {
+      "citation": "Cleveland Clinic, Sunburn",
+      "url": "https://my.clevelandclinic.org/health/diseases/21858-sunburn",
+      "claim": "'Pain from sunburn usually starts within a few hours of your burn.' Blood vessels dilate, 'which leads to redness, inflammation and swelling'; 'The damage to the DNA in your skin cells is permanent'; peeling 'after several days'"
+    }
+  ],
+  "verified": true
+}
