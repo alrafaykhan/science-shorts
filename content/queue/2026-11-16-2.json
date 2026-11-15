@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-16",
+  "series": "myth_fact",
+  "topic": "Myth: old church windows are thicker at the bottom because glass slowly flows (room-temperature flow is far too slow; uneven hand-made panes explain it; ancient glass keeps its shape)",
+  "hook": "Is old window glass slowly flowing down?",
+  "cover": "DOES GLASS FLOW?",
+  "script": "Is old window glass slowly flowing down? You may have heard that old church windows are thicker at the bottom because glass is a slow liquid. That's a myth. At room temperature, glass would flow so slowly that it would take far longer than all of human history to notice. The real reason is how old panes were made. They were shaped by hand, so they came out uneven, and sometimes the thicker part ended up at the bottom. And glass vases thousands of years old still keep their shape in museums. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "Flowing glass?",
+      "visual": "old church window with drips running down",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: you may have heard it",
+      "visual": "myth card: window pane with thicker bottom and drip arrows, red X",
+      "seconds": 5
+    },
+    {
+      "text": "FACT: at room temperature, flow is tiny",
+      "visual": "clock and hourglass spinning with no visible change to the pane",
+      "seconds": 6
+    },
+    {
+      "text": "The real reason: how panes were made",
+      "visual": "glassmaker spinning a disc of glass by hand",
+      "seconds": 3
+    },
+    {
+      "text": "Shaped by hand: uneven",
+      "visual": "pane cut from the disc, thick at one edge",
+      "seconds": 3
+    },
+    {
+      "text": "Thicker part at the bottom",
+      "visual": "uneven pane installed with thick edge down",
+      "seconds": 4
+    },
+    {
+      "text": "Ancient vases still keep their shape",
+      "visual": "museum shelf with old glass vases, unchanged",
+      "seconds": 4
+    },
+    {
+      "text": "Did you believe this one?",
+      "visual": "window with question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "Is Old Window Glass Slowly Flowing? Myth Busted",
+  "description": "Old church windows aren't thicker at the bottom because glass flows: at room temperature it would flow far too slowly to notice in all of human history. Old panes were made by hand and came out uneven, so sometimes the thicker part ended up at the bottom, and ancient glass vases still keep their shape in museums.\n\nSources:\n1. Zanotto ED. Do cathedral glasses flow? American Journal of Physics. 1998;66(5):392-395. https://web.engr.oregonstate.edu/~rochefow/Polymer%20Course%20Notes%202018/Zanotto%20-%20Do%20Cathedral%20Glasses%20Flow.pdf\n2. Penn State News. Researcher uses Westminster Abbey windows to shine light on glass myth (2017; study in Journal of the American Ceramic Society, 2018). https://www.psu.edu/news/research/story/researcher-uses-westminster-abbey-windows-shine-light-glass-myth\n3. Gibbs P, Watts D. Is glass liquid or solid? Physics FAQ, hosted by UC Riverside. https://math.ucr.edu/home/baez/physics/General/Glass/glass.html",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#glass",
+    "#mythbusting",
+    "#physics"
+  ],
+  "music_mood": "mystery",
+  "sources": [
+    {
+      "citation": "Zanotto ED, American Journal of Physics, 1998",
+      "url": "https://web.engr.oregonstate.edu/~rochefow/Polymer%20Course%20Notes%202018/Zanotto%20-%20Do%20Cathedral%20Glasses%20Flow.pdf",
+      "claim": "the myth is 'mostly based on widespread stories that stained-glass windows of medieval cathedrals are thicker in the lower parts'; 'window glasses may flow at ambient temperature only over incredibly long times, which exceed the limits of human history'; 'glass vases from thousands of years ago remain undeformed in museums'; ancient panes 'were not uniform in thickness and some lower parts could be thicker than the upper parts'"
+    },
+    {
+      "citation": "Penn State News on Gulbiten, Mauro et al., J Am Ceram Soc, 2018",
+      "url": "https://www.psu.edu/news/research/story/researcher-uses-westminster-abbey-windows-shine-light-glass-myth",
+      "claim": "the belief 'that cathedral glass is thicker at the bottom because of glass viscosity'; 'the transition is still far too slow for a noticeable difference'; 'billions of years to cause nano-sized alterations to the shape of the glass'"
+    },
+    {
+      "citation": "Gibbs P, Watts D, Physics FAQ (UC Riverside): Is glass liquid or solid?",
+      "url": "https://math.ucr.edu/home/baez/physics/General/Glass/glass.html",
+      "claim": "'It's sometimes said that glass in very old churches is thicker at the bottom than at the top because glass is a liquid' - 'a persistent myth'; crown-glass sheets 'were thicker towards the edge of the disc and were usually installed with the heavier side at the bottom'; 'Roman glassware provides some of the best available evidence that types of soda-lime glass are not fluid'"
+    }
+  ],
+  "verified": true
+}
