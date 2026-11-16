@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-17",
+  "series": "nature_if",
+  "topic": "What if you stood next to an erupting geyser? (groundwater heated by rock above magma; narrow plumbing traps pressure; a pressure drop flashes hot water to steam; Yellowstone has 10,000+ thermal features and the most geysers on Earth)",
+  "hook": "What if you stood next to an erupting geyser?",
+  "cover": "WHAT MAKES A GEYSER BLOW?",
+  "script": "What if you stood next to an erupting geyser? Here's what's happening below your feet. Water soaks deep underground, where rocks heated by magma far below make it very hot. The geyser's plumbing has a narrow squeeze near the top, so the hot water can't escape easily, and pressure builds. When a little water spills out, the pressure suddenly drops, and the hot water flashes into steam, blasting water and steam into the air. Yellowstone has more than 10,000 thermal features, and more geysers than anywhere else on Earth. Would you want to see one?",
+  "scenes": [
+    {
+      "text": "Standing next to a geyser?",
+      "visual": "geyser cone, steam puffs, person silhouette at a safe distance",
+      "seconds": 4
+    },
+    {
+      "text": "Water soaks deep underground",
+      "visual": "cutaway: water trickles down through cracks",
+      "seconds": 3
+    },
+    {
+      "text": "Rocks heated by magma",
+      "visual": "glowing magma far below heats the rock layer",
+      "seconds": 4
+    },
+    {
+      "text": "A narrow squeeze near the top",
+      "visual": "plumbing tube narrows near the vent; pressure gauge rising",
+      "seconds": 5
+    },
+    {
+      "text": "A little spills out: it flashes to steam",
+      "visual": "water spills, gauge drops, water flashes to steam bubbles",
+      "seconds": 4
+    },
+    {
+      "text": "Blasting into the air",
+      "visual": "tall eruption column",
+      "seconds": 4
+    },
+    {
+      "text": "Yellowstone: 10,000 thermal features, most geysers",
+      "visual": "Yellowstone map dots counter to 10,000",
+      "seconds": 5
+    },
+    {
+      "text": "Would you want to see one?",
+      "visual": "geyser with question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "What If You Stood Next to an Erupting Geyser?",
+  "description": "A geyser needs heat, water and narrow plumbing. Groundwater is heated by rocks above magma, a constriction near the surface traps the pressure, and when some water spills out the pressure drops and the hot water flashes into steam, blasting out. Yellowstone has more than 10,000 thermal features and more geysers than anywhere else on Earth.\n\nSources:\n1. National Park Service, Yellowstone. How Geysers Work. https://www.nps.gov/features/yell/tours/fountainpaint/geyser_works.htm\n2. National Park Service, Yellowstone. Hydrothermal Features. https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm\n3. U.S. Geological Survey, Yellowstone Volcano Observatory. Yellowstone's Active Hydrothermal System. https://www.usgs.gov/volcanoes/yellowstone/science/yellowstones-active-hydrothermal-system",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#geyser",
+    "#yellowstone",
+    "#nature"
+  ],
+  "music_mood": "nature",
+  "sources": [
+    {
+      "citation": "NPS Yellowstone, How Geysers Work",
+      "url": "https://www.nps.gov/features/yell/tours/fountainpaint/geyser_works.htm",
+      "claim": "'For geyser to occur there must be heat, water, and a plumbing system'; a magma chamber heats the surrounding rock; rain and snow seep underground; silica deposits form 'a constriction that holds in the mounting pressure'; 'As superheated water nears the surface, its pressure drops' and it flashes into steam"
+    },
+    {
+      "citation": "NPS Yellowstone, Hydrothermal Features",
+      "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+      "claim": "'There are more geysers in Yellowstone than anywhere else on Earth'; 'More than 10,000 hydrothermal features are found here'; geysers have 'constrictions in their plumbing, usually near the surface'; steam pushes water out of the vent, lowering pressure so the water boils violently"
+    },
+    {
+      "citation": "USGS, Yellowstone's Active Hydrothermal System",
+      "url": "https://www.usgs.gov/volcanoes/yellowstone/science/yellowstones-active-hydrothermal-system",
+      "claim": "groundwater is 'heated as they circulate through rocks' above the magma storage region 'several kilometers (miles) below'; 'the subsurface reservoir boils, builds pressure, then ejects small amounts of water'; then pressure drops and 'a steam-water mixture... is forcibly ejected through the constricted conduit'; 'more than 10,000 thermal features'; 'the world's greatest concentration of geysers'"
+    }
+  ],
+  "verified": true
+}
