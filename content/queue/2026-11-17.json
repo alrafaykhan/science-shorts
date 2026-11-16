@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-17",
+  "series": "body_if",
+  "topic": "What happens in your body when you sneeze? (nasal lining irritated; nerves signal a brainstem sneeze center; breathing muscles drive a burst of air to clear irritants; involuntary reflex; inherited light-triggered sneezing)",
+  "hook": "What happens in your body when you sneeze?",
+  "cover": "WHAT HAPPENS WHEN YOU SNEEZE?",
+  "script": "What happens in your body when you sneeze? It starts when something like dust, pollen or a virus irritates the lining of your nose. Nerves there send a signal to a sneeze center in your brainstem. That center then fires up your breathing muscles, and a powerful burst of air shoots out to clear the irritant away. It's a reflex, so you can't really choose when it happens. And here's a twist: some people sneeze when they step into bright light, and that trait runs in families. Does it happen to you?",
+  "scenes": [
+    {
+      "text": "Achoo?",
+      "visual": "head in profile about to sneeze",
+      "seconds": 3
+    },
+    {
+      "text": "Dust, pollen or a virus irritates your nose",
+      "visual": "particles drifting into the nose; lining flashes",
+      "seconds": 5
+    },
+    {
+      "text": "Nerves signal the brainstem",
+      "visual": "signal pulse travels along a nerve from nose to brainstem",
+      "seconds": 4
+    },
+    {
+      "text": "Fires up your breathing muscles",
+      "visual": "brainstem lights up, arrows to chest and diaphragm",
+      "seconds": 3
+    },
+    {
+      "text": "A powerful burst of air",
+      "visual": "air blast out of nose and mouth carrying particles",
+      "seconds": 4
+    },
+    {
+      "text": "A reflex: no choosing when",
+      "visual": "sneeze timer you can't stop; reflex arc",
+      "seconds": 3
+    },
+    {
+      "text": "Twist: bright light, runs in families",
+      "visual": "person steps into sunlight and sneezes; family tree icons",
+      "seconds": 6
+    },
+    {
+      "text": "Does it happen to you?",
+      "visual": "sun and question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "What Happens in Your Body When You Sneeze?",
+  "description": "A sneeze starts when something irritates the lining of your nose. Nerves signal a sneeze center in your brainstem, which drives your breathing muscles to blast out air and clear the irritant. It's a reflex you can't really choose, and some people sneeze in bright light, a trait that runs in families.\n\nSources:\n1. Rui Y, et al. The sneeze reflex in physiological and pathological states: a mini review. Front Neurosci. 2025;19:1598027. https://pmc.ncbi.nlm.nih.gov/articles/PMC12098519/\n2. Li F, et al. Sneezing reflex is mediated by a peptidergic pathway from nose to brainstem. Cell. 2021;184(14):3762-3773. https://pmc.ncbi.nlm.nih.gov/articles/PMC8396370/\n3. Cleveland Clinic. Sneezing. https://my.clevelandclinic.org/health/symptoms/sneezing",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#sneeze",
+    "#reflex"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Rui Y et al., Frontiers in Neuroscience, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12098519/",
+      "claim": "the reflex is 'primarily triggered by the stimulation of receptors located in the mucous membranes' of the nose; nasal sensory neurons 'transmit signals to the sneezing center in the brainstem'; 'the cVRG activates the respiratory muscle groups'; a protective response 'designed to rapidly expel irritants or pathogens from the respiratory tract'; 'Some individuals may exhibit a sneezing response when exposed to strong light'; 'inherited in an autosomal dominant manner'"
+    },
+    {
+      "citation": "Li F et al., Cell, 2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8396370/",
+      "claim": "'Sneezing is a basic reflex that expels irritants and pathogens from the airway'; 'NMB activates central NMBR+ neurons in the sneeze-evoking region of the brainstem'; these 'project directly to cVRG' (respiratory group); sneezes 'characterized by forceful expirations'"
+    },
+    {
+      "citation": "Cleveland Clinic, Sneezing",
+      "url": "https://my.clevelandclinic.org/health/symptoms/sneezing",
+      "claim": "a sneeze 'usually happens when things like dust, pollen or viruses irritate the mucus membranes that line your nose and throat'; an 'involuntary burst of air forced from your lungs through your nose and mouth'; it 'removes irritants'; 'It's involuntary. You can't control when a sneeze happens'; looking at a bright light can trigger sneezing, 'a hereditary trait called photic sneezing'"
+    }
+  ],
+  "verified": true
+}
