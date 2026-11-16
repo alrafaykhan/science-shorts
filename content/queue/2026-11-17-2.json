@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-17",
+  "series": "myth_fact",
+  "topic": "Myth: toilets and sinks drain the opposite way in the Southern Hemisphere (Coriolis effect far too weak at that size; swirl set by how water enters; Coriolis does steer large storms)",
+  "hook": "Do toilets flush backwards south of the equator?",
+  "cover": "DO TOILETS SWIRL BACKWARDS?",
+  "script": "Do toilets flush backwards south of the equator? It's a popular idea, but it's a myth. Earth's spin does create a tiny push called the Coriolis effect, but the planet turns only once a day, so in something as small as a sink or a toilet, that push is far too weak to matter. Instead, the swirl comes from how the water is squirted in, or how the sink was filled. The Coriolis effect is real, though: it helps steer huge, long-lasting storms like hurricanes. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "Opposite swirl down south?",
+      "visual": "globe with a toilet in each hemisphere swirling opposite ways",
+      "seconds": 4
+    },
+    {
+      "text": "MYTH: a popular idea",
+      "visual": "myth card with two opposite swirls across the equator, red X",
+      "seconds": 3
+    },
+    {
+      "text": "Earth's spin: a tiny push",
+      "visual": "globe rotating with a small arrow labelled Coriolis",
+      "seconds": 4
+    },
+    {
+      "text": "Only once a day",
+      "visual": "24-hour clock, globe turns once",
+      "seconds": 3
+    },
+    {
+      "text": "FACT: far too weak in a sink",
+      "visual": "sink with a tiny Coriolis arrow vs big swirl arrow",
+      "seconds": 5
+    },
+    {
+      "text": "Squirted in, or how it was filled",
+      "visual": "toilet rim jets squirt water and set the swirl; tap filling a sink",
+      "seconds": 5
+    },
+    {
+      "text": "Real for huge storms like hurricanes",
+      "visual": "satellite-style hurricane spiral over the ocean",
+      "seconds": 5
+    },
+    {
+      "text": "Did you believe this one?",
+      "visual": "toilet with question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "Do Toilets Swirl Backwards South of the Equator?",
+  "description": "It's a myth that toilets and sinks drain the opposite way in the Southern Hemisphere. Earth's spin creates the Coriolis effect, but the planet turns only once a day, so at sink or toilet size it's far too weak to matter; the swirl comes from how the water is squirted in or how the basin was filled. The Coriolis effect does help steer huge, long-lasting storms like hurricanes.\n\nSources:\n1. Fraser AB. Bad Coriolis. Penn State College of Earth and Mineral Sciences. https://personal.ems.psu.edu/~fraser/Bad/BadCoriolis.html\n2. Pogge R. Lecture 21: Rotation & Revolution of the Earth. Ohio State University Astronomy 161. https://www.astronomy.ohio-state.edu/pogge.1/Ast161/Unit4/movearth.html\n3. NOAA Ocean Service. Currents tutorial: Coriolis effect. https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#physics",
+    "#mythbusting",
+    "#earth"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Fraser AB, Bad Coriolis, Penn State",
+      "url": "https://personal.ems.psu.edu/~fraser/Bad/BadCoriolis.html",
+      "claim": "the myth: 'The water in a sink (or toilet) rotates one way as it drains in the northern hemisphere' and the other way in the southern; 'the rotation of the Earth is very small: only one rotation per day'; 'The Coriolis force is so small, that it plays no role in determining the direction of rotation of a draining sink'; a toilet's direction 'is determined by the way the water just under the rim is squirted into the bowl'; 'The Coriolis force does influence long-lasting vortices'"
+    },
+    {
+      "citation": "Pogge R, Ohio State University, Lecture 21",
+      "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast161/Unit4/movearth.html",
+      "claim": "'The Coriolis Effect does not cause water to spiral down drains' (an urban legend); 'The size of a sink, tub, or toilet bowl is too small compared to the size of the Earth'; 'Coriolis Effect is much smaller than other motions, like water jets or swirling the water with your hand'; direction depends on the initial swirl or how the basin was filled; the effect shapes storms: 'Hurricanes in the Northern Hemisphere rotate Counter-Clockwise'"
+    },
+    {
+      "citation": "NOAA Ocean Service, Coriolis effect",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html",
+      "claim": "'Because the Earth rotates on its axis', circulating air is deflected - the Coriolis effect"
+    }
+  ],
+  "verified": true
+}
