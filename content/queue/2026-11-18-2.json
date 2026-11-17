@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-18",
+  "series": "myth_fact",
+  "topic": "Myth: shaving makes hair grow back thicker (shaving does not change thickness or growth rate; a razor cuts only the dead hair at the surface while the living part below the skin makes growth and colour; the blunt cut end feels coarser; regrowth can look darker and stubble stands out on smooth skin)",
+  "hook": "Does shaving make hair grow back thicker?",
+  "cover": "THICKER AFTER SHAVING?",
+  "script": "Does shaving make hair grow back thicker? It's a myth. Studies show shaving doesn't change how thick or how fast your hair grows. A razor only cuts the dead part of the hair at the skin's surface. The living part, where growth and color are made, sits below the skin, untouched. So why does stubble feel coarse? An unshaved hair tapers to a fine tip. Shaving slices it flat, leaving a blunt end that feels rougher. Regrowth can look darker too, and stubble stands out on smooth skin. But underneath, it's the same hair.",
+  "scenes": [
+    {
+      "text": "Grows back thicker?",
+      "visual": "razor gliding over a patch of skin with hairs",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: no change in thickness or speed",
+      "visual": "red MYTH stamp; equal hair-width and growth bars before vs after shaving",
+      "seconds": 5
+    },
+    {
+      "text": "FACT: a razor cuts only the dead part",
+      "visual": "cross-section: blade cuts hair at the skin surface",
+      "seconds": 4
+    },
+    {
+      "text": "Living root below: untouched",
+      "visual": "follicle under the skin glows, unaffected",
+      "seconds": 4
+    },
+    {
+      "text": "Why does stubble feel coarse?",
+      "visual": "finger touching stubble, question mark",
+      "seconds": 3
+    },
+    {
+      "text": "Unshaved hair: fine tapered tip",
+      "visual": "close-up of a hair tapering to a point",
+      "seconds": 3
+    },
+    {
+      "text": "Shaving leaves a blunt end",
+      "visual": "same hair cut flat, blunt end",
+      "seconds": 4
+    },
+    {
+      "text": "Looks darker, stands out: SAME HAIR",
+      "visual": "stubble on smooth skin, equals sign between old and new hair",
+      "seconds": 5
+    }
+  ],
+  "title": "Does Shaving Make Hair Grow Back Thicker?",
+  "description": "Myth: shaving makes hair grow back thicker. Studies show shaving doesn't change how thick or how fast hair grows. A razor only cuts the dead hair at the surface; the living part below the skin, where growth and colour are made, is untouched. The blunt cut end feels coarser, regrowth can look darker, and stubble stands out on smooth skin.\n\nSources:\n1. Vreeman RC, Carroll AE. Medical myths. BMJ. 2007;335(7633):1288-1289. https://doi.org/10.1136/bmj.39420.420370.25 (free: https://pmc.ncbi.nlm.nih.gov/articles/PMC2151163/)\n2. UAMS Health (University of Arkansas for Medical Sciences), Dermatology Clinic. Does Shaving Hair Cause it to Grow Back Faster, Darker and Coarser? https://uamshealth.com/medical-myths/does-shaving-hair-cause-it-to-grow-back-faster-darker-and-coarser/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#shaving",
+    "#hair"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Vreeman RC, Carroll AE, BMJ, 2007 (Medical myths)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2151163/",
+      "claim": "'Another common belief is that shaving hair off will cause it to grow back in a darker or coarser form or to grow back faster ... Strong scientific evidence disproves these claims'; 'studies confirm that shaving does not affect the thickness or rate of hair regrowth'; 'shaving removes the dead portion of hair, not the living section lying below the skin's surface'; 'Shaved hair lacks the finer taper seen at the ends of unshaven hair, giving an impression of coarseness'; new hair has 'an appearance that seems darker'; belief reinforced 'by people contemplating the quick appearance of stubble'"
+    },
+    {
+      "citation": "UAMS Health Dermatology Clinic (University of Arkansas for Medical Sciences), 2019",
+      "url": "https://uamshealth.com/medical-myths/does-shaving-hair-cause-it-to-grow-back-faster-darker-and-coarser/",
+      "claim": "'Shaving does not cause hair to grow back faster, darker or coarser. It is just a method of cutting the hair at the skin's surface'; 'Shaving has no effect on the part of the hair shaft below the skin surface, which is where growth and pigmentation occur'; 'a small amount of growth on a clean-shaven face is much more noticeable'; 'the blunt, stubbly ends of new growth can give the illusion of darker, coarser hair'"
+    }
+  ],
+  "verified": true
+}
