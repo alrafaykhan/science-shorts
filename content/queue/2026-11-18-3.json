@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-18",
+  "series": "space_if",
+  "topic": "What if you stood on the Moon? (only a very thin, unbreathable exosphere; black sky even in daytime because there is no air to scatter sunlight; gravity about one sixth of Earth's so astronauts hop; surface hot enough to boil water in sunlight and hundreds of degrees below freezing in the dark)",
+  "hook": "What if you stood on the Moon?",
+  "cover": "STANDING ON THE MOON",
+  "script": "What if you stood on the Moon? First, you'd need a spacesuit. There's only a very thin layer of gas, and it isn't breathable. Look up: even in daytime, the sky is black, because there's no air to scatter sunlight. Take a step and you'd almost bounce. Gravity is only one sixth of Earth's, so astronauts tended to hop rather than walk. And the ground is extreme: hot enough to boil water in full sunlight, and hundreds of degrees below freezing in the dark. Would you take that first step?",
+  "scenes": [
+    {
+      "text": "On the Moon?",
+      "visual": "astronaut silhouette standing on grey cratered ground, Earth in the sky",
+      "seconds": 3
+    },
+    {
+      "text": "Need a spacesuit: the gas is not breathable",
+      "visual": "helmet closes; thin wisps of gas, a crossed-out lungs/air icon",
+      "seconds": 5
+    },
+    {
+      "text": "Even in daytime: black sky",
+      "visual": "bright sunlit ground under a pitch-black sky",
+      "seconds": 3
+    },
+    {
+      "text": "Because there's no air to scatter sunlight",
+      "visual": "sunlight rays pass straight down; Earth-side comparison of blue scattering",
+      "seconds": 3
+    },
+    {
+      "text": "Take a step: you'd almost bounce",
+      "visual": "astronaut takes a step and floats up in a long arc",
+      "seconds": 3
+    },
+    {
+      "text": "Gravity: one sixth of Earth's",
+      "visual": "scale reading drops to one sixth",
+      "seconds": 3
+    },
+    {
+      "text": "Astronauts hop, not walk",
+      "visual": "astronaut hopping with dust arcs",
+      "seconds": 3
+    },
+    {
+      "text": "Extreme ground: boiling hot in sunlight",
+      "visual": "thermometer in the sunlit half climbs past the boiling mark",
+      "seconds": 4
+    },
+    {
+      "text": "Hundreds of degrees below freezing in the dark",
+      "visual": "thermometer in the shadow plunges, frost",
+      "seconds": 6
+    }
+  ],
+  "title": "What If You Stood on the Moon?",
+  "description": "Standing on the Moon, you'd need a spacesuit: there's only a very thin layer of gas, and it isn't breathable. The sky is black even in daytime because there's no air to scatter sunlight, gravity is one sixth of Earth's so astronauts hop, and the ground swings from hotter than boiling water in sunlight to hundreds of degrees below freezing in the dark.\n\nSources:\n1. NASA Science. Moon Facts. https://science.nasa.gov/moon/facts/\n2. ESA. Moving on the Moon (2019). https://www.esa.int/About_Us/EAC/Moving_on_the_Moon\n3. Fraknoi A, Morrison D, Wolff SC. Astronomy (OpenStax), General Properties of the Moon. https://courses.lumenlearning.com/suny-astronomy/chapter/general-properties-of-the-moon/\n4. Hong Kong Observatory. Blue Sky: what is the colour of sky in space or on the Moon? https://www.hko.gov.hk/en/education/edu06nature/ele_sky_e5a.htm\n5. NOAA Science On a Sphere. Moon: Surface Temperature (LRO Diviner). https://sos.noaa.gov/Datasets/dataset.php?id=386",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#moon",
+    "#astronomy"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Science, Moon Facts",
+      "url": "https://science.nasa.gov/moon/facts/",
+      "claim": "'The Moon has a very thin and tenuous atmosphere called an exosphere. It is not breathable.'; 'the gravity on the surface of the Moon is one-sixth of Earth's, which is why ... astronauts appear to almost bounce across the surface'; 'The temperature on the Moon reaches about 260 degrees Fahrenheit (127 degrees Celsius) when in full Sun, but in darkness, the temperatures plummet to about -280 degrees Fahrenheit (-173 degrees Celsius)'"
+    },
+    {
+      "citation": "ESA, Moving on the Moon, 2019",
+      "url": "https://www.esa.int/About_Us/EAC/Moving_on_the_Moon",
+      "claim": "'The level of gravity on the Moon is about one sixth of Earth's so while Apollo astronauts did not float ... they tended to hop rather than walk'"
+    },
+    {
+      "citation": "Fraknoi, Morrison & Wolff, Astronomy (OpenStax textbook), General Properties of the Moon",
+      "url": "https://courses.lumenlearning.com/suny-astronomy/chapter/general-properties-of-the-moon/",
+      "claim": "'about one-sixth Earth's surface gravity—too low to retain an atmosphere'; photo caption of an astronaut in sunlight: 'Note how black the sky is on the airless Moon'"
+    },
+    {
+      "citation": "Hong Kong Observatory, Blue Sky (education page)",
+      "url": "https://www.hko.gov.hk/en/education/edu06nature/ele_sky_e5a.htm",
+      "claim": "'What is the colour of sky in space or on the moon? Answer: Black, because there is no molecule and therefore no scattered light to brighten the sky.'"
+    },
+    {
+      "citation": "NOAA Science On a Sphere, Moon: Surface Temperature (LRO Diviner data)",
+      "url": "https://sos.noaa.gov/Datasets/dataset.php?id=386",
+      "claim": "'Areas illuminated by the Sun ... can reach temperatures hot enough to boil water, while areas in shadow ... reach temperatures hundreds of degrees below freezing'"
+    }
+  ],
+  "verified": true
+}
