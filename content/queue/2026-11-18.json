@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-18",
+  "series": "body_if",
+  "topic": "What happens to your foot when it falls asleep? (staying in one position presses on a nerve and limits blood flow; the starved nerve misfires so the foot feels numb and tingly; when blood returns, nerve fibres fire bursts on their own, felt as pins and needles; it builds then fades; usually harmless)",
+  "hook": "What happens to your foot when it falls asleep?",
+  "cover": "WHY YOUR FOOT FALLS ASLEEP",
+  "script": "What happens to your foot when it falls asleep? Sit in one position too long, and your weight presses on a nerve and squeezes the blood flow feeding it. Short of blood, the nerve starts sending garbled signals, and your foot feels numb and tingly. Now stand up. As blood flows back, nerve fibers fire bursts of signals all on their own, not from your skin. Your brain reads that chaos as pins and needles. It builds, then fades as the nerves settle down. Usually harmless, but tingling that won't go away is worth getting checked.",
+  "scenes": [
+    {
+      "text": "Foot asleep?",
+      "visual": "person sitting cross-legged on the floor, one foot tucked under",
+      "seconds": 3
+    },
+    {
+      "text": "One position too long squeezes a nerve",
+      "visual": "cutaway leg: weight presses down, nerve and blood vessel pinched",
+      "seconds": 5
+    },
+    {
+      "text": "Garbled signals: numb and tingly",
+      "visual": "faint, broken pulses along the nerve; foot turns pale with fuzz",
+      "seconds": 4
+    },
+    {
+      "text": "Now stand up",
+      "visual": "person stands; leg straightens",
+      "seconds": 2
+    },
+    {
+      "text": "Blood flows back, nerves fire on their own",
+      "visual": "red flow refills the vessel; nerve fibres crackle with bursts",
+      "seconds": 5
+    },
+    {
+      "text": "Brain reads it as PINS AND NEEDLES",
+      "visual": "chaotic dots reach the brain; foot covered in pins",
+      "seconds": 4
+    },
+    {
+      "text": "Builds, then fades",
+      "visual": "tingle meter rises, then falls to calm",
+      "seconds": 3
+    },
+    {
+      "text": "Usually harmless. Won't go away? Get it checked",
+      "visual": "green check, then a clipboard icon",
+      "seconds": 5
+    }
+  ],
+  "title": "What Happens When Your Foot Falls Asleep?",
+  "description": "Stay in one position too long and your weight presses on a nerve and limits its blood flow, so your foot goes numb and tingly. When blood flows back, the nerve fibres fire bursts of signals on their own, which your brain feels as pins and needles until they settle. Usually harmless, but tingling that won't go away is worth getting checked.\n\nSources:\n1. Ochoa JL, Torebjörk HE. Paraesthesiae from ectopic impulse generation in human sensory nerves. Brain. 1980;103(4):835-853. https://doi.org/10.1093/brain/103.4.835\n2. Mogyoros I, Bostock H, Burke D. Mechanisms of paresthesias arising from healthy axons. Muscle Nerve. 2000;23(3):310-320. https://doi.org/10.1002/(SICI)1097-4598(200003)23:3<310::AID-MUS2>3.0.CO;2-A\n3. Bostock H, Burke D, Hales JP. Differences in behaviour of sensory and motor axons following release of ischaemia. Brain. 1994;117(2):225-234. https://doi.org/10.1093/brain/117.2.225\n4. Cleveland Clinic. Paresthesia. https://my.clevelandclinic.org/health/symptoms/24932-paresthesia\n5. MedlinePlus (U.S. National Library of Medicine). Numbness and tingling. https://medlineplus.gov/ency/article/003206.htm",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#pinsandneedles",
+    "#nerves"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Cleveland Clinic, Paresthesia (medically reviewed 2023)",
+      "url": "https://my.clevelandclinic.org/health/symptoms/24932-paresthesia",
+      "claim": "'It commonly happens because of body positioning that puts pressure on a nerve or limits blood flow'; 'That can cause the affected body part to “fall asleep”'; paresthesia is 'the feeling of tingling, numbness or “pins and needles”'; transient paresthesia 'is very common, and it’s usually harmless'; 'it doesn’t last long'; 'when it won’t go away or happens often, it can be an important medical condition symptom'"
+    },
+    {
+      "citation": "MedlinePlus (NIH/NLM), Numbness and tingling",
+      "url": "https://medlineplus.gov/ency/article/003206.htm",
+      "claim": "causes of numbness and tingling include 'Sitting or standing in the same position for a long time' and 'Lack of blood supply to an area'; contact your provider if 'Your numbness or tingling has no obvious cause (like a hand or foot \"falling asleep\")'"
+    },
+    {
+      "citation": "Mogyoros I, Bostock H, Burke D, Muscle & Nerve, 2000",
+      "url": "https://doi.org/10.1002/(SICI)1097-4598(200003)23:3<310::AID-MUS2>3.0.CO;2-A",
+      "claim": "paresthesias 'are due to ectopic impulse activity in cutaneous afferents'; 'Ectopic discharges can be induced in normal afferents by ... ischemia, release of ischemia'; these mechanisms 'can account for paresthesias in normal subjects'"
+    },
+    {
+      "citation": "Bostock H, Burke D, Hales JP, Brain, 1994",
+      "url": "https://doi.org/10.1093/brain/117.2.225",
+      "claim": "in volunteers with ischaemia of the wrist nerve, 'Most subjects reported paraesthesiae during brief periods of ischaemia'; sensory axons have a 'greater propensity ... to discharge ectopically'"
+    },
+    {
+      "citation": "Ochoa JL, Torebjörk HE, Brain, 1980",
+      "url": "https://doi.org/10.1093/brain/103.4.835",
+      "claim": "recordings from sensory nerves during post-ischaemic paraesthesiae: 'Spontaneous activity in afferent fibres started ... after re-establishment of circulation; it peaked by the second minute and slowly waned thereafter', paralleling the paraesthesiae; 'the impulses were generated ectopically along the nerve fibres ... and not primarily from the receptors in the skin'; the abnormal pattern creates 'a chaotic percept'"
+    }
+  ],
+  "verified": true
+}
