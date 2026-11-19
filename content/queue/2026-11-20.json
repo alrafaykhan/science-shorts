@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-20",
+  "series": "nature_if",
+  "topic": "What if you stepped into quicksand? (ordinary sand so saturated with water it can't hold weight; stress makes it liquefy so you sink; struggling makes it worse; the body is less dense than quicksand so it can't swallow you whole, you only sink part way; pulling a leg straight out is very hard; relax and you float; the movie version is wrong)",
+  "hook": "What if you stepped into quicksand?",
+  "cover": "CAN QUICKSAND SWALLOW YOU?",
+  "script": "What if you stepped into quicksand? Quicksand is ordinary sand so soaked with water that it can't hold your weight. Step on it, and the sudden stress turns it liquid, so you sink. The more you struggle, the faster you go down. But here's the good news: your body is less dense than quicksand, so it can't swallow you whole. You'd only sink part of the way. Pulling your leg straight out is very hard, so don't panic. Relax and lean back, and your body will float. The movies got this one wrong.",
+  "scenes": [
+    {
+      "text": "Quicksand?",
+      "visual": "innocent-looking sandy riverbank, a foot about to step",
+      "seconds": 3
+    },
+    {
+      "text": "Ordinary sand, soaked with water",
+      "visual": "close-up: sand grains floating apart in water",
+      "seconds": 4
+    },
+    {
+      "text": "Step on it: it turns liquid",
+      "visual": "foot presses, grains collapse into liquid, person sinks",
+      "seconds": 4
+    },
+    {
+      "text": "Struggling makes it faster",
+      "visual": "thrashing person sinks faster, red arrows down",
+      "seconds": 3
+    },
+    {
+      "text": "Good news: you're less dense",
+      "visual": "density comparison: body lighter than quicksand",
+      "seconds": 4
+    },
+    {
+      "text": "Can't swallow you whole, only part way",
+      "visual": "person stuck partway, cannot go under",
+      "seconds": 4
+    },
+    {
+      "text": "Pulling straight out is very hard",
+      "visual": "arrow pulling a leg up, sand gripping it",
+      "seconds": 4
+    },
+    {
+      "text": "Relax, lean back, float",
+      "visual": "person leans back and floats on the surface",
+      "seconds": 3
+    },
+    {
+      "text": "Movies got it wrong",
+      "visual": "film clapper with a red X",
+      "seconds": 3
+    }
+  ],
+  "title": "What If You Stepped Into Quicksand?",
+  "description": "Quicksand is ordinary sand so soaked with water that it can't hold your weight; stress turns it liquid, and struggling makes you sink faster. But your body is less dense than quicksand, so it can't swallow you whole: you'd only sink part of the way. Pulling a leg straight out is very hard, so stay calm, relax and lean back to float.\n\nSources:\n1. Khaldoun A, Eiser E, Wegdam GH, Bonn D. Liquefaction of quicksand under stress. Nature. 2005;437:635. https://doi.org/10.1038/437635a\n2. Soil Science Society of America, Soils 4 Teachers. Quicksand: a case of liquefaction. https://www.soils4teachers.org/quicksand\n3. Nature News (2005). Quicksand science (on Khaldoun et al.). https://www.nature.com/news/2005/050926/full/news050926-9.html\n4. EarthDate, episode 145: Caught in Quicksand (2020). https://www.earthdate.org/node/152",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#nature",
+    "#quicksand",
+    "#physics"
+  ],
+  "music_mood": "nature",
+  "sources": [
+    {
+      "citation": "Khaldoun A, Eiser E, Wegdam GH, Bonn D, Nature, 2005",
+      "url": "https://doi.org/10.1038/437635a",
+      "claim": "'People or animals caught in quicksand find it very hard to escape'; 'quicksand acts as a trap because it becomes unstable when it is forced to move--first it liquefies, and then it collapses'; 'it is impossible for a human to be drawn into quicksand altogether'"
+    },
+    {
+      "citation": "Soil Science Society of America, Soils 4 Teachers: Quicksand",
+      "url": "https://www.soils4teachers.org/quicksand",
+      "claim": "'Soil is saturated when its pores are almost completely filled with water'; 'The saturated soil becomes “quick” when it is suddenly agitated'; 'The liquefied soil loses strength and can cause buildings or other objects on the surface to sink'; 'it's not going to swallow you whole'; 'The more you struggle, the faster you will sink. If you just relax, your body will float because your body is less dense than the quicksand'; quicksand is 'the hackneyed convention of bad adventure movies'"
+    },
+    {
+      "citation": "Nature News, 28 Sep 2005 (reporting Khaldoun et al.; quotes soil-mechanics expert T. Zimmie, RPI)",
+      "url": "https://www.nature.com/news/2005/050926/full/news050926-9.html",
+      "claim": "'Quicksand is simply ordinary sand that is so saturated with water that the friction between sand particles is reduced, making them unable to support any weight'; 'People cannot fully sink into this type of soil'; getting out 'is tough'; 'the buoyancy of the mixture will cause you to rise up to the top'; '\"The Hollywood version is just incorrect\"'"
+    },
+    {
+      "citation": "EarthDate (geoscience education program), episode 145, 2020",
+      "url": "https://www.earthdate.org/node/152",
+      "claim": "'step firmly and the quicksand will liquefy, and you'll sink'; 'The more you struggle, the more sand will liquefy and sink, and the more trapped you'll become'; 'The key to getting out is to remain calm. Lie back in slow motion ... gradually recline to float on the surface'"
+    }
+  ],
+  "verified": true
+}
