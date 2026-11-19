@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-20",
+  "series": "myth_fact",
+  "topic": "Myth: we only use 10% of our brain (brain imaging shows no silent area; damage to even a small area, as in a stroke, causes lasting problems, so there is no spare 90%; the brain is about 2% of body weight but uses about 20% of the body's energy; the Einstein attribution has no record)",
+  "hook": "Do we really use only 10% of our brain?",
+  "cover": "ONLY 10% OF YOUR BRAIN?",
+  "script": "Do we really use only 10% of our brain? No, that's a myth. Brain scans show no area sits silent or unused. Damage to even a small part, like in a stroke, can cause serious problems, so there's no spare 90% waiting to be switched on. And your brain is hungry: it's about 2% of your body weight but uses about 20% of your body's energy. The myth is often pinned on Einstein, but there's no record he ever said it. You're already using all of it.",
+  "scenes": [
+    {
+      "text": "Only 10%?",
+      "visual": "brain with just a tenth lit up",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: scans show no silent area",
+      "visual": "MYTH stamp; brain scan lights up across all regions",
+      "seconds": 5
+    },
+    {
+      "text": "FACT: damage to a small part, like a stroke, matters",
+      "visual": "small dark spot on the brain; warning icon",
+      "seconds": 5
+    },
+    {
+      "text": "No spare 90%",
+      "visual": "a 90% 'unused' label is crossed out",
+      "seconds": 3
+    },
+    {
+      "text": "Brain: about 2% of body weight",
+      "visual": "body silhouette with a small brain segment, 2% bar",
+      "seconds": 4
+    },
+    {
+      "text": "Uses about 20% of the energy",
+      "visual": "energy bar: brain takes a fifth",
+      "seconds": 3
+    },
+    {
+      "text": "Pinned on Einstein? No record",
+      "visual": "quote card with a question mark; NO RECORD stamp",
+      "seconds": 4
+    },
+    {
+      "text": "You're already using all of it",
+      "visual": "whole brain glowing",
+      "seconds": 3
+    }
+  ],
+  "title": "Do We Really Use Only 10% of Our Brain?",
+  "description": "Myth: we only use 10% of our brain. Brain scans show no area sits silent, and damage to even a small part, as in a stroke, can cause lasting problems, so there's no spare 90%. The brain is about 2% of body weight but uses about 20% of the body's energy. And there's no record Einstein ever said it.\n\nSources:\n1. Vreeman RC, Carroll AE. Medical myths. BMJ. 2007;335(7633):1288-1289. https://doi.org/10.1136/bmj.39420.420370.25 (free: https://pmc.ncbi.nlm.nih.gov/articles/PMC2151163/)\n2. Chudler EH. Do We Use Only 10% of Our Brains? Neuroscience for Kids, University of Washington. https://faculty.washington.edu/chudler/tenper.html\n3. Raichle ME, Gusnard DA. Appraising the brain's energy budget. PNAS. 2002;99(16):10237-10239. https://doi.org/10.1073/pnas.172399499 (free: https://pmc.ncbi.nlm.nih.gov/articles/PMC124895/)\n4. Mergenthaler P, et al. Sugar for the brain: the role of glucose in physiological and pathological brain function. Trends Neurosci. 2013;36(10):587-597. https://pmc.ncbi.nlm.nih.gov/articles/PMC3900881/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#brain",
+    "#neuroscience"
+  ],
+  "music_mood": "mystery",
+  "sources": [
+    {
+      "citation": "Vreeman RC, Carroll AE, BMJ, 2007 (Medical myths)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2151163/",
+      "claim": "'Numerous types of brain imaging studies show that no area of the brain is completely silent or inactive'; 'damage to almost any area of the brain has specific and lasting effects'; 'Detailed probing of the brain has failed to identify the “non-functioning” 90%'; 'Some sources attribute this claim to Albert Einstein, but no such reference or statement by Einstein has ever been recorded'"
+    },
+    {
+      "citation": "Chudler EH, Neuroscience for Kids, University of Washington",
+      "url": "https://faculty.washington.edu/chudler/tenper.html",
+      "claim": "'There is no scientific evidence to suggest that we use only 10% of our brains'; 'functional brain imaging studies show that all parts of the brain function'; 'damage to a relatively small area of the brain, such as that caused by a stroke, may cause devastating disabilities'; asks 'Does this mean that you would be just fine if 90% of your brain was removed?'; the myth 'may have been started with a misquote of Albert Einstein'"
+    },
+    {
+      "citation": "Raichle ME, Gusnard DA, PNAS, 2002",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC124895/",
+      "claim": "'the brain represents about 2% of the body weight ... the brain accounts for about 20% of the oxygen and, hence, calories consumed by the body'"
+    },
+    {
+      "citation": "Mergenthaler P et al., Trends in Neurosciences, 2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3900881/",
+      "claim": "'In humans, the brain accounts for ~2% of the body weight, but it consumes ~20% of glucose-derived energy'"
+    }
+  ],
+  "verified": true
+}
