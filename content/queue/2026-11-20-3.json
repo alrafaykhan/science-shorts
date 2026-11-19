@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-20",
+  "series": "body_if",
+  "topic": "What happens in your body when you cry? (tears come from glands above the outer corner of each eye; three kinds: basal tears keep eyes moist all the time, reflex tears wash away irritants, emotional tears come with strong feelings; tears drain through a tiny opening near the inner corner, down a duct into the nose)",
+  "hook": "What happens in your body when you cry?",
+  "cover": "WHERE DO YOUR TEARS GO?",
+  "script": "What happens in your body when you cry? Your tears come from glands tucked above the outer corner of each eye. And you make three kinds. Basal tears flow all the time, keeping your eyes moist. Reflex tears rush out to wash away irritants, like dust or onion fumes. Emotional tears come with strong feelings, like sadness or joy. So where do they go? Through a tiny hole near the inner corner of your eye, down a duct, and into your nose. Next time you cry, think about where your tears end up.",
+  "scenes": [
+    {
+      "text": "Crying?",
+      "visual": "face with a tear rolling down",
+      "seconds": 3
+    },
+    {
+      "text": "Tears come from glands above each eye",
+      "visual": "cutaway of the eye: tear gland at the upper outer corner",
+      "seconds": 5
+    },
+    {
+      "text": "Three kinds. 1. Basal: always flowing, eyes stay moist",
+      "visual": "three droplets appear; thin tear film sweeps over the eye",
+      "seconds": 5
+    },
+    {
+      "text": "Reflex: wash away dust, onion fumes",
+      "visual": "onion fumes drift in, tears gush out",
+      "seconds": 4
+    },
+    {
+      "text": "Emotional: sadness or joy",
+      "visual": "sad and happy faces with tears",
+      "seconds": 4
+    },
+    {
+      "text": "Tiny hole, a duct, into your nose",
+      "visual": "tears drain into a hole at the inner corner, down a duct to the nose",
+      "seconds": 6
+    },
+    {
+      "text": "Next time you cry...",
+      "visual": "face with a tear and a nose highlight",
+      "seconds": 3
+    }
+  ],
+  "title": "What Happens in Your Body When You Cry?",
+  "description": "Tears come from glands above the outer corner of each eye, and you make three kinds: basal tears that keep your eyes moist all the time, reflex tears that wash away irritants, and emotional tears that come with strong feelings. They drain through a tiny opening near the inner corner of your eye, down a duct and into your nose.\n\nSources:\n1. Cleveland Clinic. Tears: Function, Types & Composition. https://my.clevelandclinic.org/health/body/tears\n2. Nakamura S. Neural circuit of tear secretion. Brain Nerve. 2021;73(11):1217-1223. https://doi.org/10.11477/mf.1416201920\n3. Conrady CD, Joos ZP, Patel BCK. Review: The Lacrimal Gland and Its Role in Dry Eye. J Ophthalmol. 2016. https://pmc.ncbi.nlm.nih.gov/articles/PMC4793137/\n4. MedlinePlus (U.S. National Library of Medicine). Blocked tear duct. https://medlineplus.gov/ency/article/001016.htm",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#tears",
+    "#eyes"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Cleveland Clinic, Tears",
+      "url": "https://my.clevelandclinic.org/health/body/tears",
+      "claim": "lacrimal glands are 'at the upper outside corner of your eyes'; 'Your eyes produce three types of tears: basal tears, reflex tears and emotional tears'; basal tears 'are responsible for keeping your eyes lubricated. Your eyes constantly release small quantities'; reflex tears 'help wash away harmful irritants like dust, smoke or onion fumes'; 'Strong emotions like sadness, joy or grief cause your body to produce emotional tears'; tears 'drain into your tear ducts that empty into the back of your nose'"
+    },
+    {
+      "citation": "Nakamura S, Brain and Nerve, 2021 (Keio University)",
+      "url": "https://doi.org/10.11477/mf.1416201920",
+      "claim": "'Tear secretions have three secretory modes ... Basal secretion, a continuous flow, moistens the surface of the cornea. Reflex tearing, a marked transient secretion, removes foreign bodies or irritant chemicals from the ocular surface. Emotional secretion, which occurs due to emotional arousal.'"
+    },
+    {
+      "citation": "Conrady CD, Joos ZP, Patel BCK, Journal of Ophthalmology, 2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4793137/",
+      "claim": "'The main lacrimal gland is situated superotemporally in the orbit' (upper outer part of the eye socket)"
+    },
+    {
+      "citation": "MedlinePlus (NIH/NLM), Blocked tear duct",
+      "url": "https://medlineplus.gov/ency/article/001016.htm",
+      "claim": "'the pathway that carries tears from the surface of the eye into the nose'; tears 'drain into a very small opening (punctum) in the corner of your eye, near your nose. This opening is the entrance to the nasolacrimal duct'"
+    }
+  ],
+  "verified": true
+}
