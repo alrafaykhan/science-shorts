@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-21",
+  "series": "space_if",
+  "topic": "What if you lived on the International Space Station? (it circles Earth about every hour and a half at about 28,800 km/h, so about 16 sunrises and 16 sunsets a day; you float not because gravity is gone but because you and the station are in free fall, moving sideways so fast you fall around Earth)",
+  "hook": "What if you lived on the space station?",
+  "cover": "16 SUNRISES A DAY?",
+  "script": "What if you lived on the space station? You'd circle Earth about every hour and a half, at about 28,800 kilometres an hour. That means about 16 sunrises and 16 sunsets every single day. And you'd float. Not because there's no gravity: up there, gravity still pulls on you. You float because you and the station are falling together, all the time. But you're moving sideways so fast that you keep missing the ground, and fall around Earth instead. Would you want 16 sunrises a day?",
+  "scenes": [
+    {
+      "text": "Life on the space station?",
+      "visual": "space station in orbit above a curved Earth",
+      "seconds": 3
+    },
+    {
+      "text": "Circle Earth every hour and a half",
+      "visual": "station loops around Earth; orbit clock",
+      "seconds": 4
+    },
+    {
+      "text": "About 28,800 km/h",
+      "visual": "speed streaks behind the station",
+      "seconds": 3
+    },
+    {
+      "text": "About 16 sunrises and 16 sunsets a day",
+      "visual": "sun rises and sets over the horizon again and again with a counter",
+      "seconds": 5
+    },
+    {
+      "text": "You'd float",
+      "visual": "astronaut floating in the cabin",
+      "seconds": 2
+    },
+    {
+      "text": "Gravity still pulls on you",
+      "visual": "arrow from Earth pulling on the station",
+      "seconds": 4
+    },
+    {
+      "text": "Falling together, all the time",
+      "visual": "station and astronaut both falling, astronaut floats relative to the cabin",
+      "seconds": 4
+    },
+    {
+      "text": "Moving sideways so fast you miss the ground",
+      "visual": "sideways arrow plus falling arrow bend into a circular orbit",
+      "seconds": 6
+    },
+    {
+      "text": "16 sunrises a day?",
+      "visual": "sunrise over Earth's limb from the station window",
+      "seconds": 3
+    }
+  ],
+  "title": "What If You Lived on the Space Station?",
+  "description": "Living on the International Space Station, you'd circle Earth about every hour and a half at about 28,800 km/h, so you'd see about 16 sunrises and 16 sunsets a day. You'd float, but not because gravity is gone: you and the station are falling together all the time, moving sideways so fast that you fall around Earth.\n\nSources:\n1. NASA. International Space Station Facts and Figures. https://www.nasa.gov/international-space-station/space-station-facts-and-figures/\n2. ESA. Where is the International Space Station? https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Where_is_the_International_Space_Station\n3. ESA. Space sunrise (Thomas Pesquet, 2017). https://www.esa.int/ESA_Multimedia/Images/2017/02/Space_sunrise\n4. NASA. What Is Microgravity? (Grades 5-8). https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/\n5. ESA. mISSion possible, Lesson 2: What is weightlessness? https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/mISSion_possible/Lesson_2_What_is_weightlessness_What_does_it_feel_like",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#iss",
+    "#astronaut"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA, International Space Station Facts and Figures",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+      "claim": "crew 'traveling at a speed of five miles per second, orbiting Earth about every 90 minutes'; 'In 24 hours, the space station makes 16 orbits of Earth, traveling through 16 sunrises and sunsets'"
+    },
+    {
+      "citation": "ESA, Where is the International Space Station?",
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Where_is_the_International_Space_Station",
+      "claim": "'At 28 800 km/h it only takes 92 minutes for the weightless laboratory to make a complete circuit of Earth. Astronauts working and living on the Station experience 16 sunrises and sunsets each day.'"
+    },
+    {
+      "citation": "ESA, Space sunrise (ESA astronaut Thomas Pesquet), 2017",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2017/02/Space_sunrise",
+      "claim": "'We experience 16 sunrises every 24 hours on the International Space Station as it takes us 90 minutes to do a complete orbit of our planet flying at 28 800 km/h'"
+    },
+    {
+      "citation": "NASA, What Is Microgravity? (Grades 5-8)",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+      "claim": "at the station's altitude 'Earth's gravity is about 90 percent of what it is on the planet's surface'; astronauts float 'because they are in free fall'; 'The spacecraft, its crew and any objects aboard are all falling toward but around Earth. Since they are all falling together, the crew and objects appear to float'"
+    },
+    {
+      "citation": "ESA, mISSion possible Lesson 2: What is weightlessness?",
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/mISSion_possible/Lesson_2_What_is_weightlessness_What_does_it_feel_like",
+      "claim": "'Astronauts on the International Space Station are in free fall all the time. Gravity still pulls on the Station, but because it travels around the Earth at such high speed, its travelling forwards equals out the falling and the ISS stays more or less at the same height.'"
+    }
+  ],
+  "verified": true
+}
