@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-21",
+  "series": "myth_fact",
+  "topic": "Myth: sugar makes kids hyperactive (in blinded studies, kids given sugar or a sugar-free sweetener behaved the same; a meta-analysis found sugar doesn't affect children's behavior or thinking, though a small effect in some kids can't be ruled out; parents' expectations may explain the belief)",
+  "hook": "Does sugar really make kids hyper?",
+  "cover": "SUGAR MAKES KIDS HYPER?",
+  "script": "Does sugar really make kids hyper? It's a myth. In careful studies, kids got either sugar or a sugar-free sweetener, and nobody knew which: not the kids, not their parents, not the researchers. Their behavior didn't change. A big review of these studies found that sugar doesn't affect children's behavior or thinking, though a tiny effect in some kids can't be fully ruled out. So why does the sugar rush seem so real? Expectations. Parents who believe in it tend to see it. Next party, watch closely.",
+  "scenes": [
+    {
+      "text": "Sugar rush?",
+      "visual": "kid with a cupcake bouncing, question mark",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH",
+      "visual": "red MYTH stamp",
+      "seconds": 2
+    },
+    {
+      "text": "FACT: blind tests, sugar or sweetener",
+      "visual": "two identical cups, one sugar one sweetener, labels hidden",
+      "seconds": 6
+    },
+    {
+      "text": "No change in behavior. Big review: no effect on behavior or thinking",
+      "visual": "behavior meter flat for both cups; stack of studies with a check",
+      "seconds": 6
+    },
+    {
+      "text": "Tiny effect in some kids? Not ruled out",
+      "visual": "small caveat tag",
+      "seconds": 3
+    },
+    {
+      "text": "Why so real? Expectations",
+      "visual": "parent with thought bubble of a hyper kid",
+      "seconds": 4
+    },
+    {
+      "text": "Believe it, see it",
+      "visual": "parent's glasses tinted with 'sugar rush'",
+      "seconds": 3
+    },
+    {
+      "text": "Next party, watch closely",
+      "visual": "party scene with magnifying glass",
+      "seconds": 3
+    }
+  ],
+  "title": "Does Sugar Really Make Kids Hyper?",
+  "description": "Myth: sugar makes kids hyperactive. In blinded studies, children given sugar or a sugar-free sweetener behaved the same, and a review of these studies found sugar doesn't affect children's behavior or thinking (a small effect in some kids can't be fully ruled out). Parents' expectations may explain why the sugar rush seems so real.\n\nSources:\n1. Wolraich ML, Wilson DB, White JW. The effect of sugar on behavior or cognition in children: a meta-analysis. JAMA. 1995;274(20):1617-1621. https://doi.org/10.1001/jama.1995.03530200053037\n2. Wolraich ML, et al. Effects of diets high in sucrose or aspartame on the behavior and cognitive performance of children. N Engl J Med. 1994;330(5):301-307. https://doi.org/10.1056/NEJM199402033300501\n3. Hoover DW, Milich R. Effects of sugar ingestion expectancies on mother-child interactions. J Abnorm Child Psychol. 1994;22(4):501-515. https://doi.org/10.1007/BF02168088",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#sugar",
+    "#parenting"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Wolraich ML, Wilson DB, White JW, JAMA, 1995 (meta-analysis)",
+      "url": "https://doi.org/10.1001/jama.1995.03530200053037",
+      "claim": "included studies had to 'use a placebo (artificial sweetener) condition' and 'blind the subjects, parents, and research staff'; 'sugar does not affect the behavior or cognitive performance of children. The strong belief of parents may be due to expectancy and common association. However, a small effect of sugar or effects on subsets of children cannot be ruled out.'"
+    },
+    {
+      "citation": "Wolraich ML et al., New England Journal of Medicine, 1994 (double-blind controlled trial)",
+      "url": "https://doi.org/10.1056/NEJM199402033300501",
+      "claim": "'double-blind controlled trial' of diets high in sucrose vs aspartame vs saccharin; 'neither dietary sucrose nor aspartame affects children's behavior or cognitive function'"
+    },
+    {
+      "citation": "Hoover DW, Milich R, Journal of Abnormal Child Psychology, 1994 (randomized trial)",
+      "url": "https://doi.org/10.1007/BF02168088",
+      "claim": "tested 'the hypothesis that commonly reported negative effects of sugar on children's behavior may be due to parental expectancies'; all children received a placebo, yet 'Mothers in the sugar expectancy condition rated their children as significantly more hyperactive'"
+    }
+  ],
+  "verified": true
+}
