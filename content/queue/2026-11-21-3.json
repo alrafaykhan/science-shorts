@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-21",
+  "series": "body_if",
+  "topic": "What happens under your skin when you bruise? (small blood vessels break and blood leaks under the skin; the bruise starts red or purple; enzymes break the red hemoglobin down step by step into new pigments; bilirubin is yellow; the bruise turns greenish-yellow, then fades back to normal skin colour)",
+  "hook": "What happens under your skin when you bruise?",
+  "cover": "WHY BRUISES CHANGE COLOUR",
+  "script": "What happens under your skin when you bruise? A bump breaks tiny blood vessels, and blood leaks into the tissue under your skin. At first, the bruise looks red or purple. Then your body starts cleaning up. Enzymes break down hemoglobin, the red pigment in blood, step by step into new pigments. One of them, bilirubin, is yellow. That's why a bruise shifts to greenish-yellow as it heals, before fading back to your normal skin colour. Those changing colours are your body clearing away old blood.",
+  "scenes": [
+    {
+      "text": "Bruise?",
+      "visual": "arm bumps into a table edge",
+      "seconds": 3
+    },
+    {
+      "text": "Tiny vessels break, blood leaks out",
+      "visual": "skin cutaway: a small vessel cracks and red blood pools beneath the skin",
+      "seconds": 5
+    },
+    {
+      "text": "At first: red or purple",
+      "visual": "bruise on the skin shows red-purple",
+      "seconds": 3
+    },
+    {
+      "text": "Your body starts cleaning up",
+      "visual": "pooled blood begins to change",
+      "seconds": 2
+    },
+    {
+      "text": "Enzymes break hemoglobin into new pigments",
+      "visual": "red pigment pieces split step by step into new coloured pieces",
+      "seconds": 6
+    },
+    {
+      "text": "Bilirubin is yellow",
+      "visual": "yellow pigment molecules spread",
+      "seconds": 3
+    },
+    {
+      "text": "Shifts to greenish as it heals",
+      "visual": "bruise colour shifts through greenish-yellow",
+      "seconds": 4
+    },
+    {
+      "text": "Then fades to normal",
+      "visual": "bruise fades away",
+      "seconds": 3
+    },
+    {
+      "text": "Changing: old blood being cleared",
+      "visual": "timeline strip of bruise colours",
+      "seconds": 4
+    }
+  ],
+  "title": "Why Do Bruises Change Colour?",
+  "description": "A bump breaks tiny blood vessels and blood leaks under your skin, so a bruise starts red or purple. Enzymes then break down hemoglobin, blood's red pigment, step by step into new pigments, including yellow bilirubin. That's why a bruise turns greenish-yellow as it heals before fading back to normal skin colour.\n\nSources:\n1. MedlinePlus (U.S. National Library of Medicine). Bruise. https://medlineplus.gov/ency/article/007213.htm\n2. Cleveland Clinic. Bruises (Ecchymosis). https://my.clevelandclinic.org/health/diseases/15235-bruises\n3. Langlois NEI, et al. Heme oxygenase-1 and heme oxygenase-2 expression in bruises. Forensic Sci Med Pathol. 2015;11(4):482-487. https://doi.org/10.1007/s12024-015-9660-1\n4. Stam B, et al. Can color inhomogeneity of bruises be used to establish their age? J Biophotonics. 2011;4(10):759-767. https://doi.org/10.1002/jbio.201100021\n5. Pirone C, et al. Animal pigment bilirubin discovered in plants. J Am Chem Soc. 2009;131(8):2830. https://doi.org/10.1021/ja809065g\n6. Hughes VK, et al. The practical application of reflectance spectrophotometry for the demonstration of haemoglobin and its degradation in bruises. J Clin Pathol. 2004;57(4):355-359. https://doi.org/10.1136/jcp.2003.011445",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#bruise",
+    "#biology"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "MedlinePlus (NIH/NLM), Bruise",
+      "url": "https://medlineplus.gov/ency/article/007213.htm",
+      "claim": "'A bruise occurs when small blood vessels break and leak their contents into the soft tissue beneath the skin'; 'The bruise begins as a pinkish red color ... Eventually, the bruise changes to a bluish color, then greenish-yellow, and finally returns to the normal skin color as it heals'"
+    },
+    {
+      "citation": "Cleveland Clinic, Bruises (Ecchymosis)",
+      "url": "https://my.clevelandclinic.org/health/diseases/15235-bruises",
+      "claim": "'Broken blood vessels cause bruises'; blood seeps 'out of your blood vessel and pool[s] underneath your skin'; bruises 'may appear red or purplish at first ... As the area heals, the bruise may turn a lighter shade of brown, green or yellow'"
+    },
+    {
+      "citation": "Langlois NEI et al., Forensic Science, Medicine and Pathology, 2015 (University of Adelaide)",
+      "url": "https://doi.org/10.1007/s12024-015-9660-1",
+      "claim": "'The first step in catabolism of hemoglobin in a bruise is performed by the enzyme heme oxygenase, which produces biliverdin that is then reduced to bilirubin. The development of yellow coloration in bruises can be attributed to local accumulation of degradation products of hemoglobin, including bilirubin'"
+    },
+    {
+      "citation": "Stam B et al., Journal of Biophotonics, 2011 (University of Amsterdam)",
+      "url": "https://doi.org/10.1002/jbio.201100021",
+      "claim": "healing bruises have 'a smaller red-blue core area, caused by hemoglobin ... surrounded by a larger yellow area, caused by bilirubin, which is enzymatically formed from hemoglobin'"
+    },
+    {
+      "citation": "Pirone C et al., Journal of the American Chemical Society, 2009",
+      "url": "https://doi.org/10.1021/ja809065g",
+      "claim": "bilirubin 'is the degradative product of heme' and 'the pigment responsible for the yellow color of jaundice and healing bruises'"
+    },
+    {
+      "citation": "Hughes VK et al., Journal of Clinical Pathology, 2004 (University of Sydney)",
+      "url": "https://doi.org/10.1136/jcp.2003.011445",
+      "claim": "'the yellow colour in a bruise is proportional to the amount of local haemoglobin breakdown'"
+    }
+  ],
+  "verified": true
+}
