@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-22",
+  "series": "nature_if",
+  "topic": "What if you stood under the northern lights? (swaying curtains of light; the Sun's charged particles, the solar wind, meet Earth's magnetic field and particles are launched down near the magnetic poles; they collide with oxygen and nitrogen high in the atmosphere, around 100 km and higher, making them glow; oxygen gives the common green and red higher up; nitrogen adds pink or purple edges; in the south it is the southern lights)",
+  "hook": "What if you stood under the northern lights?",
+  "cover": "WHAT MAKES THE NORTHERN LIGHTS?",
+  "script": "What if you stood under the northern lights? Above you, curtains of light would ripple and sway across the sky. It starts with the Sun's stream of charged particles, the solar wind, hitting Earth's magnetic field. Energy builds up, and fast particles rain down near the poles. High above the clouds, around 100 kilometres up and higher, they slam into oxygen and nitrogen, making the gases glow. Oxygen gives the common green, and red higher up. Nitrogen adds pink or purple edges. Down south, the same show is called the southern lights.",
+  "scenes": [
+    {
+      "text": "Northern lights?",
+      "visual": "person on snowy ground under a night sky",
+      "seconds": 3
+    },
+    {
+      "text": "Curtains ripple and sway",
+      "visual": "green aurora curtains sway overhead",
+      "seconds": 4
+    },
+    {
+      "text": "Starts with the Sun's charged particles",
+      "visual": "Sun sends a stream of particles toward Earth",
+      "seconds": 5
+    },
+    {
+      "text": "Energy builds; rain down near the poles",
+      "visual": "Earth's magnetic field lines guide particles to the polar ovals",
+      "seconds": 4
+    },
+    {
+      "text": "Around 100 km up and higher: gases glow",
+      "visual": "particles hit atoms high in the atmosphere, atoms light up",
+      "seconds": 6
+    },
+    {
+      "text": "Gives the common green; red up top",
+      "visual": "altitude bands: green lower, red higher",
+      "seconds": 4
+    },
+    {
+      "text": "Nitrogen: pink or purple edges",
+      "visual": "pink fringe on the curtain's lower edge",
+      "seconds": 3
+    },
+    {
+      "text": "Down south: the southern lights",
+      "visual": "globe flips to show the southern aurora oval",
+      "seconds": 4
+    }
+  ],
+  "title": "What If You Stood Under the Northern Lights?",
+  "description": "Under the northern lights, curtains of light ripple across the sky. It starts with the solar wind, the Sun's stream of charged particles, meeting Earth's magnetic field; particles then rain down near the poles and slam into oxygen and nitrogen high in the atmosphere, making them glow. Oxygen gives green (and red higher up), nitrogen adds pink or purple edges. In the south it's the southern lights.\n\nSources:\n1. NOAA Space Weather Prediction Center. Aurora. https://www.swpc.noaa.gov/phenomena/aurora\n2. NASA Science. Auroras. https://science.nasa.gov/sun/auroras/\n3. Canadian Space Agency. What are the northern lights? https://www.asc-csa.gc.ca/eng/astronomy/northern-lights/what-are-northern-lights.asp\n4. Canadian Space Agency. The colours of the northern lights. https://www.asc-csa.gc.ca/eng/astronomy/northern-lights/colours-of-northern-lights.asp\n5. U.S. National Park Service. The Colors of the Aurora. https://www.nps.gov/articles/-articles-aps-v8-i1-c9.htm",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#nature",
+    "#aurora",
+    "#northernlights"
+  ],
+  "music_mood": "nature",
+  "sources": [
+    {
+      "citation": "NOAA Space Weather Prediction Center, Aurora",
+      "url": "https://www.swpc.noaa.gov/phenomena/aurora",
+      "claim": "'The accelerated electrons follow the magnetic field of Earth down to the Polar Regions where they collide with oxygen and nitrogen atoms and molecules in Earth's upper atmosphere ... they release their energy in the form of light'; 'The aurora typically forms 80 to 500 km above Earth's surface'; rays 'look much like a curtain'; arcs 'begin to twist and sway'; names Aurora Borealis (Northern Lights) and Aurora Australis (Southern Lights)"
+    },
+    {
+      "citation": "NASA Science, Auroras",
+      "url": "https://science.nasa.gov/sun/auroras/",
+      "claim": "'The Sun continuously produces an outflow of charged particles ... known as the solar wind. When the solar wind reaches Earth, it can interact with Earth's magnetic shield, often depositing and accumulating energy there. When this energy is finally released, much of it rains down on our atmosphere, causing auroras'; 'The most common color is green, which is produced when oxygen is excited by electrons around 60 mi (100 km) above Earth's surface'; 'Oxygen ... can produce green and red ... red occurs above 120 miles (200 km)'; nitrogen 'gives the lower edge of the aurora a reddish-purple to pink glow'; 'southern lights (aurora australis)'"
+    },
+    {
+      "citation": "Canadian Space Agency, What are the northern lights?",
+      "url": "https://www.asc-csa.gc.ca/eng/astronomy/northern-lights/what-are-northern-lights.asp",
+      "claim": "'The Sun blasts charged particles (electrons and protons) into space, which is called the solar wind. Earth's magnetic field forms an invisible shield'; field lines 'snap back like an elastic band, launching charged particles down'; auroras 'occur near Earth's magnetic poles'; 'Auroras in the southern hemisphere are known as the southern lights'"
+    },
+    {
+      "citation": "Canadian Space Agency, The colours of the northern lights",
+      "url": "https://www.asc-csa.gc.ca/eng/astronomy/northern-lights/colours-of-northern-lights.asp",
+      "claim": "'The northern lights most often occur at altitudes of 100 to 300 km'; 'Green is the most common colour seen from the ground and is produced when charged particles collide with oxygen molecules'; red 'a bit higher in the atmosphere'; 'the lower edge of an aurora will have a pink or dark red fringe, which is produced by nitrogen molecules'"
+    },
+    {
+      "citation": "U.S. National Park Service, The Colors of the Aurora",
+      "url": "https://www.nps.gov/articles/-articles-aps-v8-i1-c9.htm",
+      "claim": "atomic oxygen causes 'the most common auroral emission, the green line'; molecular nitrogen 'radiates promptly in deep blue and red colors. Mixing these together gives purple. The bottom edge of a green auroral curtain gets this purple color'"
+    }
+  ],
+  "verified": true
+}
