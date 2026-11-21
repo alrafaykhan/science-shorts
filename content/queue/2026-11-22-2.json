@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-22",
+  "series": "myth_fact",
+  "topic": "Myth: goldfish have a three-second memory (in lab experiments goldfish learned tasks and still remembered them days later; scientists use goldfish to study long-term memory; forming it needs the brain to make new molecules, and blocking that made fish forget)",
+  "hook": "Do goldfish really have a three-second memory?",
+  "cover": "3-SECOND GOLDFISH MEMORY?",
+  "script": "Do goldfish really have a three-second memory? It's a myth. In lab experiments, goldfish learned new tasks and still remembered them days later. Scientists even use goldfish to study how long-term memories form. Their brains have to build new molecules to lock a memory in. When researchers blocked that process, the fish forgot what they had learned, which shows there was a real long-term memory to lose. So your goldfish isn't wiping its mind every few seconds. It's a lot smarter than the myth gives it credit for.",
+  "scenes": [
+    {
+      "text": "3-second memory?",
+      "visual": "goldfish in a bowl with a stopwatch",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH",
+      "visual": "red MYTH stamp",
+      "seconds": 2
+    },
+    {
+      "text": "FACT: learned tasks, remembered days later",
+      "visual": "goldfish learning a task; calendar flips forward days; fish still does it",
+      "seconds": 6
+    },
+    {
+      "text": "Used to study long-term memory",
+      "visual": "scientist with goldfish tank and brain icon",
+      "seconds": 4
+    },
+    {
+      "text": "Brains build new molecules to lock it in",
+      "visual": "goldfish brain with molecules assembling into a lock",
+      "seconds": 4
+    },
+    {
+      "text": "Blocked that: fish forgot",
+      "visual": "red X over the molecule process; fish confused",
+      "seconds": 5
+    },
+    {
+      "text": "Not wiping its mind every few seconds",
+      "visual": "stopwatch crossed out",
+      "seconds": 3
+    },
+    {
+      "text": "Smarter than the myth",
+      "visual": "goldfish with a sparkle",
+      "seconds": 3
+    }
+  ],
+  "title": "Do Goldfish Really Have a 3-Second Memory?",
+  "description": "Myth: goldfish have a three-second memory. In lab experiments, goldfish learned tasks and still remembered them days later, and scientists use goldfish to study how long-term memories form. Forming one needs the brain to build new molecules; when researchers blocked that, the fish forgot what they had learned.\n\nSources:\n1. Schmidt R. Changes in subcellular distribution of ependymins in goldfish brain induced by learning. J Neurochem. 1987;48(6):1870-1878. https://doi.org/10.1111/j.1471-4159.1987.tb05750.x\n2. Piront ML, Schmidt R. Inhibition of long-term memory formation by anti-ependymin antisera after active shock-avoidance learning in goldfish. Brain Res. 1988;442(1):53-62. https://doi.org/10.1016/0006-8993(88)91431-x\n3. Ohi S. Effects of actinomycin D on brain RNA synthesis and discrimination learning in the goldfish (Carassius auratus). Physiol Behav. 1977;19(2):261-264. https://doi.org/10.1016/0031-9384(77)90336-5",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#goldfish",
+    "#memory"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Schmidt R, Journal of Neurochemistry, 1987 (Goethe University Frankfurt)",
+      "url": "https://doi.org/10.1111/j.1471-4159.1987.tb05750.x",
+      "claim": "'Goldfish were trained for 4 h to swim with an attached polystyrene foam float and tested for retention 3 days later'; anti-ependymin antisera 'prevent long-term memory formation'; 'ependymins present in the ECF are used during biochemical reactions of memory consolidation'"
+    },
+    {
+      "citation": "Piront ML, Schmidt R, Brain Research, 1988 (Goethe University Frankfurt)",
+      "url": "https://doi.org/10.1016/0006-8993(88)91431-x",
+      "claim": "goldfish 'were trained in a shuttle-box to cross a barrier in order to avoid electric shocks'; antisera 'blocked retention of the learned avoidance when injected 0.5, 4.5 or 24 h after acquisition' but not 72 h after: 'long-term memory was already consolidated'; ependymins 'serve a general function in biochemical reactions essential for long-term memory formation'; earlier, antisera 'were found to cause amnesia'"
+    },
+    {
+      "citation": "Ohi S, Physiology & Behavior, 1977",
+      "url": "https://doi.org/10.1016/0031-9384(77)90336-5",
+      "claim": "goldfish 'were given 4-day-training of visual discrimination'; when brain RNA synthesis was inhibited, fish 'showed deficits in between-day retention (long-term memory)'; 'brain RNA synthesis is necessary ... for the formation of long-term memory'"
+    }
+  ],
+  "verified": true
+}
