@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-22",
+  "series": "body_if",
+  "topic": "What happens in your body when you get a fever? (immune cells send chemical signals to the brain's temperature centre, the hypothalamus, raising its set point; the body heats up by narrowing skin blood vessels to keep heat in and shivering to make heat, so you can feel cold and shiver while your temperature rises; fever is part of the body's defence against infection)",
+  "hook": "What happens in your body during a fever?",
+  "cover": "WHY FEVERS GIVE YOU CHILLS",
+  "script": "What happens in your body during a fever? When you're fighting an infection, immune cells send chemical signals to your brain. They reach your temperature control centre, the hypothalamus, and turn up its thermostat. Suddenly, your normal temperature feels too cold. So your body heats itself up: blood vessels in your skin tighten to keep heat in, and your muscles shiver to make more. That's why you can get chills while your temperature climbs. It's not a malfunction. A fever is part of your body's defence against infection.",
+  "scenes": [
+    {
+      "text": "Fever?",
+      "visual": "person under a blanket with a thermometer",
+      "seconds": 3
+    },
+    {
+      "text": "Immune cells signal the brain",
+      "visual": "immune cells release signal molecules that travel up to the brain",
+      "seconds": 5
+    },
+    {
+      "text": "Temperature centre: thermostat turned up",
+      "visual": "hypothalamus glows; a thermostat dial turns up",
+      "seconds": 5
+    },
+    {
+      "text": "Normal now feels too cold",
+      "visual": "thermometer at normal shows a blue 'too cold' zone",
+      "seconds": 3
+    },
+    {
+      "text": "Heats up: skin vessels tighten, keep heat in",
+      "visual": "skin blood vessels narrow, heat arrows stay inside",
+      "seconds": 5
+    },
+    {
+      "text": "Muscles shiver to make more",
+      "visual": "shaking muscle with heat waves",
+      "seconds": 3
+    },
+    {
+      "text": "Chills while it climbs",
+      "visual": "shivering person while the thermometer rises",
+      "seconds": 4
+    },
+    {
+      "text": "Part of your defence against infection",
+      "visual": "shield over the body, germs bouncing off",
+      "seconds": 5
+    }
+  ],
+  "title": "What Happens in Your Body During a Fever?",
+  "description": "When you're fighting an infection, immune cells send chemical signals to your brain's temperature centre, the hypothalamus, which turns up its thermostat. Your body then heats itself up: skin blood vessels tighten to keep heat in and muscles shiver to make more, which is why you can get chills while your temperature climbs. Fever is part of your body's defence against infection.\n\nSources:\n1. Bernheim HA, Block LH, Atkins E. Fever: pathogenesis, pathophysiology, and purpose. Ann Intern Med. 1979;91(2):261-270. https://doi.org/10.7326/0003-4819-91-2-261\n2. Wakefield KM, Henderson ST, Streit JG. Fever of unknown origin in the elderly. Prim Care. 1989;16(2):501-513. https://pubmed.ncbi.nlm.nih.gov/2664844/\n3. MedlinePlus (U.S. National Library of Medicine). Fever. https://medlineplus.gov/ency/article/003090.htm\n4. Cleveland Clinic. Fever. https://my.clevelandclinic.org/health/symptoms/10880-fever",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#fever",
+    "#immunesystem"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Bernheim HA, Block LH, Atkins E, Annals of Internal Medicine, 1979 (review)",
+      "url": "https://doi.org/10.7326/0003-4819-91-2-261",
+      "claim": "microbial stimuli 'activated bone-marrow-derived phagocytes to release a fever-inducing hormone (endogenous pyrogen)' which 'circulates to the thermoregulatory center of the brain (preoptic area of the anterior hypothalamus) where it causes an elevation in the \"set-point\"'; warm-blooded animals produce fever 'by increasing heat production (through shivering) or reducing heat loss (by peripheral vasoconstriction)'; fever evolved 'as an adaptive mechanism for controlling infection'"
+    },
+    {
+      "citation": "Wakefield KM, Henderson ST, Streit JG, Primary Care, 1989 (University of Kansas School of Medicine)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2664844/",
+      "claim": "IL-1 from 'phagocytic cells' acts 'as a hormone'; fever results when it 'initiates the synthesis of prostaglandins ... in the thermoregulatory center located in the anterior hypothalamus. The thermostatic set point is then raised and mechanisms to conserve heat (vasoconstriction) and to produce heat (shivering) are initiated'"
+    },
+    {
+      "citation": "MedlinePlus (NIH/NLM), Fever",
+      "url": "https://medlineplus.gov/ency/article/003090.htm",
+      "claim": "'Fever is an important part of the body's defense against infection'; refers to 'the brain's thermostat'"
+    },
+    {
+      "citation": "Cleveland Clinic, Fever",
+      "url": "https://my.clevelandclinic.org/health/symptoms/10880-fever",
+      "claim": "a fever 'can be a sign that your immune system has been activated, often to fight an infection'; symptoms include 'Chills, feeling cold, shivering and shaking'"
+    }
+  ],
+  "verified": true
+}
