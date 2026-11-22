@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-23",
+  "series": "space_if",
+  "topic": "What if you stood in a total solar eclipse? (the Moon passes between Earth and the Sun and covers its bright face; beads of sunlight shine through the Moon's rugged edge; the sky darkens like dawn or dusk; the corona, the Sun's outer atmosphere, appears as a glowing halo; totality lasts only a few minutes in a narrow path; only during totality is it safe to look without eclipse glasses)",
+  "hook": "What if you stood in a total solar eclipse?",
+  "cover": "INSIDE A TOTAL ECLIPSE",
+  "script": "What if you stood in a total solar eclipse? The Moon slides between Earth and the Sun and covers its bright face. Just before it does, beads of sunlight shine through gaps in the Moon's rugged, cratered edge. Then the sky darkens, like dawn or dusk, and the Sun's outer atmosphere, the corona, appears as a glowing halo. It lasts only a few minutes, along a narrow path. And only during that total phase is it safe to look without eclipse glasses. Would you travel to see one?",
+  "scenes": [
+    {
+      "text": "Total eclipse?",
+      "visual": "person on a hill looking up at the Sun with eclipse glasses",
+      "seconds": 3
+    },
+    {
+      "text": "The Moon covers the Sun's bright face",
+      "visual": "Moon disk slides over the Sun",
+      "seconds": 4
+    },
+    {
+      "text": "Beads of light at the Moon's rugged edge",
+      "visual": "thin crescent breaks into bright beads along a bumpy lunar edge",
+      "seconds": 5
+    },
+    {
+      "text": "Sky darkens like dusk",
+      "visual": "landscape dims to twilight",
+      "seconds": 3
+    },
+    {
+      "text": "The corona: a glowing halo",
+      "visual": "pearly halo around the black Moon",
+      "seconds": 5
+    },
+    {
+      "text": "Only a few minutes, narrow path",
+      "visual": "map with a thin shadow path and a timer",
+      "seconds": 4
+    },
+    {
+      "text": "Safe to look only during totality",
+      "visual": "eclipse glasses on before and after, off only during totality",
+      "seconds": 5
+    },
+    {
+      "text": "Would you travel to see one?",
+      "visual": "corona over a horizon",
+      "seconds": 3
+    }
+  ],
+  "title": "What If You Stood in a Total Solar Eclipse?",
+  "description": "In a total solar eclipse, the Moon passes between Earth and the Sun and covers its bright face. Just before, beads of sunlight shine through the Moon's rugged edge; then the sky darkens like dawn or dusk and the corona, the Sun's outer atmosphere, appears. Totality lasts only a few minutes along a narrow path, and only then is it safe to look without eclipse glasses.\n\nSources:\n1. NASA Science. Types of Solar Eclipses. https://science.nasa.gov/eclipses/types/\n2. NASA Science. Eclipse Viewing Safety. https://science.nasa.gov/eclipses/safety/\n3. NASA Science. What to expect (2024 total solar eclipse). https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/what-to-expect/\n4. ESA. The science of solar eclipses. https://www.esa.int/Science_Exploration/Space_Science/The_science_of_solar_eclipses\n5. NOAA NESDIS. Total Solar Eclipse. https://www.nesdis.noaa.gov/our-environment/optical-phenomena/solar-eclipse/total-solar-eclipse\n6. American Astronomical Society. How to View a Solar Eclipse Safely. https://eclipse.aas.org/eye-safety",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#eclipse",
+    "#astronomy"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Science, Types of Solar Eclipses",
+      "url": "https://science.nasa.gov/eclipses/types/",
+      "claim": "'A total solar eclipse happens when the Moon passes between the Sun and Earth, completely blocking the face of the Sun'; 'The sky will darken, as if it were dawn or dusk'; viewers 'can see the Sun's corona, the outer atmosphere, which is otherwise usually obscured by the bright face of the Sun'"
+    },
+    {
+      "citation": "NASA Science, Eclipse Viewing Safety",
+      "url": "https://science.nasa.gov/eclipses/safety/",
+      "claim": "'Except during the brief total phase of a total solar eclipse, when the Moon completely blocks the Sun's bright face, it is not safe to look directly at the Sun without specialized eye protection'; 'Eclipse glasses are NOT regular sunglasses'"
+    },
+    {
+      "citation": "NASA Science, What to expect (2024 eclipse)",
+      "url": "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/what-to-expect/",
+      "claim": "Baily's beads: 'As the Moon continues to move across the Sun, several points of light shine around the Moon's edges'"
+    },
+    {
+      "citation": "ESA, The science of solar eclipses",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/The_science_of_solar_eclipses",
+      "claim": "'the Moon passes directly between Earth and the Sun, blocking its light'; 'During a total eclipse, the Moon completely blocks out the Sun's bright surface and unveils the corona, the outermost part of its atmosphere'; 'When just a sliver of sunlight passes the Moon's edge ... the Moon's mountainous and cratered surface lets beads of light shine through some regions but not others'"
+    },
+    {
+      "citation": "NOAA NESDIS, Total Solar Eclipse",
+      "url": "https://www.nesdis.noaa.gov/our-environment/optical-phenomena/solar-eclipse/total-solar-eclipse",
+      "claim": "'the Moon ... covers the entire solar disk, resulting in a momentary darkening of the sky. As a result, the corona becomes visible as a halo of glowing plasma encircling the Moon'; the path of totality 'is relatively narrow'; 'The duration of totality varies but typically lasts for a few minutes'"
+    },
+    {
+      "citation": "American Astronomical Society, How to View a Solar Eclipse Safely",
+      "url": "https://eclipse.aas.org/eye-safety",
+      "claim": "'looking directly at the Sun is unsafe except during the brief total phase (\"totality\"), when the Moon entirely blocks the Sun's bright face, which happens only within the narrow path of totality and only for a few minutes'"
+    }
+  ],
+  "verified": true
+}
