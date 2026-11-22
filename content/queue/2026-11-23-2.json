@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-23",
+  "series": "myth_fact",
+  "topic": "Myth: hair and nails keep growing after death (after death the body dehydrates; skin and soft tissue shrink and pull back; hair and nails stay the same length but more of them shows, an optical illusion of growth)",
+  "hook": "Do hair and nails keep growing after death?",
+  "cover": "GROWING AFTER DEATH?",
+  "script": "Do hair and nails keep growing after death? It's a myth, though it's easy to see why people believe it. After death, the body loses water. As it dries out, the skin and soft tissue shrink and pull back around the nails and hair. The nails and hair stay exactly the same length. But with less skin around them, more of each one shows, so they look longer. It's an optical illusion, made by the contrast between shrunken skin and the unchanged nails and hair. Nothing is growing. The skin is simply shrinking away.",
+  "scenes": [
+    {
+      "text": "Still growing?",
+      "visual": "diagram of a fingertip with a nail and a ruler",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH",
+      "visual": "red MYTH stamp",
+      "seconds": 3
+    },
+    {
+      "text": "FACT: the body loses water",
+      "visual": "water droplets leaving a skin diagram",
+      "seconds": 3
+    },
+    {
+      "text": "Skin shrinks and pulls back",
+      "visual": "cuticle skin slides back from the nail",
+      "seconds": 5
+    },
+    {
+      "text": "Same length",
+      "visual": "ruler shows the nail is unchanged",
+      "seconds": 3
+    },
+    {
+      "text": "More shows, so it looks longer",
+      "visual": "exposed nail and hair stubble look longer",
+      "seconds": 5
+    },
+    {
+      "text": "Optical illusion",
+      "visual": "eye with a question mark",
+      "seconds": 2
+    },
+    {
+      "text": "Nothing is growing",
+      "visual": "growth arrow crossed out; skin shrinking arrows",
+      "seconds": 4
+    }
+  ],
+  "title": "Do Hair and Nails Keep Growing After Death?",
+  "description": "Myth: hair and nails keep growing after death. After death the body loses water, so the skin and soft tissue shrink and pull back around the nails and hair. The nails and hair stay the same length, but more of them shows, creating an optical illusion of growth.\n\nSources:\n1. Vreeman RC, Carroll AE. Medical myths. BMJ. 2007;335(7633):1288-1289. https://doi.org/10.1136/bmj.39420.420370.25 (free: https://pmc.ncbi.nlm.nih.gov/articles/PMC2151163/)\n2. UAMS Health (University of Arkansas for Medical Sciences), Dermatology Clinic. Do a Person's Hair and Fingernails Continue to Grow After Death? https://uamshealth.com/medical-myths/do-a-persons-hair-and-fingernails-continue-to-grow-after-death",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#humanbody",
+    "#biology"
+  ],
+  "music_mood": "mystery",
+  "sources": [
+    {
+      "citation": "Vreeman RC, Carroll AE, BMJ, 2007 (Medical myths)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2151163/",
+      "claim": "'dehydration of the body after death and drying or desiccation may lead to retraction of the skin around the hair or nails. The skin's retraction can create an appearance of increased length or of greater prominence because of the optical illusion created by contrasting the shrunken soft tissues with the nails or hair'; forensic anthropologist William Maples: 'it is pure moonshine'"
+    },
+    {
+      "citation": "UAMS Health Dermatology Clinic (University of Arkansas for Medical Sciences), 2019",
+      "url": "https://uamshealth.com/medical-myths/do-a-persons-hair-and-fingernails-continue-to-grow-after-death",
+      "claim": "'Hair and fingernails may appear longer after death, but not because they are still growing'; 'the skin around them has retracted'; 'After death, dehydration causes the skin and other soft tissues to shrink. This occurs while the hair and nails remain the same length. This change in the body creates the optical illusion of growth'"
+    }
+  ],
+  "verified": true
+}
