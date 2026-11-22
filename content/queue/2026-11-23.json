@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-23",
+  "series": "body_if",
+  "topic": "What happens to your fingers in water? (after a long soak the skin of fingertips, palms and soles wrinkles; it is an active process controlled by the nervous system, not just skin soaking up water; fingertip blood vessels narrow; fingers with damaged nerves don't wrinkle, so doctors use it as a nerve test; whether wrinkles improve grip on wet objects is still debated)",
+  "hook": "What happens to your fingers in water?",
+  "cover": "WHY FINGERS GO PRUNEY",
+  "script": "What happens to your fingers in water? After a long soak, the skin on your fingertips, palms and soles wrinkles. But it's not just skin soaking up water. It's an active process controlled by your nervous system. Blood vessels in your fingertips narrow, and the skin folds into wrinkles. Fingers with damaged nerves don't wrinkle the same way, so doctors even use it as a test of nerve function. Why do we have it? One study found wrinkly fingers handled wet objects faster. Another found no difference. Scientists are still debating.",
+  "scenes": [
+    {
+      "text": "Pruney fingers?",
+      "visual": "hand coming out of a bath with wrinkly fingertips",
+      "seconds": 3
+    },
+    {
+      "text": "Fingertips, palms and soles wrinkle",
+      "visual": "hand and foot outlines with wrinkle lines appearing",
+      "seconds": 4
+    },
+    {
+      "text": "Not just soaking up water",
+      "visual": "sponge soaking with a red X",
+      "seconds": 3
+    },
+    {
+      "text": "Active process, controlled by nerves",
+      "visual": "nerve signal travels down the arm to the fingertip",
+      "seconds": 4
+    },
+    {
+      "text": "Blood vessels narrow",
+      "visual": "fingertip cutaway: vessels narrow, skin folds",
+      "seconds": 4
+    },
+    {
+      "text": "Damaged nerves: stays smooth",
+      "visual": "one finger with a broken nerve stays smooth",
+      "seconds": 4
+    },
+    {
+      "text": "Doctors use it as a test",
+      "visual": "clipboard and wrinkled fingertip",
+      "seconds": 3
+    },
+    {
+      "text": "One study: better grip on wet objects",
+      "visual": "wrinkly fingers moving wet marbles faster, stopwatch",
+      "seconds": 4
+    },
+    {
+      "text": "Another: no difference. Still debated",
+      "visual": "balance scale tipping both ways, question mark",
+      "seconds": 4
+    }
+  ],
+  "title": "What Happens to Your Fingers in Water?",
+  "description": "After a long soak, the skin on your fingertips, palms and soles wrinkles. It's not just skin soaking up water: it's an active process controlled by your nervous system, with blood vessels in the fingertips narrowing. Fingers with damaged nerves don't wrinkle the same way, so doctors use it as a nerve test. Whether wrinkles improve grip on wet objects is still debated.\n\nSources:\n1. Haseleu J, et al. Water-induced finger wrinkles do not affect touch acuity or dexterity in handling wet objects. PLoS One. 2014;9(1):e84949. https://doi.org/10.1371/journal.pone.0084949\n2. Kareklas K, Nettle D, Smulders TV. Water-induced finger wrinkles improve handling of wet objects. Biol Lett. 2013;9(2):20120999. https://doi.org/10.1098/rsbl.2012.0999\n3. Wilder-Smith EP, Chow A. Water-immersion wrinkling is due to vasoconstriction. Muscle Nerve. 2003;27(3):307-311. https://doi.org/10.1002/mus.10323\n4. Hsieh CH, et al. EMLA and water immersion cause similar vasodilatation in replanted fingers. J Surg Res. 2007;143(2):265-269. https://doi.org/10.1016/j.jss.2006.07.042\n5. Wilder-Smith EP. Stimulated skin wrinkling as an indicator of limb sympathetic function. Clin Neurophysiol. 2015;126(1):10-16. https://doi.org/10.1016/j.clinph.2014.08.007",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#skin",
+    "#nerves"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Haseleu J et al., PLoS One, 2014 (Max Delbrück Center, Berlin)",
+      "url": "https://doi.org/10.1371/journal.pone.0084949",
+      "claim": "'Human non-hairy (glabrous) skin of the fingers, palms and soles wrinkles after prolonged exposure to water. Wrinkling is a sympathetic nervous system-dependent process'; 'skin wrinkling did not improve dexterity in handling wet objects'"
+    },
+    {
+      "citation": "Kareklas K, Nettle D, Smulders TV, Biology Letters, 2013 (Newcastle University)",
+      "url": "https://doi.org/10.1098/rsbl.2012.0999",
+      "claim": "'Upon continued submersion in water, the glabrous skin on human hands and feet forms wrinkles. The formation of these wrinkles is known to be an active process, controlled by the autonomic nervous system'; 'submerged objects are handled more quickly with wrinkled fingers than with unwrinkled fingers'"
+    },
+    {
+      "citation": "Wilder-Smith EP, Chow A, Muscle & Nerve, 2003 (National University Singapore)",
+      "url": "https://doi.org/10.1002/mus.10323",
+      "claim": "'Wrinkling was accompanied by significant reduction in blood flow velocity in all vessels, with a maximum in digital vessels'; 'water-immersion wrinkling is a function of digit pulp vasoconstriction'; used 'as a test of sympathetic nerve function'"
+    },
+    {
+      "citation": "Hsieh CH et al., Journal of Surgical Research, 2007 (Chang Gung University, Taiwan)",
+      "url": "https://doi.org/10.1016/j.jss.2006.07.042",
+      "claim": "'Skin wrinkling on water immersion is a reliable and simple test of sympathetic innervation'; after water immersion normal fingers 'showed a considerable ... decrease in blood perfusion'; replanted fingers with 'poor sympathetic innervation' showed 'vasodilatation and no skin wrinkling'"
+    },
+    {
+      "citation": "Wilder-Smith EP, Clinical Neurophysiology, 2015 (review)",
+      "url": "https://doi.org/10.1016/j.clinph.2014.08.007",
+      "claim": "'Skin wrinkling upon water immersion has been used as an indicator of limb nerve function for more than 80years'; wrinkling is 'dependent on digital vasoconstriction mediated via sympathetic nerve fibers'; a 'practical routine clinical bedside test'"
+    }
+  ],
+  "verified": true
+}
