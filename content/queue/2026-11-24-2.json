@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-24",
+  "series": "myth_fact",
+  "topic": "Myth: the tongue has separate zones for each taste (the tongue map; sweet at the tip, bitter at the back; it comes from a 1901 study by Hänig that found only small differences in sensitivity, later misread and turned into separate zones; in fact every basic taste can be detected all over the tongue, though some areas may be slightly more sensitive to certain tastes)",
+  "hook": "Myth: your tongue has a zone for each taste.",
+  "cover": "THE TONGUE MAP MYTH",
+  "script": "Myth: your tongue has a zone for each taste. Sweet at the tip, bitter at the back. You've probably seen the map. But it's wrong. The idea traces back to a study from 1901 that measured taste sensitivity around the tongue and found only small differences. Later, those small differences were misread and turned into separate zones. Fact: every basic taste can be detected all over your tongue. Some areas may be slightly more sensitive to certain tastes, but there's no sweet zone or bitter zone. The tongue map is a myth.",
+  "scenes": [
+    {
+      "text": "A zone for each taste?",
+      "visual": "cartoon tongue with the classic coloured zones",
+      "seconds": 3
+    },
+    {
+      "text": "Sweet at the tip, bitter at the back",
+      "visual": "labels on tip and back of tongue",
+      "seconds": 4
+    },
+    {
+      "text": "MYTH: it's wrong",
+      "visual": "red MYTH stamp over the map",
+      "seconds": 3
+    },
+    {
+      "text": "1901 study: only small differences",
+      "visual": "old paper with tiny bar differences",
+      "seconds": 5
+    },
+    {
+      "text": "Misread into separate zones",
+      "visual": "tiny bars balloon into hard-edged zones",
+      "seconds": 4
+    },
+    {
+      "text": "FACT: every basic taste, all over",
+      "visual": "tongue with all taste icons spread everywhere",
+      "seconds": 4
+    },
+    {
+      "text": "Some areas slightly more sensitive",
+      "visual": "faint gradient shading",
+      "seconds": 4
+    },
+    {
+      "text": "No sweet zone or bitter zone",
+      "visual": "zones crossed out",
+      "seconds": 4
+    }
+  ],
+  "title": "The Tongue Map Is a Myth",
+  "description": "Sweet at the tip, bitter at the back? The famous tongue map is wrong. It traces back to a 1901 study that found only small differences in taste sensitivity around the tongue, later misread and turned into separate zones. In fact, every basic taste can be detected all over your tongue, though some areas may be slightly more sensitive to certain tastes.\n\nSources:\n1. Wolfe JM, et al. Sensation & Perception, 4th ed. (Sinauer/Oxford University Press). Essay 15.1: Scientific Urban Legend - The Bogus Tongue Map. https://learninglink.oup.com/public/files/cdn/wolfe4e/essay15.01.html\n2. McGill University Office for Science and Society. The Tongue Map Trap (2025). https://www.mcgill.ca/oss/node/11820\n3. Running CA, Hayes JE. Sip and spit or sip and swallow. Physiol Behav. 2017;181:95-99. https://doi.org/10.1016/j.physbeh.2017.09.011",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#taste",
+    "#humanbody"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Wolfe JM et al., Sensation & Perception, 4th ed., Sinauer/Oxford University Press (textbook), Essay 15.1",
+      "url": "https://learninglink.oup.com/public/files/cdn/wolfe4e/essay15.01.html",
+      "claim": "the myth: 'sweet is perceived at the tip of the tongue, bitter at the back'; Hänig 1901 measured thresholds around the tongue; 'The variation in thresholds was small'; 'sweet thresholds were slightly lower on the front of the tongue and bitter thresholds were slightly lower on the back was misconstrued and turned into the notion that we taste sweet on the front of our tongues, bitter on the back'; 'receptors for all four of the basic tastes are distributed over the entire tongue'"
+    },
+    {
+      "citation": "McGill University Office for Science and Society, 'The Tongue Map Trap', 2025",
+      "url": "https://www.mcgill.ca/oss/node/11820",
+      "claim": "'taste zones ... sweet at the tip ... bitter at the back'; 'David Hänig in 1901 ... mapped taste sensitivity on different tongue regions'; 'His data actually showed minor sensitivity differences, but the map was exaggerated into a rigid zones chart'; 'All parts of it can detect all basic tastes, though some areas may be slightly more sensitive to certain ones'"
+    },
+    {
+      "citation": "Running CA & Hayes JE, Physiology & Behavior, 2017 (Penn State)",
+      "url": "https://doi.org/10.1016/j.physbeh.2017.09.011",
+      "claim": "'the myth of the tongue map has been consistently and repeatedly debunked in controlled studies'; 'evidence for regional differences in suprathreshold intensity has been noted by multiple research groups'"
+    }
+  ],
+  "verified": true
+}
