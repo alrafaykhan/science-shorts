@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-24",
+  "series": "body_if",
+  "topic": "What happens when you stand up too fast? (blood collects in the legs so less returns to the heart; blood pressure drops for a few seconds and less blood reaches the brain; dizzy, lightheaded, blurry vision; the heart beats faster and pressure usually recovers within seconds to minutes; can happen even in healthy young people; get checked if it happens often or you faint)",
+  "hook": "What happens when you stand up too fast?",
+  "cover": "WHY STANDING UP MAKES YOU DIZZY",
+  "script": "What happens when you stand up too fast? Blood collects in your legs, so less flows back to your heart. For a few seconds, your blood pressure drops, and less blood reaches your brain. That's when you feel dizzy or lightheaded, and your vision can go blurry. But your body quickly fights back. Your heart beats faster, and your blood pressure recovers, usually within seconds to minutes. It can happen even in healthy young people. But if it happens often, or you faint, get checked by a doctor.",
+  "scenes": [
+    {
+      "text": "Head rush?",
+      "visual": "person springing up from a couch",
+      "seconds": 3
+    },
+    {
+      "text": "Blood collects in your legs",
+      "visual": "body outline: blood dots drift down into the legs",
+      "seconds": 4
+    },
+    {
+      "text": "Blood pressure drops for a few seconds",
+      "visual": "pressure gauge needle dips",
+      "seconds": 4
+    },
+    {
+      "text": "Less reaches your brain",
+      "visual": "brain dims slightly; fewer blood dots arrive",
+      "seconds": 3
+    },
+    {
+      "text": "Dizzy, lightheaded, blurry vision",
+      "visual": "screen blurs and wobbles, dizzy stars",
+      "seconds": 4
+    },
+    {
+      "text": "Heart beats faster",
+      "visual": "heart beating faster, flow returns upward",
+      "seconds": 4
+    },
+    {
+      "text": "Pressure recovers in seconds to minutes",
+      "visual": "gauge needle returns to normal",
+      "seconds": 3
+    },
+    {
+      "text": "Happens even in healthy young people",
+      "visual": "group of young people icons",
+      "seconds": 3
+    },
+    {
+      "text": "Often, or you faint? Get checked",
+      "visual": "clipboard and doctor icon",
+      "seconds": 4
+    }
+  ],
+  "title": "What Happens When You Stand Up Too Fast?",
+  "description": "When you stand up, blood collects in your legs and less flows back to your heart. For a few seconds your blood pressure drops and a little less blood reaches your brain, so you can feel dizzy, lightheaded or get blurry vision. Your heart beats faster, and pressure usually recovers within seconds to minutes. It can happen even in healthy young people, but if it happens often or you faint, get checked by a doctor.\n\nSources:\n1. Cleveland Clinic. Orthostatic Hypotension. https://my.clevelandclinic.org/health/diseases/9385-orthostatic-hypotension\n2. MedlinePlus (U.S. National Library of Medicine). Low blood pressure. https://medlineplus.gov/ency/article/007278.htm\n3. Tschakovsky ME, et al. Lower limb-localized vascular phenomena explain initial orthostatic hypotension upon standing from squat. Am J Physiol Heart Circ Physiol. 2011;301(5):H2102-H2112. https://doi.org/10.1152/ajpheart.00571.2011\n4. Thomas KN, et al. Initial orthostatic hypotension is unrelated to orthostatic tolerance in healthy young subjects. J Appl Physiol. 2009;107(2):506-517. https://doi.org/10.1152/japplphysiol.91650.2008\n5. Wieling W, et al. Diagnosis and treatment of orthostatic hypotension. Lancet Neurol. 2022;21(8):735-746. https://doi.org/10.1016/S1474-4422(22)00169-7\n6. Thomas KN, et al. Initial orthostatic hypotension at high altitude. High Alt Med Biol. 2010;11(2):163-167. https://doi.org/10.1089/ham.2009.1056",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#bloodpressure",
+    "#heart"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Cleveland Clinic, Orthostatic Hypotension",
+      "url": "https://my.clevelandclinic.org/health/diseases/9385-orthostatic-hypotension",
+      "claim": "'a large amount of blood moving to your lower body when you stand'; 'When you stand up, the blood in your legs and feet has a harder time reaching your heart. There's less blood available for your heart to send to organs and muscles. As a result, your blood pressure briefly drops'; symptoms 'dizziness or lightheadedness when you stand', 'Blurred vision'"
+    },
+    {
+      "citation": "MedlinePlus (NIH/NLM), Low blood pressure",
+      "url": "https://medlineplus.gov/ency/article/007278.htm",
+      "claim": "'Orthostatic hypotension means your blood pressure drops when you shift from lying down to standing. This type of low blood pressure usually lasts only a few seconds or minutes'; low blood pressure means 'the heart, brain, and other parts of the body may not get enough blood'; symptoms include 'Blurry vision', 'Dizziness', 'Lightheadedness'; compression stockings so 'blood does not collect in the legs'; 'If low blood pressure causes a person to pass out ... seek treatment'; 'Call your provider right away if you have any ...' symptoms"
+    },
+    {
+      "citation": "Tschakovsky ME et al., Am J Physiol Heart Circ Physiol, 2011 (Queen's University)",
+      "url": "https://doi.org/10.1152/ajpheart.00571.2011",
+      "claim": "young healthy subjects: initial orthostatic hypotension is a 'transient fall in blood pressure within 15 s upon active rising'; mean arterial blood pressure 'fell to a nadir well below standing baseline'"
+    },
+    {
+      "citation": "Thomas KN et al., Journal of Applied Physiology, 2009 (University of Otago)",
+      "url": "https://doi.org/10.1152/japplphysiol.91650.2008",
+      "claim": "'The physiological challenge of standing upright is evidenced by temporary symptoms of light-headedness, dizziness'; in healthy young volunteers, initial orthostatic hypotension brought reductions in middle cerebral artery blood velocity (brain blood flow); 'the transient nature of physiological changes can be well tolerated'"
+    },
+    {
+      "citation": "Wieling W et al., The Lancet Neurology, 2022 (University of Amsterdam / international authors)",
+      "url": "https://doi.org/10.1016/S1474-4422(22)00169-7",
+      "claim": "'Orthostatic stress results in a shift of blood from the chest to the distensible venous capacitance system below the diaphragm. This venous pooling rapidly reduces central blood volume' (increased pressure in the legs) and 'decreases cardiac filling'; 'In healthy individuals, heart rate increases on standing'; hypoperfusion of the brain can cause 'lightheadedness, blurry dimmed vision'"
+    },
+    {
+      "citation": "Thomas KN et al., High Altitude Medicine & Biology, 2010",
+      "url": "https://doi.org/10.1089/ham.2009.1056",
+      "claim": "healthy volunteers stood up rapidly; 'By 3 min of standing, MAP was restored to supine values'; heart rate rose on standing"
+    }
+  ],
+  "verified": true
+}
