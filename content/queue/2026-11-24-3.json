@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-24",
+  "series": "nature_if",
+  "topic": "What if you chased the end of a rainbow? (you never get there: a rainbow is not an object in one spot; with the Sun behind you, sunlight entering raindrops in front of you bends, reflects off the back of the drop and bends again leaving, splitting into colours; you see light only from drops about 40 to 42 degrees from the point directly opposite the Sun; move and different drops make a new rainbow; a friend beside you sees a different one; rainbows are really full circles, sometimes seen as a whole ring from a plane)",
+  "hook": "What if you chased the end of a rainbow?",
+  "cover": "CHASE A RAINBOW'S END?",
+  "script": "What if you chased the end of a rainbow? You'd never get there, because a rainbow isn't an object in one spot. With the Sun behind you, sunlight enters raindrops in front of you, bends, reflects off the back of each drop, and bends again as it leaves, splitting into colours. You only see light from drops about 40 to 42 degrees from the point opposite the Sun. So when you move, different drops make a new rainbow. A friend beside you sees a different one. Rainbows are full circles. From a plane, you can sometimes see the whole ring.",
+  "scenes": [
+    {
+      "text": "Chase the rainbow's end?",
+      "visual": "a person running toward a rainbow over hills",
+      "seconds": 3
+    },
+    {
+      "text": "Not an object in one spot",
+      "visual": "rainbow with a dashed 'no fixed place' marker",
+      "seconds": 4
+    },
+    {
+      "text": "Sun behind you, raindrops in front",
+      "visual": "side view: sun behind the viewer, rain curtain in front",
+      "seconds": 4
+    },
+    {
+      "text": "Bends, reflects, bends again",
+      "visual": "one big raindrop with a light ray path",
+      "seconds": 5
+    },
+    {
+      "text": "Splitting into colours",
+      "visual": "white ray fans out into colours",
+      "seconds": 3
+    },
+    {
+      "text": "About 40 to 42 degrees",
+      "visual": "angle from the eye to the drops, measured from the antisolar line",
+      "seconds": 5
+    },
+    {
+      "text": "Move, and it's a new rainbow",
+      "visual": "viewer steps sideways; rainbow shifts with them",
+      "seconds": 3
+    },
+    {
+      "text": "Your friend sees their own",
+      "visual": "two viewers, two separate rainbows",
+      "seconds": 3
+    },
+    {
+      "text": "A full circle",
+      "visual": "full ring rainbow seen from a plane window",
+      "seconds": 5
+    }
+  ],
+  "title": "What If You Chased the End of a Rainbow?",
+  "description": "You'd never get there: a rainbow isn't an object in one spot. With the Sun behind you, sunlight bends into raindrops, reflects off the back and bends again on the way out, splitting into colours. You only see that light from drops about 40 to 42 degrees from the point directly opposite the Sun, so when you move, different drops make a new rainbow, and a friend beside you sees a different one. Rainbows are actually full circles, and from a plane you can sometimes see the whole ring.\n\nSources:\n1. World Meteorological Organization, International Cloud Atlas: Primary rainbow. https://cloudatlas.wmo.int/en/primary-rainbow.html\n2. National Geographic Education: Rainbow. https://education.nationalgeographic.org/resource/rainbow/\n3. Arizona State University, Dept. of Physics and Astronomy: Rainbows, part III. https://www.asu.edu/courses/phs208/patternsbb/PiN/rdg/rainbow/rainbow3.shtml\n4. Arizona State University, Dept. of Physics and Astronomy: Rainbows, part IV. https://www.asu.edu/courses/phs208/patternsbb/PiN/rdg/rainbow/rainbow4.shtml\n5. Nave R. HyperPhysics (Georgia State University): Primary Rainbow. https://hyperphysics.gsu.edu/hbase/atmos/rbowpri.html",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#rainbow",
+    "#light",
+    "#nature"
+  ],
+  "music_mood": "nature",
+  "sources": [
+    {
+      "citation": "World Meteorological Organization, International Cloud Atlas, Primary rainbow",
+      "url": "https://cloudatlas.wmo.int/en/primary-rainbow.html",
+      "claim": "'A rainbow is seen in a part of the sky opposite the light source'; centred on the point 'directly opposite the light source'; 'violet is on the inside (radius of the arc is 40°) and red is on the outside (radius is 42°)'; 'From a very high vantage point such as an aircraft, a rainbow forming a large part of a circle, or even a complete ring, may be seen'"
+    },
+    {
+      "citation": "National Geographic Education, Rainbow",
+      "url": "https://education.nationalgeographic.org/resource/rainbow/",
+      "claim": "'it does not actually exist in a specific spot in the sky'; 'The sun ... is usually behind the person seeing the rainbow'; sunlight strikes 'raindrops in front of a viewer'; 'Light entering a water droplet is refracted. It is then reflected by the back of the droplet. As this reflected light leaves the droplet, it is refracted again'; 'the spectrum is separated'; 'Rainbows are actually full circles'; 'Viewers in aircraft can sometimes see these circular rainbows'; 'no one sees the same rainbow'; someone near the 'end' of a rainbow 'will see another rainbow'"
+    },
+    {
+      "citation": "Arizona State University, Dept. of Physics and Astronomy, Rainbows part III",
+      "url": "https://www.asu.edu/courses/phs208/patternsbb/PiN/rdg/rainbow/rainbow3.shtml",
+      "claim": "'any rainbow we see in the sky is due to the raindrops 40.6° - 42° from the antisolar point reflecting colored light into our eyes'; antisolar point is '180° away from the sun'"
+    },
+    {
+      "citation": "Arizona State University, Dept. of Physics and Astronomy, Rainbows part IV",
+      "url": "https://www.asu.edu/courses/phs208/patternsbb/PiN/rdg/rainbow/rainbow4.shtml",
+      "claim": "raindrops 'refracting and dispersing the light into its various colors, and reflecting those colors back'; red at 42°, blue 'at about 40°'; 'If you move to the left or the right, your are looking at new raindrops, and hence, a new rainbow! If you are admiring a rainbow with a friend, you are both seeing different rainbows'; full rainbows seen from 'a mountain-top or an airplane'"
+    },
+    {
+      "citation": "Nave R., HyperPhysics, Georgia State University, Primary Rainbow",
+      "url": "https://hyperphysics.gsu.edu/hbase/atmos/rbowpri.html",
+      "claim": "'Rainbows result from refraction of sunlight in falling water droplets plus reflection of the light from the back of the droplet'; 'The primary rainbow forms between about 40° and 42° from the antisolar point'; 'It is possible to see the entire circle of the rainbow from an airplane'"
+    }
+  ],
+  "verified": true
+}
