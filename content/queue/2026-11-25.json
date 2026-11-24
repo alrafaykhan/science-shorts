@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-25",
+  "series": "body_if",
+  "topic": "What happens when you cut your skin? (it bleeds, then the blood clots and stops the bleeding; the clot dries into a scab that protects the wound from germs; the area can turn red, swollen and tender as the immune system works and white blood cells fight germs; under the scab the body repairs broken blood vessels and makes collagen, tough fibres that rebuild the tissue; new skin forms; when healing is done the scab falls off, often leaving a scar; picking it rips off new skin underneath)",
+  "hook": "What happens when you cut your skin?",
+  "cover": "HOW A CUT HEALS",
+  "script": "What happens when you cut your skin? It bleeds. Then your blood clots and stops the bleeding. The clot dries into a scab, a hard shield that helps keep germs out. The skin around it can turn red, swollen and tender. That's your immune system at work, as white blood cells fight germs. Under the scab, your body repairs broken blood vessels and makes collagen, tough fibers that rebuild the tissue. New skin forms over it. When healing is done, the scab falls off, often leaving a scar. Don't pick it, or you'll rip off the new skin underneath.",
+  "scenes": [
+    {
+      "text": "Cut your skin?",
+      "visual": "a fingertip with a small clean cut (no gore)",
+      "seconds": 3
+    },
+    {
+      "text": "It bleeds, then clots",
+      "visual": "cross-section: red drops, then a dark clot plug",
+      "seconds": 4
+    },
+    {
+      "text": "Dries into a scab: a shield",
+      "visual": "clot hardens into a brown scab; germs bounce off",
+      "seconds": 5
+    },
+    {
+      "text": "Red, swollen, tender",
+      "visual": "skin around glows pink and puffs up",
+      "seconds": 3
+    },
+    {
+      "text": "White blood cells fight germs",
+      "visual": "white cells chase and gobble germs",
+      "seconds": 4
+    },
+    {
+      "text": "Repairs vessels, makes collagen",
+      "visual": "vessel ends rejoin; collagen fibres weave",
+      "seconds": 5
+    },
+    {
+      "text": "New skin forms",
+      "visual": "new skin layer slides in under the scab",
+      "seconds": 3
+    },
+    {
+      "text": "Scab falls off, often a scar",
+      "visual": "scab lifts away revealing a faint line",
+      "seconds": 4
+    },
+    {
+      "text": "Don't pick it!",
+      "visual": "finger reaching for scab gets a red X",
+      "seconds": 4
+    }
+  ],
+  "title": "What Happens When You Cut Your Skin?",
+  "description": "When you cut your skin, it bleeds, then the blood clots and stops the bleeding. The clot dries into a scab that helps keep germs out, while white blood cells fight infection. Under the scab your body repairs blood vessels, makes collagen and grows new skin, and when healing is done the scab falls off, often leaving a scar. Picking it rips off the new skin underneath.\n\nSources:\n1. MedlinePlus (U.S. National Library of Medicine). Wound healing. https://medlineplus.gov/ency/patientinstructions/000741.htm\n2. Cleveland Clinic. Scab. https://my.clevelandclinic.org/health/body/scab\n3. Nemours KidsHealth. Wounds: Cuts, Scrapes and Scabs. https://kidshealth.org/en/kids/scab.html",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#healing",
+    "#skin"
+  ],
+  "sources": [
+    {
+      "citation": "MedlinePlus (NIH/NLM), Wound healing",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000741.htm",
+      "claim": "'The wound will bleed'; 'The blood will start to clot within a few minutes or less and stop the bleeding. The blood clots dry and form a scab, which protects the tissue underneath from germs'; 'The wound becomes slightly swollen, red or pink, and tender'; 'White blood cells help fight infection from germs'; 'The body repairs broken blood vessels'; 'collagen, which are tough, white fibers that form the foundation for new tissue'; 'New skin begins to form over this tissue'; 'A scar forms'; 'Avoid picking at or scratching the scab. This can interfere with healing and cause scarring'"
+    },
+    {
+      "citation": "Cleveland Clinic, Scab (medically reviewed 2024)",
+      "url": "https://my.clevelandclinic.org/health/body/scab",
+      "claim": "'A scab is a hard, dried blood clot that can form over a cut or broken skin to stop bleeding and protect the tissues underneath from germs'; 'a mini shield'; white blood cells 'are responsible for protecting your body from infection'; 'Scabs generally remain firmly in place until the skin underneath heals and new skin cells appear ... it eventually falls off'; 'When you prematurely remove a scab, you're also removing some of the newly formed skin tissue growing underneath'"
+    },
+    {
+      "citation": "Nemours KidsHealth, Wounds (medically reviewed)",
+      "url": "https://kidshealth.org/en/kids/scab.html",
+      "claim": "'a wound may be swollen, red, and painful. This inflammation is a sign of the body's immune system kicking in to protect the wound from infection'; 'a dry, temporary crust — a scab — forms over the wound'; 'The body repairs damaged blood vessels and the skin makes collagen (a kind of tough, white protein fiber) to reconnect the broken tissue'; 'the scab dries up and falls off, leaving behind the repaired skin and often a scar'; 'picking or scratching can rip the new skin underneath'"
+    }
+  ],
+  "verified": true
+}
