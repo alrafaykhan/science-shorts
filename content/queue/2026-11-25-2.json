@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-25",
+  "series": "myth_fact",
+  "topic": "Myth: dogs see only in black and white (in behavioural tests dogs tell colours apart; colour vision comes from cone cells; people normally have three types of cones, dogs have two; so dogs see colour but fewer colours, a lot like a person with red-green colour blindness, who finds red and green hard to tell apart)",
+  "hook": "Myth: dogs see the world in black and white.",
+  "cover": "DO DOGS SEE COLOUR?",
+  "script": "Myth: dogs see the world in black and white. It isn't true. In behaviour tests, scientists found that dogs can tell colours apart. Colour vision comes from cells in the back of the eye called cones. Most people have three types of cones, but a dog has only two. That means dogs do see colour, just not as many colours as we do. Their colour vision is a lot like a person with red-green colour blindness, who finds red and green hard to tell apart. So your dog's world isn't grey at all. It's just less colourful than yours.",
+  "scenes": [
+    {
+      "text": "Black and white?",
+      "visual": "a dog looking at a grey scene",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: it isn't true",
+      "visual": "MYTH stamp over the grey picture",
+      "seconds": 3
+    },
+    {
+      "text": "Tests: they tell colours apart",
+      "visual": "dog picks between a blue and a yellow card",
+      "seconds": 4
+    },
+    {
+      "text": "Cells called cones",
+      "visual": "eye cross-section, cone cells highlighted at the back",
+      "seconds": 4
+    },
+    {
+      "text": "People: 3 types. Dogs: 2",
+      "visual": "three cone icons vs two cone icons",
+      "seconds": 5
+    },
+    {
+      "text": "FACT: dogs DO see colour, just fewer",
+      "visual": "palette with fewer swatches",
+      "seconds": 4
+    },
+    {
+      "text": "Like red-green blindness",
+      "visual": "red and green swatches look alike",
+      "seconds": 5
+    },
+    {
+      "text": "Grey? No. Less colourful",
+      "visual": "same scene in muted colour for the dog",
+      "seconds": 4
+    }
+  ],
+  "title": "Do Dogs Really See in Black and White?",
+  "description": "Myth: dogs see only in black and white. In behaviour tests dogs can tell colours apart. Colour vision comes from cone cells: most people have three types, dogs have two, so dogs see colour, just fewer colours, a lot like a person with red-green colour blindness.\n\nSources:\n1. Neitz J, Geist T, Jacobs GH. Color vision in the dog. Vis Neurosci. 1989;3(2):119-125. https://doi.org/10.1017/s0952523800004430\n2. Kasparson AA, Badridze J, Maximov VV. Colour cues proved to be more informative for dogs than brightness. Proc R Soc B. 2013;280:20131356. https://doi.org/10.1098/rspb.2013.1356\n3. Amann B, et al. True blue: S-opsin is widely expressed in different animal species. J Anim Physiol Anim Nutr. 2014;98(1):32-42. https://doi.org/10.1111/jpn.12016\n4. VCA Animal Hospitals (veterinarian-written). Do Dogs See Color? https://vcahospitals.com/know-your-pet/pet-health-articles/do-dogs-see-color\n5. MedlinePlus Genetics (NIH). Color vision deficiency. https://medlineplus.gov/genetics/condition/color-vision-deficiency/\n6. National Eye Institute (NIH). Types of Color Vision Deficiency. https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness/types-color-vision-deficiency",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#dogs",
+    "#vision"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Neitz J, Geist T, Jacobs GH, Visual Neuroscience, 1989 (UC Santa Barbara)",
+      "url": "https://doi.org/10.1017/s0952523800004430",
+      "claim": "behavioural discrimination experiments; 'the dog retina contains two classes of cone photopigment'; 'dogs have dichromatic color vision'"
+    },
+    {
+      "citation": "Kasparson AA et al., Proceedings of the Royal Society B, 2013 (Russian Academy of Sciences)",
+      "url": "https://doi.org/10.1098/rspb.2013.1356",
+      "claim": "'the canine retina possesses two cone types'; 'experiments ... demonstrated that dogs have the ability to perform chromatic discrimination'"
+    },
+    {
+      "citation": "Amann B et al., Journal of Animal Physiology and Animal Nutrition, 2014 (LMU Munich)",
+      "url": "https://doi.org/10.1111/jpn.12016",
+      "claim": "dog retina among species that 'are clearly at least dichromats'; 'Most mammals studied are dichromats with visual perception similar to red-green blind people'"
+    },
+    {
+      "citation": "VCA Animal Hospitals, 'Do Dogs See Color?' (Williams, Llera, Buzhardt, DVMs)",
+      "url": "https://vcahospitals.com/know-your-pet/pet-health-articles/do-dogs-see-color",
+      "claim": "'their world is not entirely black and white'; cones 'differentiate colors'; 'Human eyes have three types of cones'; 'Dogs possess only two types of cones'; 'A dog's normal vision is most like a person who has red-green color blindness'"
+    },
+    {
+      "citation": "MedlinePlus Genetics (NIH/NLM), Color vision deficiency",
+      "url": "https://medlineplus.gov/genetics/condition/color-vision-deficiency/",
+      "claim": "'Cones provide vision in bright light, including color vision'; 'There are three types of cones'"
+    },
+    {
+      "citation": "National Eye Institute (NIH), Types of Color Vision Deficiency",
+      "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness/types-color-vision-deficiency",
+      "claim": "red-green color vision deficiency 'makes it hard to tell the difference between red and green'"
+    }
+  ],
+  "verified": true
+}
