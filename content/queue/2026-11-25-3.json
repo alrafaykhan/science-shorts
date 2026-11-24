@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-25",
+  "series": "space_if",
+  "topic": "What if you stood on Titan? (Saturn's largest moon, bigger than the planet Mercury; the only moon with a thick atmosphere, mostly nitrogen like Earth's; surface air pressure higher than Earth's; about -179 degrees Celsius; a golden haze hides the surface; it rains liquid methane and ethane, which fill rivers, lakes and seas)",
+  "hook": "What if you stood on Titan, Saturn's biggest moon?",
+  "cover": "STANDING ON TITAN",
+  "script": "What if you stood on Titan, Saturn's biggest moon? Well, it's a moon that's bigger than the planet Mercury. And unlike any other moon, it has a thick atmosphere, mostly nitrogen, just like the air on Earth. In fact, the air pressure at the surface is higher than on Earth. But it's freezing: about minus 179 degrees Celsius. Above you, a golden haze hides the ground from space. And it rains. Not water, but liquid methane and ethane, which flow through rivers and fill huge lakes and seas. It's like an alien, frozen version of Earth.",
+  "scenes": [
+    {
+      "text": "Standing on Titan?",
+      "visual": "astronaut silhouette on an icy plain under a golden sky",
+      "seconds": 3
+    },
+    {
+      "text": "Bigger than Mercury",
+      "visual": "Titan and Mercury side by side to scale",
+      "seconds": 4
+    },
+    {
+      "text": "A thick atmosphere, mostly nitrogen",
+      "visual": "Titan wrapped in a thick golden atmosphere layer; N2 molecules",
+      "seconds": 5
+    },
+    {
+      "text": "Surface pressure: higher",
+      "visual": "two pressure arrows, Titan's longer",
+      "seconds": 4
+    },
+    {
+      "text": "About minus 179 °C",
+      "visual": "thermometer dropping deep into blue",
+      "seconds": 4
+    },
+    {
+      "text": "A golden haze hides the ground",
+      "visual": "view from space: a smooth golden ball, no surface visible",
+      "seconds": 4
+    },
+    {
+      "text": "Rain of methane and ethane",
+      "visual": "slow, big raindrops falling on dark terrain",
+      "seconds": 4
+    },
+    {
+      "text": "Rivers, lakes and seas",
+      "visual": "radar-style map of dark lakes and winding channels",
+      "seconds": 4
+    },
+    {
+      "text": "A frozen, alien Earth",
+      "visual": "wide view of a methane lake shore under orange sky",
+      "seconds": 3
+    }
+  ],
+  "title": "What If You Stood on Titan?",
+  "description": "Titan, Saturn's biggest moon, is larger than the planet Mercury and is the only moon with a thick atmosphere, mostly nitrogen like Earth's. The surface pressure is higher than on Earth, but it's about minus 179 degrees Celsius. A golden haze hides the ground, and it rains liquid methane and ethane, which fill rivers, lakes and seas.\n\nSources:\n1. NASA Science. Titan: Facts. https://science.nasa.gov/saturn/moons/titan/facts/\n2. European Space Agency. Facts about Titan. https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Facts_about_Titan\n3. European Space Agency (ESA Kids). Titan. https://www.esa.int/kids/en/learn/Our_Universe/Planets_and_moons/Titan\n4. Fulchignoni M, et al. In situ measurements of the physical characteristics of Titan's environment. Nature. 2005;438:785-791. https://doi.org/10.1038/nature04314\n5. Stofan ER, et al. The lakes of Titan. Nature. 2007;445:61-64. https://doi.org/10.1038/nature05438",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#titan",
+    "#saturn"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Science, Titan Facts",
+      "url": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "claim": "'Titan is bigger than Earth's moon, and larger than even the planet Mercury'; 'the only moon in the solar system with a dense atmosphere'; 'Titan's atmosphere is mostly nitrogen (about 95 percent)'; 'Like Earth, Titan's atmosphere is primarily nitrogen'; surface pressure 'about 60 percent greater than on Earth'; '-290 degrees Fahrenheit or -179 degrees Celsius'; 'surface is completely obscured by a golden hazy atmosphere'; 'clouds, rain, rivers, lakes and seas of liquid hydrocarbons like methane and ethane'"
+    },
+    {
+      "citation": "European Space Agency, Facts about Titan",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Facts_about_Titan",
+      "claim": "'Titan is the largest moon of Saturn'; 'the only moon in the Solar System known to have clouds and a thick, planet-like atmosphere'; surface temperature '94K (-180 degrees C)'; surface pressure '1500 mbar (1.5 times Earth's)'; composition 'Nitrogen, methane ...'"
+    },
+    {
+      "citation": "European Space Agency (ESA Kids), Titan",
+      "url": "https://www.esa.int/kids/en/learn/Our_Universe/Planets_and_moons/Titan",
+      "claim": "'Titan is larger than the planet Mercury'; 'the only moon with a dense atmosphere'"
+    },
+    {
+      "citation": "Fulchignoni M et al., Nature, 2005 (Huygens probe, HASI)",
+      "url": "https://doi.org/10.1038/nature04314",
+      "claim": "'Titan's atmosphere was mainly nitrogen, with some methane'; 'At the surface, the temperature was 93.65 +/- 0.25 K, and the pressure was 1,467 +/- 1 hPa' (about -179.5 C; above Earth's average sea-level pressure)"
+    },
+    {
+      "citation": "Stofan ER et al., Nature, 2007 (Cassini radar)",
+      "url": "https://doi.org/10.1038/nature05438",
+      "claim": "'Saturn's haze-shrouded moon Titan'; 'definitive evidence for the presence of lakes'; 'liquid methane and ethane'; 'associated channels'; lakes 'filled through rainfall'"
+    }
+  ],
+  "verified": true
+}
