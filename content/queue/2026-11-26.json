@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-26",
+  "series": "myth_fact",
+  "topic": "Myth: people are either left-brained (logical) or right-brained (creative) (a 2013 University of Utah study of brain scans from more than 1,000 people aged 7 to 29, split into thousands of regions, found no whole-brain left or right dominance; some functions are lateralised, such as language mostly on the left in most people; linking creativity or logic to one side is inaccurate; listed as a neuromyth)",
+  "hook": "Myth: you're either left-brained or right-brained.",
+  "cover": "LEFT BRAIN VS RIGHT BRAIN?",
+  "script": "Myth: you're either left-brained or right-brained. The idea is that left-brained people are logical, while right-brained people are creative. But brain scans don't back it up. In a 2013 study, scientists looked at brain scans from more than 1,000 people aged 7 to 29, and split each brain into thousands of regions. They found no sign that some people rely on one whole side of the brain more than the other. Some jobs do lean to one side, like language, which sits mostly on the left in most people. But being creative or logical isn't one side's job.",
+  "scenes": [
+    {
+      "text": "Left brain or right brain?",
+      "visual": "a brain split into a blue left half and an orange right half",
+      "seconds": 3
+    },
+    {
+      "text": "Logical vs creative?",
+      "visual": "left half: numbers and gears; right half: paint splashes",
+      "seconds": 4
+    },
+    {
+      "text": "MYTH: scans don't back it up",
+      "visual": "MYTH stamp over the split-personality brain",
+      "seconds": 3
+    },
+    {
+      "text": "2013: more than 1,000 people, aged 7 to 29",
+      "visual": "stack of brain scan cards counting up",
+      "seconds": 5
+    },
+    {
+      "text": "Split into thousands of regions",
+      "visual": "brain covered with a fine grid",
+      "seconds": 3
+    },
+    {
+      "text": "FACT: no sign of a dominant side",
+      "visual": "balance scale level between left and right",
+      "seconds": 5
+    },
+    {
+      "text": "Some jobs lean: language mostly left",
+      "visual": "speech bubble glowing on the left side",
+      "seconds": 5
+    },
+    {
+      "text": "Creative or logical?",
+      "visual": "both halves light up together",
+      "seconds": 4
+    }
+  ],
+  "title": "Are You Left-Brained or Right-Brained?",
+  "description": "Myth: people are either left-brained (logical) or right-brained (creative). A 2013 study looked at brain scans from more than 1,000 people aged 7 to 29, split into thousands of regions, and found no sign that some people rely on one whole side of the brain more. Some functions do lean to one side, like language, mostly on the left in most people, but being creative or logical isn't one side's job.\n\nSources:\n1. Nielsen JA, et al. An evaluation of the left-brain vs. right-brain hypothesis with resting state functional connectivity magnetic resonance imaging. PLoS One. 2013;8(8):e71275. https://doi.org/10.1371/journal.pone.0071275\n2. Harvard Health Publishing. Right brain/left brain, right? https://www.health.harvard.edu/blog/right-brainleft-brain-right-2017082512222\n3. Dekker S, et al. Neuromyths in education: prevalence and predictors of misconceptions among teachers. Front Psychol. 2012;3:429. https://doi.org/10.3389/fpsyg.2012.00429",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#brain",
+    "#psychology"
+  ],
+  "sources": [
+    {
+      "citation": "Nielsen JA et al., PLoS One, 2013 (University of Utah)",
+      "url": "https://doi.org/10.1371/journal.pone.0071275",
+      "claim": "'It has been conjectured that individuals may be left-brain dominant or right-brain dominant based on personality and cognitive style'; 'resting state scans for 1011 individuals between the ages of 7 and 29'; '7266 regions'; left-lateralized hubs include 'language regions (e.g., Broca Area and Wernicke Area)'; 'our data are not consistent with a whole-brain phenotype of greater \"left-brained\" or greater \"right-brained\" network strength across individuals'"
+    },
+    {
+      "citation": "Harvard Health Publishing, 'Right brain/left brain, right?'",
+      "url": "https://www.health.harvard.edu/blog/right-brainleft-brain-right-2017082512222",
+      "claim": "right-brained people 'are supposed to be intuitive and creative', left-brained 'more quantitative and analytical ... ruled by logic'; 2013 University of Utah study: 'brain scans of more than 1,000 young people between the ages of 7 and 29', '7,000 regions', 'No evidence of \"sidedness\" was found'; 'in most people, control of language resides in the left side of the brain'; 'it's probably inaccurate to link these traits [to] one side of your brain'"
+    },
+    {
+      "citation": "Dekker S et al., Frontiers in Psychology, 2012 (VU University Amsterdam / Bristol)",
+      "url": "https://doi.org/10.3389/fpsyg.2012.00429",
+      "claim": "neuromyths (OECD) include 'there are left- and right brain learners'; 'Differences in hemispheric dominance (left brain, right brain) can help explain individual differences amongst learners' listed as a neuromyth"
+    }
+  ],
+  "verified": true
+}
