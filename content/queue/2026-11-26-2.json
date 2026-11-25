@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-26",
+  "series": "body_if",
+  "topic": "What happens when you sweat? (when your body heats up, the hypothalamus senses it and signals your sweat glands; you have about 2 to 4 million; most make a light, watery, salty sweat onto the skin; as it evaporates it carries heat away and cools you; a second kind of gland, mostly in the armpits, only starts working at puberty and makes a thicker sweat; bacteria on the skin can make it smell)",
+  "hook": "What happens when you sweat?",
+  "cover": "WHY DO WE SWEAT?",
+  "script": "What happens when you sweat? When your body heats up, a part of your brain called the hypothalamus notices, and signals your sweat glands. You have about 2 to 4 million of them. Most of them push a light, watery, salty sweat out onto your skin. As that sweat evaporates, it carries heat away and cools you down. There's a second kind of sweat gland, found in places like your armpits, that only starts working at puberty. It makes a thicker sweat, and bacteria on your skin can make it smell. So sweating is your body's own air conditioning.",
+  "scenes": [
+    {
+      "text": "Why do we sweat?",
+      "visual": "runner under a hot sun, sweat drops forming",
+      "seconds": 3
+    },
+    {
+      "text": "Your hypothalamus notices the heat",
+      "visual": "brain with the hypothalamus glowing, signal travels down",
+      "seconds": 5
+    },
+    {
+      "text": "About 2 to 4 million of them",
+      "visual": "skin cross-section with many coiled glands; counter",
+      "seconds": 4
+    },
+    {
+      "text": "Watery, salty sweat onto your skin",
+      "visual": "sweat droplets rising out of pores",
+      "seconds": 4
+    },
+    {
+      "text": "Evaporates, carries heat away",
+      "visual": "droplets turn to vapour with heat arrows leaving the skin",
+      "seconds": 5
+    },
+    {
+      "text": "A second kind: armpits, from puberty",
+      "visual": "armpit gland icon switching on, PUBERTY tag",
+      "seconds": 5
+    },
+    {
+      "text": "Thicker, and bacteria can make it smell",
+      "visual": "bacteria munching thick sweat, smell lines",
+      "seconds": 4
+    },
+    {
+      "text": "Your body's air conditioning",
+      "visual": "body with a cooling fan icon, temperature dropping",
+      "seconds": 3
+    }
+  ],
+  "title": "What Happens When You Sweat?",
+  "description": "When your body heats up, the hypothalamus in your brain signals your 2 to 4 million sweat glands. Most push a light, watery, salty sweat onto your skin, and as it evaporates it carries heat away and cools you down. A second kind of sweat gland, in places like your armpits, starts working at puberty and makes a thicker sweat that bacteria on your skin can make smell.\n\nSources:\n1. MedlinePlus (U.S. National Library of Medicine). Sweating. https://medlineplus.gov/ency/article/003218.htm\n2. Cleveland Clinic. Eccrine Glands. https://my.clevelandclinic.org/health/body/eccrine-glands\n3. Cleveland Clinic. Apocrine Glands. https://my.clevelandclinic.org/health/body/apocrine-glands\n4. Cleveland Clinic. Body Odor. https://my.clevelandclinic.org/health/symptoms/17865-body-odor\n5. Baker LB. Physiology of sweat gland function: The roles of sweating and sweat composition in human health. Temperature. 2019;6(3):211-259. https://doi.org/10.1080/23328940.2019.1632145\n6. Nemours KidsHealth. Hygiene Basics. https://kidshealth.org/en/kids/sweat.html",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#sweat",
+    "#biology"
+  ],
+  "sources": [
+    {
+      "citation": "MedlinePlus (NIH/NLM), Sweating",
+      "url": "https://medlineplus.gov/ency/article/003218.htm",
+      "claim": "'Sweating is the release of liquid from the body's sweat glands. This liquid contains salt'; 'Sweating helps your body stay cool'; 'A person is born with about 2 to 4 million sweat glands, which begin to become fully active during puberty'; 'Sweating is the body's natural way of regulating temperature'"
+    },
+    {
+      "citation": "Cleveland Clinic, Eccrine Glands (2025)",
+      "url": "https://my.clevelandclinic.org/health/body/eccrine-glands",
+      "claim": "'A specific part of your hypothalamus recognizes when your body is warmer than normal' and lets eccrine glands know 'to ramp up sweat production'; 'They make sweat and send it to your skin's surface, where it evaporates to disperse heat and lower your body temperature'; 'Most of your sweat glands are eccrine'; 'light, watery sweat'; 'eccrine glands are your body's natural air conditioning system'; apocrine glands 'start making a thick, oily sweat at puberty'"
+    },
+    {
+      "citation": "Cleveland Clinic, Apocrine Glands (2024)",
+      "url": "https://my.clevelandclinic.org/health/body/apocrine-glands",
+      "claim": "'Apocrine sweat glands are located mostly in your armpits and genital area'; 'don't start working until you hit puberty'; 'thick, oily sweat'"
+    },
+    {
+      "citation": "Cleveland Clinic, Body Odor",
+      "url": "https://my.clevelandclinic.org/health/symptoms/17865-body-odor",
+      "claim": "'Body odor is what you smell when your sweat comes in contact with the bacteria on your skin'; apocrine glands in 'groin and armpits ... produce sweat that can smell when it comes in contact with bacteria on your skin'"
+    },
+    {
+      "citation": "Baker LB, Temperature, 2019 (peer-reviewed review)",
+      "url": "https://doi.org/10.1080/23328940.2019.1632145",
+      "claim": "'Sweat evaporation from the skin surface plays a critical role in human thermoregulation'; increases in body temperature are 'processed by the preoptic area of the hypothalamus to trigger the sudomotor response'; 'Humans have ~2–4 million eccrine sweat glands'; sweat contains NaCl (salt); apocrine glands in the axilla, 'secretory function ... does not begin until puberty', 'viscous, lipid-rich sweat'"
+    },
+    {
+      "citation": "Nemours KidsHealth, Hygiene Basics (medically reviewed)",
+      "url": "https://kidshealth.org/en/kids/sweat.html",
+      "claim": "during puberty, odor under the arms; washing helps 'wash away any bacteria that contribute to the smells'"
+    }
+  ],
+  "verified": true
+}
