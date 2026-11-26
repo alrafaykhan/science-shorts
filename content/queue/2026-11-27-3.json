@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-27",
+  "series": "body_if",
+  "topic": "What happens every time your heart beats? (an electrical signal starts in pacemaker cells in the SA node at the top of the heart; it spreads through the two upper chambers, which pump blood into the two lower chambers; the valves between them close: the 'lub'; the lower chambers contract and pump blood to the lungs and the rest of the body; the aortic and pulmonary valves close: the 'dub'; valves keep blood flowing one way; 60 to 100 beats per minute at rest for adults)",
+  "hook": "What happens every time your heart beats?",
+  "cover": "INSIDE ONE HEARTBEAT",
+  "script": "What happens every time your heart beats? It starts with a tiny electrical signal from pacemaker cells at the top of your heart. The signal spreads through the two upper chambers, and they squeeze blood down into the two lower chambers. Then the valves between them close. That's the lub. Next, the lower chambers squeeze hard, pumping blood out to your lungs and the rest of your body. Then another set of valves closes. That's the dub. Those valves keep your blood flowing one way. And at rest, an adult's heart does all this 60 to 100 times a minute.",
+  "scenes": [
+    {
+      "text": "Inside one heartbeat",
+      "visual": "a cut-away four-chamber heart",
+      "seconds": 3
+    },
+    {
+      "text": "An electrical signal from pacemaker cells",
+      "visual": "spark at the top right of the heart (SA node)",
+      "seconds": 4
+    },
+    {
+      "text": "Upper chambers squeeze blood down",
+      "visual": "atria contract, blood flows into ventricles",
+      "seconds": 5
+    },
+    {
+      "text": "Valves close: LUB",
+      "visual": "valves between chambers snap shut, LUB text",
+      "seconds": 3
+    },
+    {
+      "text": "Lower chambers pump to lungs and body",
+      "visual": "ventricles contract, arrows out to lungs and body",
+      "seconds": 5
+    },
+    {
+      "text": "Another set closes: DUB",
+      "visual": "exit valves snap shut, DUB text",
+      "seconds": 3
+    },
+    {
+      "text": "They keep blood flowing one way",
+      "visual": "one-way arrows through the heart",
+      "seconds": 3
+    },
+    {
+      "text": "60 to 100 times a minute at rest",
+      "visual": "beating heart with a counter",
+      "seconds": 4
+    }
+  ],
+  "title": "What Happens Every Time Your Heart Beats?",
+  "description": "Every heartbeat starts with an electrical signal from pacemaker cells at the top of your heart. The upper chambers squeeze blood into the lower chambers and the valves between them close (the 'lub'). Then the lower chambers pump blood to your lungs and body, and another set of valves closes (the 'dub'). The valves keep blood flowing one way, and at rest an adult heart beats 60 to 100 times a minute.\n\nSources:\n1. National Heart, Lung, and Blood Institute (NIH). How the Heart Beats. https://www.nhlbi.nih.gov/health/heart/heart-beats\n2. National Heart, Lung, and Blood Institute (NIH). How Blood Flows through the Heart. https://www.nhlbi.nih.gov/health/heart/blood-flow\n3. Cleveland Clinic. Heart. https://my.clevelandclinic.org/health/body/21704-heart\n4. Cleveland Clinic. Heart Valves. https://my.clevelandclinic.org/health/body/17067-heart-valves\n5. MedlinePlus (NIH/NLM). Pulse. https://medlineplus.gov/ency/article/003399.htm\n6. MedlinePlus (NIH/NLM). Heart murmurs. https://medlineplus.gov/ency/article/003266.htm",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#heart",
+    "#biology"
+  ],
+  "sources": [
+    {
+      "citation": "NHLBI (NIH), How the Heart Beats",
+      "url": "https://www.nhlbi.nih.gov/health/heart/heart-beats",
+      "claim": "'The signal begins in a group of cells, called pacemaker cells, located in the sinoatrial (SA) node in the right atrium. The electrical signal travels through the atria, causing them to pump blood into the ventricles'; 'After your atria pump blood into the ventricles, the valves between the atria and ventricles close to prevent backflow. The \"lub\" is the sound of these valves closing'; ventricles 'contract and pump blood out of your heart'; 'After your ventricles contract ... the aortic and pulmonary valves close' (the 'DUB'); heartbeat pumps blood 'to your lungs and the rest of your body'; 'At rest, a heart rate of 60 to 100 beats per minute is normal'"
+    },
+    {
+      "citation": "NHLBI (NIH), How Blood Flows through the Heart",
+      "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+      "claim": "'Heart valves control the flow of blood so that it moves in the right direction. The valves prevent blood from flowing backward'; right ventricle 'pumps the blood to your lungs'"
+    },
+    {
+      "citation": "Cleveland Clinic, Heart",
+      "url": "https://my.clevelandclinic.org/health/body/21704-heart",
+      "claim": "'Signals start at the top of your heart and move down to the bottom'; 'Sinoatrial (SA) node: Sends the signals that make your heart beat'; 'two chambers on the top (atrium, plural atria) and two on the bottom (ventricles)'; 'the right atrium pumps the blood to your right ventricle'; right ventricle 'pumps the oxygen-poor blood to your lungs'"
+    },
+    {
+      "citation": "Cleveland Clinic, Heart Valves",
+      "url": "https://my.clevelandclinic.org/health/body/17067-heart-valves",
+      "claim": "'four valves open and close to make sure blood flows in the correct direction. As they open and close, they make two sounds that create the sound of a heartbeat'"
+    },
+    {
+      "citation": "MedlinePlus (NIH/NLM), Pulse",
+      "url": "https://medlineplus.gov/ency/article/003399.htm",
+      "claim": "resting heart rate for 'Children 10 years and older, and adults (including seniors): 60 to 100 beats per minute'"
+    },
+    {
+      "citation": "MedlinePlus (NIH/NLM), Heart murmurs",
+      "url": "https://medlineplus.gov/ency/article/003266.htm",
+      "claim": "'Two upper chambers (atria) Two lower chambers (ventricles)'; 'The heart has valves that close with each heartbeat, causing blood to flow in only one direction'"
+    }
+  ],
+  "verified": true
+}
