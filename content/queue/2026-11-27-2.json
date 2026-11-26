@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-27",
+  "series": "myth_fact",
+  "topic": "Myth: early humans lived alongside dinosaurs (the dinosaurs died out about 66 million years ago, around the time a huge asteroid hit Earth; Homo sapiens appeared only about 300,000 years ago, more than 65 million years later; but not all dinosaurs vanished: birds evolved from dinosaurs and are the dinosaurs that survived)",
+  "hook": "Myth: early humans lived alongside dinosaurs.",
+  "cover": "HUMANS VS DINOSAURS?",
+  "script": "Myth: early humans lived alongside dinosaurs. It's a fun idea, but it never happened. The dinosaurs died out about 66 million years ago, around the time a huge asteroid slammed into Earth. Our own species, Homo sapiens, only appeared about 300,000 years ago. That's a gap of more than 65 million years. So no caveman ever ran from a dinosaur. But here's the twist: not all dinosaurs vanished. Birds evolved from dinosaurs, and they're the ones that survived. So you do share the planet with dinosaurs. Just look out of the window.",
+  "scenes": [
+    {
+      "text": "Cavemen and dinosaurs?",
+      "visual": "cartoon caveman silhouette next to a dinosaur silhouette",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: it never happened",
+      "visual": "MYTH stamp across the scene",
+      "seconds": 3
+    },
+    {
+      "text": "About 66 million years ago",
+      "visual": "asteroid streaks toward Earth; dinosaurs fade",
+      "seconds": 5
+    },
+    {
+      "text": "Homo sapiens: about 300,000",
+      "visual": "timeline marker near the very end",
+      "seconds": 5
+    },
+    {
+      "text": "FACT: a gap of more than 65 million",
+      "visual": "long timeline bar, the human part a tiny sliver",
+      "seconds": 4
+    },
+    {
+      "text": "No caveman ever met one",
+      "visual": "caveman and dinosaur on opposite ends of the timeline",
+      "seconds": 3
+    },
+    {
+      "text": "Not all of them vanished",
+      "visual": "a theropod silhouette morphs into a bird",
+      "seconds": 5
+    },
+    {
+      "text": "Look out of the window",
+      "visual": "a bird on a window ledge",
+      "seconds": 3
+    }
+  ],
+  "title": "Did Humans Ever Live With Dinosaurs?",
+  "description": "Myth: early humans lived alongside dinosaurs. The dinosaurs died out about 66 million years ago, around the time a huge asteroid hit Earth, while our species, Homo sapiens, appeared only about 300,000 years ago, more than 65 million years later. But not all dinosaurs vanished: birds evolved from dinosaurs and are the ones that survived.\n\nSources:\n1. Natural History Museum, London. What killed the dinosaurs? https://www.nhm.ac.uk/discover/dinosaur-extinction.html\n2. NASA Astrobiology. Impacts and Volcanism at the End-Cretaceous. https://astrobiology.nasa.gov/news/impacts-and-volcanism-at-the-end-cretaceous/\n3. Renne PR, et al. Time scales of critical events around the Cretaceous-Paleogene boundary. Science. 2013;339:684-687. https://doi.org/10.1126/science.1230492\n4. Smithsonian National Museum of Natural History, Human Origins. Homo sapiens. https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens\n5. Hublin JJ, et al. New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens. Nature. 2017;546:289-292. https://doi.org/10.1038/nature22336\n6. Brusatte SL, O'Connor JK, Jarvis ED. The Origin and Diversification of Birds. Curr Biol. 2015;25(19):R888-R898. https://doi.org/10.1016/j.cub.2015.08.003\n7. University of California Museum of Paleontology. The Cretaceous Period. https://ucmp.berkeley.edu/mesozoic/cretaceous/cretaceous.php",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#dinosaurs",
+    "#evolution"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Natural History Museum, London, 'What killed the dinosaurs?'",
+      "url": "https://www.nhm.ac.uk/discover/dinosaur-extinction.html",
+      "claim": "'Strong evidence suggests that a huge asteroid impact caused the mass dinosaur extinction 66 million years ago'; 'then 66 million years ago, over a relatively short time, dinosaurs disappeared completely (except for birds)'"
+    },
+    {
+      "citation": "NASA Astrobiology, 'Impacts and Volcanism at the End-Cretaceous'",
+      "url": "https://astrobiology.nasa.gov/news/impacts-and-volcanism-at-the-end-cretaceous/",
+      "claim": "'the end-Cretaceous mass extinction, which occurred some 66 million years ago. This event is possibly best known for wiping out the dinosaurs'"
+    },
+    {
+      "citation": "Renne PR et al., Science, 2013 (Berkeley Geochronology Center)",
+      "url": "https://doi.org/10.1126/science.1230492",
+      "claim": "establishes 'synchrony between the Cretaceous-Paleogene boundary and associated mass extinctions with the Chicxulub bolide impact to within 32,000 years'"
+    },
+    {
+      "citation": "Smithsonian NMNH Human Origins Program, Homo sapiens",
+      "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens",
+      "claim": "Homo sapiens 'When Lived: About 300,000 years ago to present'; 'The species that you and all other living human beings on this planet belong to is Homo sapiens'"
+    },
+    {
+      "citation": "Hublin JJ et al., Nature, 2017 (Max Planck Institute)",
+      "url": "https://doi.org/10.1038/nature22336",
+      "claim": "Jebel Irhoud fossils with 'an age of 315 ± 34 thousand years' document 'early stages of the H. sapiens clade'"
+    },
+    {
+      "citation": "Brusatte SL et al., Current Biology, 2015 (University of Edinburgh)",
+      "url": "https://doi.org/10.1016/j.cub.2015.08.003",
+      "claim": "'Birds evolved from theropod dinosaurs during the Jurassic'; modern birds diversified after the end-Cretaceous extinction"
+    },
+    {
+      "citation": "University of California Museum of Paleontology, The Cretaceous Period",
+      "url": "https://ucmp.berkeley.edu/mesozoic/cretaceous/cretaceous.php",
+      "claim": "'the great extinction in which the dinosaurs died out, except for the birds'; end of the Cretaceous brought the end of 'non-avian dinosaurs'"
+    }
+  ],
+  "verified": true
+}
