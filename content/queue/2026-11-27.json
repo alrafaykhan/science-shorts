@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-27",
+  "series": "nature_if",
+  "topic": "What if you stood at the bottom of the Mariana Trench? (Challenger Deep, the deepest known point in the ocean, about 10,935 m; about a thousand times the pressure at the surface; sunlight doesn't reach below about 1,000 m, so complete darkness; water just above freezing; yet life has been found even in the deepest parts)",
+  "hook": "What if you stood at the ocean's deepest point?",
+  "cover": "THE BOTTOM OF THE OCEAN",
+  "script": "What if you stood at the ocean's deepest point? It's called Challenger Deep, at the bottom of the Mariana Trench, almost 11 kilometres down. All that water above you pushes down with about a thousand times the pressure we feel at the surface. Sunlight can't reach anywhere near this deep, so it's completely dark. And the water is just above freezing. It sounds impossible for anything to survive here. But scientists have found life down here, even in the very deepest parts of the trench. So the bottom of the ocean isn't empty at all.",
+  "scenes": [
+    {
+      "text": "The ocean's deepest point?",
+      "visual": "diver silhouette sinking into a dark blue column",
+      "seconds": 3
+    },
+    {
+      "text": "Challenger Deep, Mariana Trench",
+      "visual": "ocean cross-section with a deep trench and a pin",
+      "seconds": 4
+    },
+    {
+      "text": "Almost 11 kilometres down",
+      "visual": "depth gauge sliding down to 11 km",
+      "seconds": 3
+    },
+    {
+      "text": "About a thousand times the pressure",
+      "visual": "pressure arrows pressing in from all sides",
+      "seconds": 5
+    },
+    {
+      "text": "No sunlight: completely dark",
+      "visual": "light fades out as depth increases; black water",
+      "seconds": 4
+    },
+    {
+      "text": "Just above freezing",
+      "visual": "thermometer near zero, frost sparkle",
+      "seconds": 3
+    },
+    {
+      "text": "Yet scientists found life",
+      "visual": "pale creatures glide over the trench floor",
+      "seconds": 5
+    },
+    {
+      "text": "Not empty at all",
+      "visual": "camera pulls back: the dark trench with small signs of life",
+      "seconds": 3
+    }
+  ],
+  "title": "What If You Stood at the Ocean's Deepest Point?",
+  "description": "Challenger Deep, at the bottom of the Mariana Trench, is the deepest known point in the ocean, almost 11 km down. The pressure is about a thousand times what we feel at the surface, sunlight can't reach that deep so it's completely dark, and the water is just above freezing. Yet scientists have found life even in the deepest parts of the trench.\n\nSources:\n1. NOAA Ocean Service. How deep is the ocean? https://oceanservice.noaa.gov/facts/oceandepth.html\n2. NOAA Ocean Service. How far does light travel in the ocean? https://oceanservice.noaa.gov/facts/light_travel.html\n3. NOAA Ocean Exploration. Wild and Bizarre Marine Life. https://oceanexplorer.noaa.gov/explainers/marine-life.html\n4. Woods Hole Oceanographic Institution. Hadal zone. https://whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/hadal-zone\n5. Royal Museums Greenwich. Challenger Deep: the deepest point in the ocean. https://www.rmg.co.uk/stories/ocean/challenger-deep-deepest-point-ocean",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#ocean",
+    "#deepsea",
+    "#nature"
+  ],
+  "music_mood": "mystery",
+  "sources": [
+    {
+      "citation": "NOAA Ocean Service, How deep is the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+      "claim": "'The deepest part of the ocean is called the Challenger Deep and is located ... in the southern end of the Mariana Trench'; 'Challenger Deep is approximately 10,935 meters (35,876 feet) deep'"
+    },
+    {
+      "citation": "NOAA Ocean Service, How far does light travel in the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/light_travel.html",
+      "claim": "'The aphotic zone exists in depths below 1,000 meters. Sunlight does not penetrate to these depths and the zone is bathed in darkness'"
+    },
+    {
+      "citation": "NOAA Ocean Exploration, Wild and Bizarre Marine Life (2022)",
+      "url": "https://oceanexplorer.noaa.gov/explainers/marine-life.html",
+      "claim": "at the bottom of the Mariana Trench 'the water pressure is ... about a thousand times the standard atmospheric pressure at sea level'; 'at depths below 200 meters ... sunlight is absent'"
+    },
+    {
+      "citation": "Woods Hole Oceanographic Institution, Hadal zone",
+      "url": "https://whoi.edu/know-your-ocean/ocean-topics/how-the-ocean-works/ocean-zones/hadal-zone",
+      "claim": "'Life here endures pressures more than 1,000 times those at the surface'; 'temperatures that hover just above freezing, and complete darkness—at least in terms of light from the sun'; trenches 'shelter life'"
+    },
+    {
+      "citation": "Royal Museums Greenwich, Challenger Deep: the deepest point in the ocean",
+      "url": "https://www.rmg.co.uk/stories/ocean/challenger-deep-deepest-point-ocean",
+      "claim": "'Challenger Deep is the deepest point in the deepest part of the ocean'; 'Depth: around 10,935 metres'; 'Pressure: over 1,000 times the standard pressure at sea level'; 'water in Challenger Deep is only just above freezing, between 1°C and 4°C'; 'complete darkness'; Challenger expedition 'showed that life could exist even in the deepest parts of the ocean'; xenophyophores filmed 'more than 10,600 metres down in the Mariana Trench'"
+    }
+  ],
+  "verified": true
+}
