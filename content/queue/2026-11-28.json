@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-28",
+  "series": "space_if",
+  "topic": "What if you stood on Pluto? (reclassified as a dwarf planet in 2006; colder than -220 C; gravity less than a tenth of Earth's; a day lasts about 153 hours and a year 248 Earth years; Charon is about half Pluto's size and the two always show each other the same face; a huge heart-shaped region rich in frozen nitrogen)",
+  "hook": "What if you stood on Pluto?",
+  "cover": "STANDING ON PLUTO",
+  "script": "What if you stood on Pluto? Well, first of all, it's not a planet anymore. In 2006, it was reclassified as a dwarf planet. It's freezing there, colder than minus 220 degrees Celsius. And the gravity is less than a tenth of Earth's, so you'd weigh much less. One day on Pluto lasts about 153 hours, and one trip around the Sun takes 248 Earth years. Its biggest moon, Charon, is about half its size, and the two always show each other the same face. And beneath your feet lies a huge heart-shaped region of frozen nitrogen.",
+  "scenes": [
+    {
+      "text": "Standing on Pluto?",
+      "visual": "small suited figure on an icy plain, tiny distant Sun",
+      "seconds": 3
+    },
+    {
+      "text": "2006: a dwarf planet",
+      "visual": "PLANET label swaps to DWARF PLANET",
+      "seconds": 4
+    },
+    {
+      "text": "Colder than −220 °C",
+      "visual": "thermometer plunges, frost",
+      "seconds": 3
+    },
+    {
+      "text": "Less than a tenth of Earth's gravity",
+      "visual": "figure bounces high; gravity bar compare",
+      "seconds": 4
+    },
+    {
+      "text": "A day: about 153 hours",
+      "visual": "clock spinning slowly",
+      "seconds": 4
+    },
+    {
+      "text": "A year: 248 Earth years",
+      "visual": "Pluto crawling along a long orbit",
+      "seconds": 4
+    },
+    {
+      "text": "Charon: about half its size",
+      "visual": "Pluto and Charon side by side to scale",
+      "seconds": 4
+    },
+    {
+      "text": "Always the same face",
+      "visual": "the pair turning together, faces locked",
+      "seconds": 3
+    },
+    {
+      "text": "A huge heart-shaped region",
+      "visual": "Pluto globe with the bright heart",
+      "seconds": 4
+    }
+  ],
+  "title": "What If You Stood on Pluto?",
+  "description": "Pluto was reclassified as a dwarf planet in 2006. It's colder than -220 C, with less than a tenth of Earth's gravity. A day lasts about 153 hours and a year takes 248 Earth years. Its biggest moon, Charon, is about half its size, and the two always show each other the same face. And there's a huge heart-shaped region rich in frozen nitrogen.\n\nSources:\n1. NASA Science. Pluto: Facts. https://science.nasa.gov/dwarf-planets/pluto/facts/\n2. The Planetary Society. Pluto. https://www.planetary.org/worlds/pluto\n3. Johns Hopkins University Applied Physics Laboratory. Five Years After New Horizons: 10 Things We Learned About Pluto. https://www.jhuapl.edu/FeatureStory/200714b-five-years-after-New-Horizons-10-things-learned-about-Pluto",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#pluto",
+    "#astronomy"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Science, Pluto: Facts",
+      "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+      "claim": "'Pluto was reclassified as a dwarf planet in 2006 by the International Astronomical Union'; temperature 'as cold as -375 to -400 degrees Fahrenheit (-226 to -240 degrees Celsius)', average '-232°C'; 'Pluto's low gravity (about 6% of Earth's)'; 'One day on Pluto takes about 153 hours'; 'Pluto's 248-year-long ... orbit'; 'Charon is about half the size of Pluto itself'; 'The same side of Charon always faces Pluto'; 'The most prominent plains observed on Pluto appear to be made of frozen nitrogen gas'"
+    },
+    {
+      "citation": "The Planetary Society, Pluto",
+      "url": "https://www.planetary.org/worlds/pluto",
+      "claim": "'Pluto was reclassified as a dwarf planet in 2006'; 'Surface temperature: -233 to -223 Celsius'; 'Gravity: 0.62 m/s²; about 1/15 the gravity of Earth'; 'Solar day: About 153 hours'; 'Solar year: 248 Earth years'; Charon 'about half the dwarf planet's diameter'; 'always showing the same face to one another'; 'a heart-shaped feature ... this nitrogen-rich region, called Tombaugh Regio'"
+    },
+    {
+      "citation": "Johns Hopkins University Applied Physics Laboratory, 10 Things We Learned About Pluto (2020)",
+      "url": "https://www.jhuapl.edu/FeatureStory/200714b-five-years-after-New-Horizons-10-things-learned-about-Pluto",
+      "claim": "'Pluto's heart ... is a vast, million-square-mile nitrogen glacier'; 'Nitrogen ices in Pluto's heart-shaped Tombaugh Regio'"
+    }
+  ],
+  "verified": true
+}
