@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-28",
+  "series": "myth_fact",
+  "topic": "Myth: pure water conducts electricity (pure water is a very poor conductor; current is carried by ions from dissolved substances such as salt, which splits into charged particles; very pure water has too few ions to conduct well; water dissolves things easily and even a little salt lets it conduct, so everyday water and electricity are still a dangerous mix)",
+  "hook": "Myth: pure water conducts electricity.",
+  "cover": "DOES WATER CONDUCT?",
+  "script": "Myth: pure water conducts electricity. It sounds right, because water and electricity are a dangerous mix. But pure water is a very poor conductor. What carries the current is the stuff dissolved in it. When salt dissolves in water, it splits into tiny charged particles called ions, and those ions are what carry the electricity. Very pure water has hardly any ions, so it barely conducts. But water almost never stays pure, because it dissolves things so easily, and even a little salt lets it conduct. So everyday water and electricity are still a dangerous mix. Keep them apart.",
+  "scenes": [
+    {
+      "text": "Does water conduct?",
+      "visual": "a glass of water next to a plug and a lightning bolt",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: it sounds right",
+      "visual": "MYTH stamp",
+      "seconds": 3
+    },
+    {
+      "text": "A very poor conductor",
+      "visual": "circuit with a bulb that stays dark in a beaker of pure water",
+      "seconds": 4
+    },
+    {
+      "text": "It's the stuff dissolved in it",
+      "visual": "salt grains dropping into the beaker",
+      "seconds": 3
+    },
+    {
+      "text": "FACT: salt splits into ions",
+      "visual": "Na+ and Cl- ions separating",
+      "seconds": 5
+    },
+    {
+      "text": "Ions carry the current",
+      "visual": "ions drift to the electrodes, bulb lights",
+      "seconds": 3
+    },
+    {
+      "text": "Hardly any: barely conducts",
+      "visual": "pure water beaker, bulb dark again",
+      "seconds": 4
+    },
+    {
+      "text": "Even a little salt",
+      "visual": "a pinch of salt, bulb lights brightly",
+      "seconds": 5
+    },
+    {
+      "text": "Keep them apart",
+      "visual": "plug and water separated with a warning sign",
+      "seconds": 3
+    }
+  ],
+  "title": "Does Pure Water Really Conduct Electricity?",
+  "description": "Myth: pure water conducts electricity. Pure water is actually a very poor conductor. The current is carried by ions from substances dissolved in it: salt splits into charged particles that carry the electricity. Very pure water has hardly any ions, but water dissolves things so easily that even a little salt lets it conduct, so everyday water and electricity are still a dangerous mix.\n\nSources:\n1. U.S. Geological Survey, Water Science School. Conductivity (Electrical Conductance) and Water. https://www.usgs.gov/special-topics/water-science-school/science/conductivity-electrical-conductance-and-water\n2. University of Illinois Urbana-Champaign, Physics Van. Water + Electricity = ? https://van.physics.illinois.edu/ask/listing/2312\n3. University of Illinois Urbana-Champaign, Physics Van. Does Distilled Water Conduct Electricity? https://van.physics.illinois.edu/ask/listing/20136",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#chemistry",
+    "#electricity"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "U.S. Geological Survey, Water Science School, Conductivity (Electrical Conductance) and Water",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/conductivity-electrical-conductance-and-water",
+      "claim": "'mixing water and electricity ... is a very dangerous thing to do'; 'pure water is actually an excellent insulator and does not conduct electricity'; 'water can dissolve more things than just about any other liquid'; 'Water stops being an excellent insulator once it starts dissolving substances around it'; salts 'are ionic compounds composed of cations (positively charged ions) and anions (negatively charged ions)'; 'Even a small amount of ions in a water solution makes it able to conduct electricity'; 'you won't find any pure water in nature, so don't mix electricity and water'"
+    },
+    {
+      "citation": "University of Illinois Physics Van, 'Water + Electricity = ?'",
+      "url": "https://van.physics.illinois.edu/ask/listing/2312",
+      "claim": "'When salt is dissolved in water, it breaks up into ions- electrically charged particles. Because they have electrical charge, they conduct electricity'; 'In very pure water the only ions are from a few water molecules ... There aren't enough of these to conduct very well'; 'Many of the substances that dissolve best in pure water form ions, and thus conduct'"
+    },
+    {
+      "citation": "University of Illinois Physics Van, 'Does Distilled Water Conduct Electricity?'",
+      "url": "https://van.physics.illinois.edu/ask/listing/20136",
+      "claim": "distilled water conducts only through its few H+ and OH- ions; 'salty water, with many more ions, conducts better'; distilled water 'with a pinch of salt' conducts: 'Yes'"
+    }
+  ],
+  "verified": true
+}
