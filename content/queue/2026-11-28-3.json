@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-28",
+  "series": "body_if",
+  "topic": "What happens when you get brain freeze? (it happens when you eat or drink something icy too quickly; the sudden cold makes blood vessels in that area narrow and then widen, which is felt as pain; brain freeze is a type of headache; it passes quickly and is harmless; warming the mouth (tongue on the roof of the mouth, a warm or tepid sip) eases it; eating cold things slowly helps prevent it)",
+  "hook": "What happens when you get brain freeze?",
+  "cover": "WHAT IS BRAIN FREEZE?",
+  "script": "What happens when you get brain freeze? It hits when you eat or drink something icy too quickly. The sudden cold at the back of your mouth makes the blood vessels in that area narrow and then widen. Scientists think that quick change is what gets felt as pain. So brain freeze is a type of headache. The good news is that it passes quickly, and it's harmless. To stop it, take the cold stuff out of your mouth, press your tongue against the roof of your mouth, or take a warm sip. Next time, eat cold things slowly.",
+  "scenes": [
+    {
+      "text": "Brain freeze?",
+      "visual": "the hero takes a huge bite of an ice pop and winces",
+      "seconds": 3
+    },
+    {
+      "text": "Something icy, too quickly",
+      "visual": "slushie straw slurp, speed lines",
+      "seconds": 3
+    },
+    {
+      "text": "Cold at the back of your mouth",
+      "visual": "side-view head diagram, blue cold zone at the back of the mouth",
+      "seconds": 4
+    },
+    {
+      "text": "Blood vessels narrow, then widen",
+      "visual": "a vessel squeezes thin then swells wide",
+      "seconds": 5
+    },
+    {
+      "text": "Felt as pain",
+      "visual": "pain zaps around the vessel",
+      "seconds": 3
+    },
+    {
+      "text": "A type of headache",
+      "visual": "the hero clutches head, dizzy stars",
+      "seconds": 3
+    },
+    {
+      "text": "Passes quickly, harmless",
+      "visual": "stopwatch, check mark",
+      "seconds": 3
+    },
+    {
+      "text": "To stop it: warm your mouth",
+      "visual": "tongue pressed to the palate; a warm mug",
+      "seconds": 5
+    },
+    {
+      "text": "Next time: eat slowly",
+      "visual": "the hero takes small calm bites",
+      "seconds": 3
+    }
+  ],
+  "title": "What Happens When You Get Brain Freeze?",
+  "description": "Brain freeze hits when you eat or drink something icy too quickly. The sudden cold makes blood vessels at the back of your mouth narrow and then widen, and scientists think that quick change is what's felt as pain, so brain freeze is actually a type of headache. It passes quickly and is harmless. To stop it, warm your mouth up: press your tongue to the roof of your mouth or take a warm sip, and eat cold things slowly.\n\nSources:\n1. Houston Methodist. What's Happening During a Brain Freeze? https://www.houstonmethodist.org/blog/articles/2020/jun/what-causes-brain-freeze/\n2. Wake Forest Baptist Medical Center. Brrrrrrrrr! It's Brain Freeze Season. https://newsroom.wakehealth.edu/news-releases/2013/05/brrrrrrrrr-its-brain-freeze-season",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#brainfreeze",
+    "#health"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Houston Methodist, 'What's Happening During a Brain Freeze?' (2020)",
+      "url": "https://www.houstonmethodist.org/blog/articles/2020/jun/what-causes-brain-freeze/",
+      "claim": "pain 'after drinking or eating something way too cold, way too quickly'; 'occurs when the roof of your mouth goes from its usual, warm temperature to one that's much, much colder'; 'blood vessels in the area constrict and then relax. This rapidly increases blood flow, which, in turn, initiates signals of pain'; 'brain freeze is classified as a type of headache'; 'the pain typically only lasts a short while'; 'a brain freeze is actually harmless'; 'Get the cold food or drink out of your mouth', 'Take a sip of warm water', 'Press and hold your tongue against the roof of your mouth'; prevent it 'by eating cold foods slowly'"
+    },
+    {
+      "citation": "Wake Forest Baptist Medical Center, neuroscientist Dwayne Godwin, PhD (2013)",
+      "url": "https://newsroom.wakehealth.edu/news-releases/2013/05/brrrrrrrrr-its-brain-freeze-season",
+      "claim": "'It happens when you eat ice cream or gulp something ice cold too quickly'; 'rapidly changing the temperature in the back of the throat'; 'it causes a dilation and contraction of these arteries and that's the sensation that the brain is interpreting as pain'; 'Brain freeze is really a type of headache that is rapid in onset, but rapidly resolved as well'; can be induced 'without any long-term problems'; cure: 'stop drinking the icy cold beverage', 'jam your tongue up to the roof of your mouth because it's warm or drink something tepid'; 'telling you to slow down'"
+    }
+  ],
+  "verified": true
+}
