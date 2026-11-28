@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-29",
+  "series": "myth_fact",
+  "topic": "Myth: seasons happen because Earth gets closer to and farther from the Sun (Earth's orbit is not a perfect circle, but Earth is closest to the Sun in early January, during Northern Hemisphere winter, and farthest in early July; the real cause is Earth's tilted axis, which always points the same way in space; the half tilted toward the Sun gets more direct sunlight and has summer, the half tilted away has winter)",
+  "hook": "Myth: summer comes when Earth is nearest the Sun.",
+  "cover": "WHY DO WE HAVE SEASONS?",
+  "script": "Myth: summer comes when Earth is nearest the Sun. It sounds logical, but it's wrong. Earth's orbit isn't a perfect circle, so our distance from the Sun does change. But we're actually closest to the Sun in early January, which is winter in the Northern Hemisphere, and farthest away in early July. The real reason for the seasons is Earth's tilt. Earth's axis leans over, and it always points the same way in space. So when your half of the planet tilts toward the Sun, it gets more direct sunlight, and that's summer. When it tilts away, it's winter.",
+  "scenes": [
+    {
+      "text": "Closest means summer?",
+      "visual": "Earth close to a big Sun, a sun-hat icon",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: it's wrong",
+      "visual": "MYTH stamp",
+      "seconds": 3
+    },
+    {
+      "text": "The orbit isn't a perfect circle",
+      "visual": "slightly oval orbit drawn around the Sun",
+      "seconds": 4
+    },
+    {
+      "text": "Closest in early January",
+      "visual": "Earth at the near point; a snowflake over the Northern Hemisphere",
+      "seconds": 5
+    },
+    {
+      "text": "Farthest in July",
+      "visual": "Earth at the far point; a sun icon over the Northern Hemisphere",
+      "seconds": 3
+    },
+    {
+      "text": "FACT: it's Earth's tilt",
+      "visual": "Earth with a leaning axis",
+      "seconds": 4
+    },
+    {
+      "text": "The axis always points the same way",
+      "visual": "tilted Earth at four orbit positions, axes all parallel",
+      "seconds": 4
+    },
+    {
+      "text": "Tilted toward the Sun: summer",
+      "visual": "northern half lit with direct rays",
+      "seconds": 4
+    },
+    {
+      "text": "Tilted away: winter",
+      "visual": "northern half tilted away, slanted rays",
+      "seconds": 3
+    }
+  ],
+  "title": "Are Seasons Caused by Distance From the Sun?",
+  "description": "Myth: summer comes when Earth is closest to the Sun. Earth's orbit isn't a perfect circle, but Earth is actually closest to the Sun in early January, during winter in the Northern Hemisphere, and farthest in early July. The real cause of the seasons is Earth's tilted axis, which always points the same way in space: the half tilted toward the Sun gets more direct sunlight and has summer, and the half tilted away has winter.\n\nSources:\n1. NASA Space Place. What Causes the Seasons? https://spaceplace.nasa.gov/seasons/en/\n2. National Weather Service (NOAA), Cleveland, OH. The Seasons, the Equinox, and the Solstices. https://www.weather.gov/cle/seasons",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#space",
+    "#earth"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "NASA Space Place, What Causes the Seasons?",
+      "url": "https://spaceplace.nasa.gov/seasons/en/",
+      "claim": "'Many people believe that Earth is closer to the Sun in the summer and that is why it is hotter'; 'Earth's orbit is not a perfect circle'; 'aphelion (when Earth is farthest from the Sun) occurs in July, and perihelion (when we are closest) occurs in January'; 'Earth's tilted axis causes the seasons'; 'its tilted axis always points in the same direction'; 'when the North Pole tilts toward the Sun, it's summer in the Northern Hemisphere'; 'It is summer in June in the Northern Hemisphere because the Sun's rays hit that part of Earth more directly'"
+    },
+    {
+      "citation": "National Weather Service (NOAA), Cleveland OH, The Seasons",
+      "url": "https://www.weather.gov/cle/seasons",
+      "claim": "orbit 'elliptical in shape'; 'During the first week in January, the Earth is about 1.6 million miles closer to the sun. This is referred to as the perihelion'; aphelion 'occurs during the first week of July'; the distance difference 'is NOT the reason why we have seasons. Seasons are caused by the fact that the Earth is tilted on its axis'; 'The tilt's orientation with respect to space does not change during the year; thus, the Northern Hemisphere is tilted toward the sun in June and away from the sun in December'"
+    }
+  ],
+  "verified": true
+}
