@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-29",
+  "series": "body_if",
+  "topic": "What happens when you cough? (an irritant such as dust, germs or mucus triggers airway sensors; signals travel along nerves to the brain and the cough reflex runs: breathe in, voice box/glottis closes while breathing muscles squeeze and pressure builds in the chest, then it opens and a burst of air clears the irritant; cough protects the lungs)",
+  "hook": "What happens to your body when you cough?",
+  "cover": "WHAT HAPPENS WHEN YOU COUGH?",
+  "script": "What happens to your body when you cough? It starts when something irritates your airways, like dust, germs or mucus. Sensors in your airways fire a signal along nerves to your brain, and a reflex takes over. Step one, you breathe in. Step two, your voice box snaps shut while your breathing muscles squeeze hard, so pressure builds up inside your chest. Step three, the voice box opens, and a burst of air rushes out, carrying the irritant with it. So a cough can be annoying, but it's really your body protecting your lungs.",
+  "scenes": [
+    {
+      "text": "What happens when you cough?",
+      "visual": "the hero feels a tickle in his throat and starts to cough",
+      "seconds": 3
+    },
+    {
+      "text": "Dust, germs or mucus",
+      "visual": "dust specks, germ blobs and a mucus drop drift into an airway tube",
+      "seconds": 4
+    },
+    {
+      "text": "Sensors signal your brain",
+      "visual": "airway tube with sensor dots; a yellow nerve signal travels up to a brain",
+      "seconds": 4
+    },
+    {
+      "text": "A reflex takes over",
+      "visual": "the brain glows and an alarm pulse rings out",
+      "seconds": 3
+    },
+    {
+      "text": "Step 1: breathe in",
+      "visual": "lungs diagram fills with air, arrows in",
+      "seconds": 3
+    },
+    {
+      "text": "Step 2: voice box shuts",
+      "visual": "voice box gate snaps shut above the lungs; muscles squeeze",
+      "seconds": 5
+    },
+    {
+      "text": "Pressure builds in your chest",
+      "visual": "a pressure gauge needle rises; lungs squeezed",
+      "seconds": 4
+    },
+    {
+      "text": "Step 3: a burst of air",
+      "visual": "the gate flies open; a burst of air blasts out carrying the specks",
+      "seconds": 5
+    },
+    {
+      "text": "Your body protecting your lungs",
+      "visual": "a shield over the lungs; the hero breathes easy",
+      "seconds": 4
+    }
+  ],
+  "title": "What Happens When You Cough?",
+  "description": "A cough is a reflex: when dust, germs or mucus irritate your airways, sensors send a signal along nerves to your brain. You breathe in, your voice box closes while your breathing muscles squeeze so pressure builds in your chest, then it opens and a burst of air carries the irritant out. Annoying, but it protects your lungs.\n\nSources:\n1. Cleveland Clinic, 'Cough' (medically reviewed, updated 08/18/2025). https://my.clevelandclinic.org/health/symptoms/17755-cough\n2. MedlinePlus (U.S. National Library of Medicine), 'Cough'. https://medlineplus.gov/cough.html\n3. Polverino M, et al. Anatomy and neuro-pathophysiology of the cough reflex arc. Multidisciplinary Respiratory Medicine, 2012;7:5. doi:10.1186/2049-6958-7-5. https://doi.org/10.1186/2049-6958-7-5\n4. Slinger C, et al. Speech and language therapy for management of chronic cough. Cochrane Database of Systematic Reviews, 2019. doi:10.1002/14651858.CD013067.pub2. https://doi.org/10.1002/14651858.CD013067.pub2\n5. McCool FD. Global physiology and pathophysiology of cough: ACCP evidence-based clinical practice guidelines. Chest, 2006;129(1 Suppl):48S-53S. doi:10.1378/chest.129.1_suppl.48S. https://doi.org/10.1378/chest.129.1_suppl.48S\n6. Canning BJ. Anatomy and neurophysiology of the cough reflex: ACCP evidence-based clinical practice guidelines. Chest, 2006;129(1 Suppl):33S-47S. doi:10.1378/chest.129.1_suppl.33S. https://doi.org/10.1378/chest.129.1_suppl.33S",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#cough",
+    "#lungs"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Cleveland Clinic, 'Cough' (medically reviewed, updated 08/18/2025)",
+      "url": "https://my.clevelandclinic.org/health/symptoms/17755-cough",
+      "claim": "'A cough is a forceful push of air that your body uses to clear irritants, mucus and germs out of your airways'; 'A cough is a reflex that forces bursts of air through your airways and out of your throat and mouth'; 'a tickly or scratchy feeling in your throat that makes you cough'; irritants 'like smoke, dust and strong smells'; cough suppressants 'calm the part of your brain that tells you to cough'; 'A cough is your body’s way of protecting you from foreign substances that find their way into your airways. It also clears mucus out of your lungs and airways'"
+    },
+    {
+      "citation": "MedlinePlus (U.S. National Library of Medicine), 'Cough'",
+      "url": "https://medlineplus.gov/cough.html",
+      "claim": "'Coughing is a reflex that keeps your throat and airways clear. Although it can be annoying, coughing helps your body heal or protect itself.'"
+    },
+    {
+      "citation": "Polverino M, et al. Anatomy and neuro-pathophysiology of the cough reflex arc. Multidisciplinary Respiratory Medicine, 2012;7:5. doi:10.1186/2049-6958-7-5",
+      "url": "https://doi.org/10.1186/2049-6958-7-5",
+      "claim": "cough 'enhances clearance of secretions and particulates from the airways' and protects against 'particulate matter, pathogens, accumulated secretions'; 'initiated by the irritation of cough receptors' in the airways; 'Impulses from stimulated cough receptors traverse an afferent pathway via the vagus nerve to a ‘cough center’ in the medulla'; phases: 'Inspiratory phase: Inhalation'; 'Compression phase: Closure of the larynx combined with contraction of muscles of chest wall, diaphragm, and abdominal wall result in a rapid rise in intrathoracic pressure'; 'Expiratory phase: The glottis opens, resulting in high expiratory airflow'; 'The high flows dislodge mucus from the airways'; cough is 'required to maintain the health of the lungs'"
+    },
+    {
+      "citation": "Slinger C, et al. Speech and language therapy for management of chronic cough. Cochrane Database of Systematic Reviews, 2019. doi:10.1002/14651858.CD013067.pub2",
+      "url": "https://doi.org/10.1002/14651858.CD013067.pub2",
+      "claim": "'Cough both protects and clears the airway. Cough has three phases: breathing in (inspiration), closure of the glottis, and a forced expiratory effort.'"
+    },
+    {
+      "citation": "McCool FD. Global physiology and pathophysiology of cough: ACCP evidence-based clinical practice guidelines. Chest, 2006;129(1 Suppl):48S-53S. doi:10.1378/chest.129.1_suppl.48S",
+      "url": "https://doi.org/10.1378/chest.129.1_suppl.48S",
+      "claim": "'Inhaling to high lung volumes and glottic closure prior to the expiratory phase of cough facilitate the generation of high intrathoracic pressures. These high intrathoracic pressures (1) provide the driving force for airstream flow during cough'"
+    },
+    {
+      "citation": "Canning BJ. Anatomy and neurophysiology of the cough reflex: ACCP evidence-based clinical practice guidelines. Chest, 2006;129(1 Suppl):33S-47S. doi:10.1378/chest.129.1_suppl.33S",
+      "url": "https://doi.org/10.1378/chest.129.1_suppl.33S",
+      "claim": "afferent nerves 'arising from the vagus nerves mediate coughing' (cough is triggered through airway sensory nerves)"
+    }
+  ],
+  "verified": true
+}
