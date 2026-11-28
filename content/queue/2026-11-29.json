@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-29",
+  "series": "nature_if",
+  "topic": "What if you were inside a cloud? (fog is a cloud at ground level; like clouds it is made of tiny water droplets suspended in the air; it forms when moist air cools, for example near a cold ground, and water vapour condenses into droplets; a common kind forms on still nights when the ground cools and chills the air above it; walking through fog is walking through a cloud)",
+  "hook": "What if you were inside a cloud?",
+  "cover": "INSIDE A CLOUD",
+  "script": "What if you were inside a cloud? Well, you've probably already been in one. Fog is basically a cloud at ground level. Just like the clouds in the sky, it's made of countless tiny water droplets floating in the air. It forms when moist air cools down, for example over cold ground, until the invisible water vapour in it condenses into those droplets. One common kind forms on still nights, when the ground loses its heat and chills the air just above it. So next time you walk through fog, remember: you're walking through a cloud.",
+  "scenes": [
+    {
+      "text": "Inside a cloud?",
+      "visual": "a person-sized figure walking into a white cloud",
+      "seconds": 3
+    },
+    {
+      "text": "You've probably been in one",
+      "visual": "a foggy street, outlines fading",
+      "seconds": 3
+    },
+    {
+      "text": "Fog: a cloud at ground level",
+      "visual": "cloud drifts down to sit on the ground",
+      "seconds": 4
+    },
+    {
+      "text": "Countless tiny water droplets",
+      "visual": "zoom into the fog: floating droplets",
+      "seconds": 4
+    },
+    {
+      "text": "Moist and cooling",
+      "visual": "thermometer dropping over cold ground",
+      "seconds": 4
+    },
+    {
+      "text": "Vapour condenses into droplets",
+      "visual": "invisible vapour dots turn into droplets",
+      "seconds": 4
+    },
+    {
+      "text": "Still nights: the ground loses heat",
+      "visual": "night scene, heat arrows leaving the ground, fog layer forms",
+      "seconds": 5
+    },
+    {
+      "text": "Walking through a cloud",
+      "visual": "figure walks through the fog",
+      "seconds": 3
+    }
+  ],
+  "title": "What If You Were Inside a Cloud?",
+  "description": "You've probably already been inside a cloud: fog is a cloud at ground level. Like the clouds in the sky, it's made of tiny water droplets floating in the air. It forms when moist air cools, for example over cold ground, until its invisible water vapour condenses into droplets. One common kind forms on still nights, when the ground loses its heat and chills the air just above it.\n\nSources:\n1. Met Office. What is fog? https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/fog\n2. U.S. Geological Survey, Water Science School. Condensation and the Water Cycle. https://www.usgs.gov/special-topics/water-science-school/science/condensation-and-water-cycle",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#weather",
+    "#clouds",
+    "#nature"
+  ],
+  "music_mood": "calm",
+  "sources": [
+    {
+      "citation": "Met Office, 'What is fog?'",
+      "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/fog",
+      "claim": "'Fog is essentially a cloud at ground level'; 'Fog, like clouds, is caused by tiny water droplets suspended in the air'; radiation fog forms 'aided by clear skies and calm conditions. The cooling of land overnight by thermal radiation cools the air close to the surface. This reduces the ability of the air to hold moisture, allowing condensation and fog to occur'"
+    },
+    {
+      "citation": "U.S. Geological Survey, Water Science School, 'Condensation and the Water Cycle'",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/condensation-and-water-cycle",
+      "claim": "'Condensation also occurs at ground level'; fog vs clouds; 'Fog develops when air having a relatively high humidity encounters a colder surface, often the Earth's surface, and cools to the dew point. Additional cooling leads to condensation and the growth of low-level clouds'; 'radiative fog, develops at night when surface temperatures cool. If the air is still, the fog layer does not readily mix with the air above it'; water vapour is invisible, cloud droplets are water 'we can see'"
+    }
+  ],
+  "verified": true
+}
