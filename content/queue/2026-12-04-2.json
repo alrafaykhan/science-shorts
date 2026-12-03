@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-04",
+  "series": "myth_fact",
+  "topic": "Myth: the daddy longlegs is the most venomous spider but its fangs are too small to bite (an urban legend; the name covers different animals; harvestmen have one rounded body, are not true spiders and have no venom at all; cellar spiders are real spiders with weak venom and are harmless to people; the myth probably grew from cellar spiders killing and eating dangerous spiders such as the redback)",
+  "hook": "Is the daddy longlegs the most venomous spider?",
+  "cover": "MOST VENOMOUS SPIDER?",
+  "script": "Is the daddy longlegs the most venomous spider? The myth says its venom is deadly, but its fangs are too small to bite you. Well, that's false. First, daddy longlegs is a name for different animals. Harvestmen have one rounded body, so they're not true spiders, and they have no venom at all. Cellar spiders are real spiders with venom, but it's weak, and they're harmless to people. So where did the myth come from? Probably from people watching cellar spiders kill and eat dangerous spiders, like the redback. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "Most venomous spider?",
+      "visual": "a leggy daddy longlegs creeps in on thin legs, question mark",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: deadly venom, fangs too small",
+      "visual": "MYTH pill; skull drop of venom and tiny fangs, red X over it",
+      "seconds": 5
+    },
+    {
+      "text": "FACT: that's false",
+      "visual": "FACT pill, the myth card struck through",
+      "seconds": 2
+    },
+    {
+      "text": "One name, different animals",
+      "visual": "one name tag splitting into two creatures: harvestman and cellar spider",
+      "seconds": 4
+    },
+    {
+      "text": "Harvestmen: one rounded body",
+      "visual": "harvestman with a single oval body vs a spider's two-part body",
+      "seconds": 4
+    },
+    {
+      "text": "No venom at all",
+      "visual": "harvestman, venom drop crossed out",
+      "seconds": 3
+    },
+    {
+      "text": "Cellar spiders: weak venom",
+      "visual": "cellar spider hanging from a web, small faint venom drop",
+      "seconds": 4
+    },
+    {
+      "text": "Harmless to people",
+      "visual": "green check next to the cellar spider",
+      "seconds": 3
+    },
+    {
+      "text": "Origin: they kill redbacks",
+      "visual": "cellar spider wrapping a redback spider in silk",
+      "seconds": 5
+    }
+  ],
+  "title": "Is the Daddy Longlegs the Most Venomous Spider?",
+  "description": "Myth: the daddy longlegs is the most venomous spider, but its fangs are too small to bite. Fact: it's an urban legend. The name covers different animals: harvestmen aren't true spiders and have no venom at all, while cellar spiders have weak venom and are harmless to people. The myth probably grew from cellar spiders killing and eating dangerous spiders like the redback.\n\nSources:\n1. Burke Museum (University of Washington), Rod Crawford, Spider Myths: 'Myth: Daddy-longlegs would be deadly but...'. https://www.burkemuseum.org/collections-and-research/biology/arachnology-and-entomology/spider-myths/myth-daddy-longlegs-would\n2. Clemson University Home & Garden Information Center, 'Daddy Longlegs'. https://hgic.clemson.edu/factsheet/daddy-longlegs/\n3. Virginia Cooperative Extension (Virginia Tech), 'Harvestmen', ENTO-685. https://www.pubs.ext.vt.edu/ENTO/ento-685-harvestmen.html\n4. Australian Museum, 'Daddy-long-legs Spider'. https://australian.museum/learn/animals/spiders/daddy-long-legs-spider/\n5. UF/IFAS Extension Manatee County, 'A Tale of Three Daddy Long Legs' (2025). https://blogs.ifas.ufl.edu/manateeco/2025/12/17/a-tale-of-three-daddy-long-legs/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#spiders",
+    "#mythbusting",
+    "#nature"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Burke Museum (University of Washington), Rod Crawford, Spider Myths: 'Myth: Daddy-longlegs would be deadly but...'",
+      "url": "https://www.burkemuseum.org/collections-and-research/biology/arachnology-and-entomology/spider-myths/myth-daddy-longlegs-would",
+      "claim": "Myth: 'The daddy-longlegs has the world's most powerful venom, but fortunately its jaws (fangs) are so small that it can't bite you.' Fact: 'a full-fledged Urban Legend, with no basis in fact whatever'; 'Three different unrelated groups are called daddy-longlegs'; 'Harvestmen have no venom of any kind. None at all!'; harvestman 'body all in one section - not a spider!'; 'Pholcid spiders have venom (like almost all spiders) but there's nothing special about it; in fact, a recent study showed that pholcid venom is unusually weak'"
+    },
+    {
+      "citation": "Clemson University Home & Garden Information Center, 'Daddy Longlegs'",
+      "url": "https://hgic.clemson.edu/factsheet/daddy-longlegs/",
+      "claim": "'Not True Spiders: They do not produce silk or venom'; 'small oval body and long legs'; 'An urban legend states that the daddy longlegs are the most poisonous spiders in the world, but their fangs are too small to penetrate human skin ... This is not true, as they do not have venom glands or fangs'"
+    },
+    {
+      "citation": "Virginia Cooperative Extension (Virginia Tech), 'Harvestmen', ENTO-685",
+      "url": "https://www.pubs.ext.vt.edu/ENTO/ento-685-harvestmen.html",
+      "claim": "'it's common to hear that daddy long-legs are the most venomous spider on earth, but their mouths are too small to bite. Opiliones aren't venomous and aren't spiders'; 'The name daddy-long legs applies to both long-legged harvestmen and cellar spiders'; 'Cellar spiders ... have been found to eat brown recluses, black widows, and red back spiders, all of which are highly venomous to humans. Cellar spiders do not have very high levels of toxicity themselves, but the myth likely began with people watching a spider eat venomous spiders'"
+    },
+    {
+      "citation": "Australian Museum, 'Daddy-long-legs Spider'",
+      "url": "https://australian.museum/learn/animals/spiders/daddy-long-legs-spider/",
+      "claim": "'There is a persistent belief that the Daddy-long-legs Spider has the most toxic venom of all spiders. However, there is no scientific evidence to back this up. The myth probably grew from observations that the Daddy-long-legs Spider will kill and eat a Redback Spider. However, the venom is not actually that potent, even for insects'; 'would never be considered as harmful to humans'"
+    },
+    {
+      "citation": "UF/IFAS Extension Manatee County, 'A Tale of Three Daddy Long Legs' (2025)",
+      "url": "https://blogs.ifas.ufl.edu/manateeco/2025/12/17/a-tale-of-three-daddy-long-legs/",
+      "claim": "Harvestmen 'are not true spiders. Harvestmen have a single, rounded body ... don't produce silk, and don't have venom'; cellar spiders 'are true spiders'; 'They're harmless to people'; the venom myth 'is not true'"
+    }
+  ],
+  "verified": true
+}
