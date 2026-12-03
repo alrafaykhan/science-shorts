@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-04",
+  "series": "body_if",
+  "topic": "What happens when your stomach growls? (muscles of the stomach and intestines squeeze to mix food and push it along; gas and fluid moving through make the rumbling; the gut is hollow so sounds echo like water in pipes; can happen any time but often comes with hunger; an empty stomach releases the hormone ghrelin, which tells the brain it's time to eat; the noise is called borborygmi; usually normal, it means the gut is working)",
+  "hook": "What happens when your stomach growls?",
+  "cover": "WHY DOES YOUR STOMACH GROWL?",
+  "script": "What happens when your stomach growls? Well, your stomach and intestines are lined with muscles that squeeze to mix food and push it along. As they squeeze, gas and fluid slosh through, and that makes the rumbling. Your gut is hollow, so the sounds echo, a bit like water in pipes. It can happen any time, but it often comes with hunger. When your stomach is empty, a hormone called ghrelin tells your brain it's time to eat. Scientists call the noise borborygmi. And it's usually normal: it just means your gut is working.",
+  "scenes": [
+    {
+      "text": "Stomach growling?",
+      "visual": "the hero hears a loud rumble from his belly and looks down, surprised",
+      "seconds": 3
+    },
+    {
+      "text": "Muscles squeeze and mix",
+      "visual": "stomach and intestine tube with muscle rings squeezing in a wave",
+      "seconds": 5
+    },
+    {
+      "text": "Gas and fluid slosh around",
+      "visual": "bubbles of gas and blue fluid pushed through the tube, sound waves",
+      "seconds": 4
+    },
+    {
+      "text": "Hollow gut: sounds echo",
+      "visual": "hollow pipe with water flowing, echo rings",
+      "seconds": 4
+    },
+    {
+      "text": "Often comes with hunger",
+      "visual": "the hero holding his empty belly, clock near lunchtime",
+      "seconds": 3
+    },
+    {
+      "text": "Empty stomach: ghrelin",
+      "visual": "empty stomach releases little hormone dots that travel to the brain",
+      "seconds": 4
+    },
+    {
+      "text": "Brain: time to eat",
+      "visual": "brain lights up with a fork-and-plate thought bubble",
+      "seconds": 3
+    },
+    {
+      "text": "Borborygmi",
+      "visual": "the word BORBORYGMI pops with rumble lines",
+      "seconds": 3
+    },
+    {
+      "text": "Usually normal: gut working",
+      "visual": "stomach with a green check and steady wave",
+      "seconds": 4
+    }
+  ],
+  "title": "What Happens When Your Stomach Growls?",
+  "description": "When your stomach growls, the muscles of your stomach and intestines are squeezing to mix food and push it along, and gas and fluid moving through make the rumbling. The gut is hollow, so the sounds echo like water in pipes. It can happen any time but often comes with hunger, when an empty stomach releases ghrelin, a hormone that tells your brain to eat. The noise is called borborygmi, and it's usually normal.\n\nSources:\n1. Cleveland Clinic Health Essentials, 'Hunger Pangs: What They Are and Causes' (gastroenterologist Christine Lee, MD). https://health.clevelandclinic.org/hunger-pangs\n2. Cleveland Clinic Health Essentials podcast, 'Can You Silence a Growling Stomach? with Christine Lee, MD' (2023). https://my.clevelandclinic.org/podcasts/health-essentials/can-you-silence-a-growling-stomach-with-christine-lee-md\n3. MedlinePlus (U.S. National Library of Medicine), 'Abdominal sounds'. https://medlineplus.gov/ency/article/003137.htm\n4. Washington State University, Ask Dr. Universe, 'Why does my tummy rumble when I'm hungry?' (with Ed Johnson, School of Biological Sciences, 2025). https://askdruniverse.wsu.edu/2025/10/16/tummy-rumble-im-hungry/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#digestion",
+    "#health"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Cleveland Clinic Health Essentials, 'Hunger Pangs: What They Are and Causes' (gastroenterologist Christine Lee, MD)",
+      "url": "https://health.clevelandclinic.org/hunger-pangs",
+      "claim": "'Stomach rumbling... is the noise produced by the movement of gas and fluids in your digestive system. It's caused by the contraction of the muscles in your stomach and intestines as they mix and propel food and liquid through your digestive tract. Stomach rumbling can occur at any time'; hunger pangs are 'usually accompanied by a grumbling coming from your stomach'; 'It means your stomach is empty and it's growling for more food'; 'Hunger pangs are usually a normal bodily occurrence'"
+    },
+    {
+      "citation": "Cleveland Clinic Health Essentials podcast, 'Can You Silence a Growling Stomach? with Christine Lee, MD' (2023)",
+      "url": "https://my.clevelandclinic.org/podcasts/health-essentials/can-you-silence-a-growling-stomach-with-christine-lee-md",
+      "claim": "a formal name for the growls: 'borborygmi'; the intestines 'are lined by muscles, but it does act like plumbing'; like 'water trickling down your gutters'; ghrelin is 'released... when you haven't eaten', acting on the brain so 'it controls your appetite'; 'typically just your body's normal response to being hungry'"
+    },
+    {
+      "citation": "MedlinePlus (U.S. National Library of Medicine), 'Abdominal sounds'",
+      "url": "https://medlineplus.gov/ency/article/003137.htm",
+      "claim": "'Abdominal sounds (bowel sounds) are made by the movement of the intestines as they push food through. The intestines are hollow, so bowel sounds echo through the abdomen much like the sounds heard from water pipes. Most bowel sounds are normal. They simply mean that the gastrointestinal tract is working.'"
+    },
+    {
+      "citation": "Washington State University, Ask Dr. Universe, 'Why does my tummy rumble when I'm hungry?' (with Ed Johnson, School of Biological Sciences, 2025)",
+      "url": "https://askdruniverse.wsu.edu/2025/10/16/tummy-rumble-im-hungry/",
+      "claim": "'The sounds you hear are the fluid and gas that's in your digestive tract moving around'; 'There's a thick layer of smooth muscle in your digestive tract that moves them along and stirs them around. The muscle squeezes down on the contents to push it along... it also makes a mixing motion'; 'When your stomach is empty, your body releases the hormone ghrelin... It signals your brain to give you the hungry feeling'; 'Scientists call that sound borborygmus'"
+    }
+  ],
+  "verified": true
+}
