@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-04",
+  "series": "space_if",
+  "topic": "What if you stood on Mercury? (smallest planet and closest to the Sun; the Sun looks about three times as big as from Earth; almost no atmosphere, only a thin exosphere, so heat isn't held: up to 430 C by day, down to -180 C at night; a year is 88 Earth days but one sunrise-to-sunrise day lasts about two Mercury years; gravity about 38% of Earth's)",
+  "hook": "What if you stood on Mercury?",
+  "cover": "WHAT IF YOU STOOD ON MERCURY?",
+  "script": "What if you stood on Mercury? You'd be on the smallest planet, and the closest one to the Sun. Look up, and the Sun looks about three times as big as it does from Earth. Mercury has almost no atmosphere, so nothing holds the heat. In the daytime, the ground can reach 430 degrees Celsius, but at night it can drop to minus 180. A year there lasts just 88 Earth days. But one day, from sunrise to sunrise, lasts about two Mercury years. At least you'd feel light, because gravity is only about 38 percent of Earth's.",
+  "scenes": [
+    {
+      "text": "What if you stood on Mercury?",
+      "visual": "a small grey cratered planet Mercury glides in close to a huge glowing Sun",
+      "seconds": 3
+    },
+    {
+      "text": "Smallest planet, closest to the Sun",
+      "visual": "row of planets by size, Mercury the smallest; orbit diagram with Mercury nearest the Sun",
+      "seconds": 4
+    },
+    {
+      "text": "Look up: about 3x as big",
+      "visual": "two suns side by side: from Earth vs from Mercury, the second about three times wider",
+      "seconds": 4
+    },
+    {
+      "text": "Almost no atmosphere",
+      "visual": "Earth with a blue air layer vs bare Mercury with none; heat waves escape",
+      "seconds": 4
+    },
+    {
+      "text": "Daytime: up to 430 °C",
+      "visual": "sunlit cratered ground glowing, thermometer rises to 430 °C",
+      "seconds": 4
+    },
+    {
+      "text": "Night: down to −180 °C",
+      "visual": "the same ground at night, frost blue, thermometer falls to −180 °C",
+      "seconds": 4
+    },
+    {
+      "text": "A year: 88 Earth days",
+      "visual": "Mercury racing round the Sun on a small orbit, calendar 88 days",
+      "seconds": 3
+    },
+    {
+      "text": "Sunrise to sunrise: about 2 years",
+      "visual": "Mercury orbit traced twice while a single sunrise marker comes round",
+      "seconds": 5
+    },
+    {
+      "text": "Gravity: about 38% of Earth's",
+      "visual": "gravity bars: Earth 100% vs Mercury 38%",
+      "seconds": 4
+    }
+  ],
+  "title": "What If You Stood on Mercury?",
+  "description": "If you stood on Mercury, the smallest planet and the closest to the Sun, the Sun would look about three times as big as from Earth. With almost no atmosphere, the ground can reach 430 °C by day and drop to −180 °C at night. A year lasts 88 Earth days, but one sunrise-to-sunrise day lasts about two Mercury years, and gravity is only about 38% of Earth's.\n\nSources:\n1. NASA Science, 'Mercury: Facts'. https://science.nasa.gov/mercury/facts/\n2. University of Arizona Lunar and Planetary Laboratory, Arizona Scale Model Solar System, 'Mercury'. https://lpl.arizona.edu/solarsystem/mercury\n3. NASA Space Science Data Coordinated Archive, 'Mercury Fact Sheet'. https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#mercury",
+    "#planets"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Science, 'Mercury: Facts'",
+      "url": "https://science.nasa.gov/mercury/facts/",
+      "claim": "'Mercury is the smallest planet in our solar system and nearest to the Sun'; 'From the surface of Mercury, the Sun would appear more than three times as large as it does when viewed from Earth'; 'Instead of an atmosphere, Mercury possesses a thin exosphere'; 'day temperatures can reach highs of 800°F (430°C). Without an atmosphere to retain that heat at night, temperatures can dip as low as -290°F (-180°C)'; 'zipping around the Sun every 88 Earth days'; 'One Mercury solar day (one full day-night cycle) equals 176 Earth days – just over two years on Mercury'"
+    },
+    {
+      "citation": "University of Arizona Lunar and Planetary Laboratory, Arizona Scale Model Solar System, 'Mercury'",
+      "url": "https://lpl.arizona.edu/solarsystem/mercury",
+      "claim": "'Mercury is the smallest planet in our solar system and completes its orbit in only 88 days'; 'The Sun's Nearest Neighbor'; 'If you were standing on Mercury's surface, the Sun would appear to be about 3 times larger than it looks to us on Earth'; 'with every passing day you would be two years older!'; 'Mercury has almost no atmosphere'; quick facts: 'AVG. SURFACE TEMPERATURE: -180° to 430° C'; 'SURFACE GRAVITY: 3.72 m/s2, 38% that of Earth'"
+    },
+    {
+      "citation": "NASA Space Science Data Coordinated Archive, 'Mercury Fact Sheet'",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html",
+      "claim": "Surface gravity (mean) 3.70 m/s2, ratio to Earth 0.378 (about 38%); length of day 175.942 times Earth's"
+    }
+  ],
+  "verified": true
+}
