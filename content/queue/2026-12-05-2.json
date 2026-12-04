@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-05",
+  "series": "myth_fact",
+  "topic": "Myth: if you touch a baby bird, its parents will smell you and abandon it (it's a myth; most birds don't have a strong sense of smell, and parents won't abandon their young just because a person touched them; a fallen nestling can often be placed back in its nest; a fledgling hopping on the ground is normal, its parents are usually close by, so leave it alone)",
+  "hook": "Does touching a baby bird make its parents leave?",
+  "cover": "TOUCH A BABY BIRD?",
+  "script": "Does touching a baby bird make its parents leave? The myth says the mother will smell you on her chick and abandon it for good. But that's just a myth. Most birds don't have a strong sense of smell, and parents won't abandon their babies just because a person touched them. So if a tiny nestling falls out, it can often be placed back in its nest. And if a fluffy fledgling is hopping around on the ground, that's normal. Its parents are usually close by, so the best thing is to leave it alone. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "Touch a baby bird?",
+      "visual": "a hand reaches toward a fluffy baby bird",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: mom smells you, abandons it",
+      "visual": "MYTH pill; mother bird sniffing, flying off",
+      "seconds": 5
+    },
+    {
+      "text": "FACT: just a myth",
+      "visual": "FACT pill; myth card struck through",
+      "seconds": 2
+    },
+    {
+      "text": "Most birds: weak sense of smell",
+      "visual": "bird head with a faint smell meter",
+      "seconds": 4
+    },
+    {
+      "text": "Parents won't abandon them",
+      "visual": "parent bird returns to the nest with food",
+      "seconds": 4
+    },
+    {
+      "text": "Nestling? Back in its nest",
+      "visual": "a hand places a bare nestling back into a nest",
+      "seconds": 4
+    },
+    {
+      "text": "Hopping fledgling: normal",
+      "visual": "fluffy fledgling hopping on grass",
+      "seconds": 4
+    },
+    {
+      "text": "Parents close by: leave it alone",
+      "visual": "parent watching from a branch nearby",
+      "seconds": 5
+    },
+    {
+      "text": "Did you believe it?",
+      "visual": "question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "Will Birds Abandon a Baby You've Touched?",
+  "description": "Myth: if you touch a baby bird, its mother will smell you and abandon it. Fact: most birds don't have a strong sense of smell, and parents won't abandon their young just because a person touched them. A fallen nestling can often be placed back in its nest, and a fledgling hopping on the ground is normal: its parents are usually close by, so leave it alone.\n\nSources:\n1. Cummings School of Veterinary Medicine, Tufts University, 'How to Help a Baby Bird When You Find One on the Ground' (2026). https://vet.tufts.edu/news-events/news/how-help-baby-bird-when-you-find-one-ground\n2. Washington State University Veterinary Teaching Hospital, 'Injured or orphaned wildlife — Call first' (2026). https://hospital.vetmed.wsu.edu/2026/04/15/injured-or-orphaned-wildlife-call-first/\n3. National Audubon Society, 'What to Do With a Baby Bird' (2012). https://www.audubon.org/news/what-do-baby-bird\n4. U.S. Fish and Wildlife Service, 'Should we help it?'. https://www.fws.gov/story/should-we-help-it\n5. National Wildlife Federation, Bridget Stutchbury, '10 Myths About Bird Behavior' (2010). https://www.nwf.org/Magazines/National-Wildlife/2010/10-Myths-About-Bird-Behavior",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#birds",
+    "#mythbusting",
+    "#nature"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Cummings School of Veterinary Medicine, Tufts University, 'How to Help a Baby Bird When You Find One on the Ground' (2026)",
+      "url": "https://vet.tufts.edu/news-events/news/how-help-baby-bird-when-you-find-one-ground",
+      "claim": "'The adult birds WILL NOT abandon their babies if a human touches the babies. This is a myth'; 'If you can locate the nest, return the bird to its nest'; a fledgling 'is meant to be on the ground for a few days, typically found alone, hopping and running around. This is a normal part of their development'"
+    },
+    {
+      "citation": "Washington State University Veterinary Teaching Hospital, 'Injured or orphaned wildlife — Call first' (2026)",
+      "url": "https://hospital.vetmed.wsu.edu/2026/04/15/injured-or-orphaned-wildlife-call-first/",
+      "claim": "'It is a myth that wildlife mothers will abandon their young if they are touched by a human and smell different. Many uninjured fallen bird nestlings can be placed back in their nest or in a replacement nest nearby'"
+    },
+    {
+      "citation": "National Audubon Society, 'What to Do With a Baby Bird' (2012)",
+      "url": "https://www.audubon.org/news/what-do-baby-bird",
+      "claim": "'Contrary to popular belief, birds do not have a strong sense of smell and thus will not abandon their young if you touch them'; for a nestling, 'If you find it, simply place the baby bird back in the nest'"
+    },
+    {
+      "citation": "U.S. Fish and Wildlife Service, 'Should we help it?'",
+      "url": "https://www.fws.gov/story/should-we-help-it",
+      "claim": "the old saying 'Once you touch a baby bird the mom will smell it and never care for it again'; 'If the baby bird can fly, maybe just not very good and is mostly hopping, again the best thing for it is to be left alone. This is a fledgling and usually at this point both parents are close by'"
+    },
+    {
+      "citation": "National Wildlife Federation, Bridget Stutchbury, '10 Myths About Bird Behavior' (2010)",
+      "url": "https://www.nwf.org/Magazines/National-Wildlife/2010/10-Myths-About-Bird-Behavior",
+      "claim": "Myth: 'Touching a baby bird causes parents to abandon the nest'; parents 'rarely desert nestlings simply because a person has found the nest'; 'its parents are probably nearby'; 'Most birds cannot smell odors nearly as well as dogs'"
+    }
+  ],
+  "verified": true
+}
