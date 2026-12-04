@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-05",
+  "series": "body_if",
+  "topic": "What happens when you burp? (every time you swallow you also swallow a little air; it builds up in the upper stomach and stretches it; this makes the muscle ring at the lower end of the esophagus relax; the air escapes up and out of the mouth; you swallow more air when you chew gum or eat too fast; burping is a normal process that releases air from the stomach)",
+  "hook": "What happens to your body when you burp?",
+  "cover": "WHY DO WE BURP?",
+  "script": "What happens to your body when you burp? Every time you swallow, you also swallow a little air with your food. That air builds up in the top of your stomach and stretches it. The stretch makes the ring of muscle at the bottom of your food pipe relax for a moment. So the air escapes up the pipe and out of your mouth. That's a burp! You swallow even more air when you chew gum or eat too fast. And burping is a normal process. It's your body letting extra air out.",
+  "scenes": [
+    {
+      "text": "Why do we burp?",
+      "visual": "the hero takes a big gulp of a drink",
+      "seconds": 3
+    },
+    {
+      "text": "Swallow food, swallow air",
+      "visual": "food and little air bubbles going down the food pipe",
+      "seconds": 5
+    },
+    {
+      "text": "Your stomach stretches",
+      "visual": "stomach puffs up with a big air bubble at the top",
+      "seconds": 4
+    },
+    {
+      "text": "Muscle ring relaxes",
+      "visual": "close-up: the muscle ring at the bottom of the food pipe opens",
+      "seconds": 4
+    },
+    {
+      "text": "Air escapes: BURP!",
+      "visual": "bubble rushes up the pipe and out of the mouth",
+      "seconds": 4
+    },
+    {
+      "text": "Gum or eating fast: more air",
+      "visual": "chewing gum and a fork racing, more bubbles",
+      "seconds": 4
+    },
+    {
+      "text": "A normal process",
+      "visual": "stomach with a green check",
+      "seconds": 3
+    },
+    {
+      "text": "Letting extra air out",
+      "visual": "bubbles leaving the stomach, stomach shrinks back",
+      "seconds": 4
+    }
+  ],
+  "title": "What Happens When You Burp?",
+  "description": "Every time you swallow, you also swallow a little air. It builds up in the top of your stomach and stretches it, which makes the muscle ring at the bottom of your food pipe relax for a moment, so the air escapes up and out of your mouth: a burp. Chewing gum or eating too fast means swallowing more air. Burping is a normal process.\n\nSources:\n1. MedlinePlus (U.S. National Library of Medicine), 'Belching'. https://medlineplus.gov/ency/article/003080.htm\n2. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), 'Symptoms & Causes of Gas in the Digestive Tract'. https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes\n3. Gyawali CP, Roman S, Bredenoord AJ, et al. Classification of esophageal motor findings in gastro-esophageal reflux disease: Conclusions from an international consensus group. Neurogastroenterology & Motility, 2017;29(12). doi:10.1111/nmo.13104. https://doi.org/10.1111/nmo.13104\n4. UC San Diego Science Quarterly, 'To Burp or To Fart, That is the Question' (2023). https://sqonline.ucsd.edu/2023/05/to-burp-or-to-fart-that-is-the-question/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#digestion",
+    "#burp"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "MedlinePlus (U.S. National Library of Medicine), 'Belching'",
+      "url": "https://medlineplus.gov/ency/article/003080.htm",
+      "claim": "'Belching is a normal process. The purpose of belching is to release air from the stomach. Every time you swallow, you also swallow air, along with fluid or food. The buildup of air in the upper stomach causes the stomach to stretch. This triggers the muscle at the lower end of the esophagus (the tube that runs from your mouth to the stomach) to relax. Air then escapes up the esophagus and out of your mouth'; 'Avoid chewing gum, eating quickly'"
+    },
+    {
+      "citation": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), 'Symptoms & Causes of Gas in the Digestive Tract'",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes",
+      "claim": "'Belching, or burping, is a release of gas from your stomach through your mouth'; 'You swallow more air when you chew gum or suck on hard candy, drink carbonated, or fizzy, drinks, eat or drink too fast'; 'Having some gas symptoms is normal'"
+    },
+    {
+      "citation": "Gyawali CP, Roman S, Bredenoord AJ, et al. Classification of esophageal motor findings in gastro-esophageal reflux disease: Conclusions from an international consensus group. Neurogastroenterology & Motility, 2017;29(12). doi:10.1111/nmo.13104",
+      "url": "https://doi.org/10.1111/nmo.13104",
+      "claim": "'Physiologic gastro-esophageal reflux is inherent in all humans, resulting from transient lower esophageal sphincter (LES) relaxations that allow venting of gastric air in the form of a belch'"
+    },
+    {
+      "citation": "UC San Diego Science Quarterly, 'To Burp or To Fart, That is the Question' (2023)",
+      "url": "https://sqonline.ucsd.edu/2023/05/to-burp-or-to-fart-that-is-the-question/",
+      "claim": "'We ingest gasses as we swallow and drink our food. This air mostly causes burps'; 'Stretch receptors in the upper stomach cause the lower esophageal sphincters to relax. These stretch receptors... are activated when they sense that the stomach is stretched (say, with gas)'"
+    }
+  ],
+  "verified": true
+}
