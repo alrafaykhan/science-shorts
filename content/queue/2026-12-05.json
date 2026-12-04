@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-05",
+  "series": "nature_if",
+  "topic": "What if lightning struck near you? (you see the flash; the bolt heats the air to up to about 30,000 C, about five times hotter than the Sun's surface; the air expands so fast it makes a shock wave, which is thunder; light travels much faster than sound so you see the flash first; count the seconds and divide by three for the distance in kilometres; if you can hear thunder, head indoors)",
+  "hook": "What if lightning struck near you?",
+  "cover": "WHAT IF LIGHTNING STRUCK?",
+  "script": "What if lightning struck near you? First, you'd see the flash. In that instant, the bolt heats the air around it to up to about 30,000 degrees Celsius, about five times hotter than the surface of the Sun. That super-hot air expands so fast that it makes a shock wave, and that's the thunder. You see the flash before you hear the boom because light travels much faster than sound. Count the seconds between the flash and the thunder, then divide by three. That's roughly how many kilometres away it was. And if you can hear thunder, head indoors.",
+  "scenes": [
+    {
+      "text": "What if lightning struck near you?",
+      "visual": "night sky over a field, a jagged lightning bolt strikes a tree nearby",
+      "seconds": 3
+    },
+    {
+      "text": "The flash",
+      "visual": "the whole screen flashes white, the bolt glows",
+      "seconds": 2
+    },
+    {
+      "text": "Air heated to ~30,000 °C",
+      "visual": "glowing channel of air around the bolt, thermometer to 30,000 °C",
+      "seconds": 5
+    },
+    {
+      "text": "About 5x hotter than the Sun's surface",
+      "visual": "Sun disc vs the lightning channel, a 5x comparison",
+      "seconds": 4
+    },
+    {
+      "text": "Air expands: shock wave",
+      "visual": "rings of a shock wave bursting out from the bolt",
+      "seconds": 4
+    },
+    {
+      "text": "That's the thunder",
+      "visual": "BOOM text with sound rings",
+      "seconds": 2
+    },
+    {
+      "text": "Light travels much faster",
+      "visual": "a light ray racing ahead of a slow sound wave toward an ear",
+      "seconds": 4
+    },
+    {
+      "text": "Count seconds, divide by 3",
+      "visual": "stopwatch counting 1-2-3…6 seconds, 6 ÷ 3 = 2 km",
+      "seconds": 5
+    },
+    {
+      "text": "Hear it? Head indoors",
+      "visual": "a house with lit windows, storm outside",
+      "seconds": 3
+    }
+  ],
+  "title": "What If Lightning Struck Near You?",
+  "description": "When lightning strikes, it heats the air around it to up to about 30,000 °C, about five times hotter than the surface of the Sun. The air expands so fast it makes a shock wave: thunder. Light travels much faster than sound, so count the seconds between flash and thunder and divide by three for a rough distance in kilometres. If you can hear thunder, head indoors.\n\nSources:\n1. Met Office (UK), 'Thunder and lightning'. https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/thunder-and-lightning\n2. Bureau of Meteorology (Australia), 'Explainer: what is thunder?'. https://media.bom.gov.au/social/blog/1750/explainer-what-is-thunder/\n3. U.S. National Weather Service (NOAA), 'Understanding Lightning: Thunder'. https://www.weather.gov/safety/lightning-science-thunder\n4. Bureau of Meteorology (Australia), 'A bolt from the blue: what is lightning?'. https://media.bom.gov.au/social/blog/1478/a-bolt-from-the-blue-what-is-lightning/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#lightning",
+    "#weather",
+    "#nature"
+  ],
+  "music_mood": "mystery",
+  "sources": [
+    {
+      "citation": "Met Office (UK), 'Thunder and lightning'",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/thunder-and-lightning",
+      "claim": "'the narrow channel of air through which it travels reaches temperatures of up to 30,000 °C almost instantly – that's five times hotter than the surface of the Sun. This intense heating causes the air to rapidly expand outward into the cooler air surrounding it, creating a rippling shockwave which we hear as a rumbling thunder clap'; 'Thunder will always be heard after the lightning strike is seen because light travels significantly faster than sound'; 'The length of this interval in seconds can be divided by five to give an approximate distance in miles (or divide by three for kilometres)'"
+    },
+    {
+      "citation": "Bureau of Meteorology (Australia), 'Explainer: what is thunder?'",
+      "url": "https://media.bom.gov.au/social/blog/1750/explainer-what-is-thunder/",
+      "claim": "'The thunder sound is the explosive expansion of air, heated to around 30,000 °C (hotter than the surface of the sun!) directly around the lightning bolt, generating an audible shock wave'; 'the speed of light is much faster than the speed of sound'; sound 'takes about 3 seconds to travel around 1 km. Using this knowledge you can estimate how far away the lightning occurred'"
+    },
+    {
+      "citation": "U.S. National Weather Service (NOAA), 'Understanding Lightning: Thunder'",
+      "url": "https://www.weather.gov/safety/lightning-science-thunder",
+      "claim": "'The lightning discharge heats the air rapidly and causes it to expand. The temperature of the air in the lightning channel may reach as high as 50,000 degrees Fahrenheit, 5 times hotter than the surface of the sun'; 'This rapid expansion and contraction creates the sound wave that we hear as thunder'; 'Since you see lightning immediately and it takes the sound of thunder about 5 seconds to travel a mile, you can calculate the distance'; 'The sound of thunder should serve as a warning to anyone outside that they are within striking distance of the storm and need to get to a safe place immediately!'"
+    },
+    {
+      "citation": "Bureau of Meteorology (Australia), 'A bolt from the blue: what is lightning?'",
+      "url": "https://media.bom.gov.au/social/blog/1478/a-bolt-from-the-blue-what-is-lightning/",
+      "claim": "'If there's lightning about, it's important to follow thunderstorm safety advice. This includes: stay inside and shelter well clear of windows, doors and skylights'"
+    }
+  ],
+  "verified": true
+}
