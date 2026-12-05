@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-06",
+  "series": "space_if",
+  "topic": "What if you visited Uranus? (tipped on its side, tilted about 98 degrees, possibly knocked over by a giant collision long ago; extreme seasons: a year lasts about 84 Earth years and each pole gets about 42 years of sunlight, then about 42 years of darkness; an ice giant made mostly of water, methane and ammonia; methane in its atmosphere helps give it its blue-green color)",
+  "hook": "What if you visited Uranus?",
+  "cover": "WHAT IF YOU VISITED URANUS?",
+  "script": "What if you visited Uranus? You'd notice it's tipped over on its side, tilted about 98 degrees. Scientists think a giant collision may have knocked it over. Because of that tilt, Uranus has extreme seasons. One trip around the Sun takes about 84 Earth years, and each pole gets about 42 years of sunlight, then about 42 years of darkness. Uranus is an ice giant, made mostly of a thick soup of water, methane and ammonia. And methane in its air helps give it that blue-green color. So, would you pick the sunny years or the dark ones?",
+  "scenes": [
+    {
+      "text": "What if you visited Uranus?",
+      "visual": "a blue-green planet Uranus rolls into view, tipped on its side",
+      "seconds": 3
+    },
+    {
+      "text": "Tipped on its side: ~98°",
+      "visual": "Uranus with its axis drawn almost flat, angle marker 98°",
+      "seconds": 4
+    },
+    {
+      "text": "A giant collision?",
+      "visual": "a planet-sized object smashing into young Uranus, which tips over",
+      "seconds": 4
+    },
+    {
+      "text": "Extreme seasons",
+      "visual": "Uranus orbit diagram, one pole facing the Sun",
+      "seconds": 3
+    },
+    {
+      "text": "1 year: about 84 Earth years",
+      "visual": "Uranus slowly circling the Sun, counter to 84 years",
+      "seconds": 4
+    },
+    {
+      "text": "Each pole: ~42 sunny, ~42 dark",
+      "visual": "one pole lit, then dark, with year counters",
+      "seconds": 5
+    },
+    {
+      "text": "Ice giant: water, methane, ammonia",
+      "visual": "cut-away planet showing a thick icy soup around a rocky core",
+      "seconds": 5
+    },
+    {
+      "text": "Its air helps make it blue-green",
+      "visual": "sunlight in, red absorbed, blue-green reflected",
+      "seconds": 3
+    },
+    {
+      "text": "Sunny years or dark ones?",
+      "visual": "half-lit Uranus with a question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "What If You Visited Uranus?",
+  "description": "Uranus is tipped over on its side, tilted about 98 degrees, possibly by a giant collision long ago. That gives it extreme seasons: a year lasts about 84 Earth years, and each pole gets about 42 years of sunlight and then about 42 years of darkness. It's an ice giant made mostly of water, methane and ammonia, and methane in its atmosphere helps give it its blue-green color.\n\nSources:\n1. NASA Science, 'Uranus: Facts'. https://science.nasa.gov/uranus/facts/\n2. Smithsonian National Air and Space Museum, 'Uranus: The Tilted Giant'. https://airandspace.si.edu/explore/stories/uranus\n3. University of Wisconsin–Madison Space Science and Engineering Center, 'Uranus: Science – Seasonal Change on Uranus'. https://www.ssec.wisc.edu/planetary/uranus/science/\n4. Johns Hopkins Applied Physics Laboratory, 'Ice Giant Research and Exploration'. https://www.jhuapl.edu/destinations/missions/ice-giant-research-and-exploration\n5. University of Arizona Lunar and Planetary Laboratory, Arizona Scale Model Solar System, 'Uranus'. https://lpl.arizona.edu/solarsystem/uranus",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#uranus",
+    "#planets"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Science, 'Uranus: Facts'",
+      "url": "https://science.nasa.gov/uranus/facts/",
+      "claim": "'Uranus appears to spin sideways'; 'a tilt of 97.77 degrees. This may be the result of a collision with an Earth-sized object long ago. This unique tilt causes Uranus to have the most extreme seasons in the solar system'; 'Uranus makes a complete orbit around the Sun (a year in Uranian time) in about 84 Earth years'; 'Most (80% or more) of the planet's mass is made up of a hot dense fluid of icy materials – water, methane, and ammonia – above a small rocky core'; 'Uranus gets its blue-green color from methane gas in the atmosphere'"
+    },
+    {
+      "citation": "Smithsonian National Air and Space Museum, 'Uranus: The Tilted Giant'",
+      "url": "https://airandspace.si.edu/explore/stories/uranus",
+      "claim": "'appear to spin on its side'; 'With its axis tilted almost 98°'; 'A collision with a planet-sized object may have caused Uranus to tip over early in its history'; '84.01 Earth years to orbit the Sun'; 'Uranus is an ice giant... made up of a thick soup of water, methane, and ammonia'; 'Its striking blue-green hue is due to the haze that is created by methane and hydrogen sulfide gases in its atmosphere'; 'years-long winters when half of the planet is in continuous darkness'"
+    },
+    {
+      "citation": "University of Wisconsin–Madison Space Science and Engineering Center, 'Uranus: Science – Seasonal Change on Uranus'",
+      "url": "https://www.ssec.wisc.edu/planetary/uranus/science/",
+      "claim": "'Uranus has an 84-year orbital period and a spin-axis tilt of 97 degrees from its orbit normal, so that its poles alternate between 42 years of sunlight and 42 years of darkness, providing the largest fractional seasonal forcing of any planet in our solar system'"
+    },
+    {
+      "citation": "Johns Hopkins Applied Physics Laboratory, 'Ice Giant Research and Exploration'",
+      "url": "https://www.jhuapl.edu/destinations/missions/ice-giant-research-and-exploration",
+      "claim": "'With an axial tilt of 98°, Uranus experiences extreme seasonal contrasts, with each pole spending four decades in sunlight during summer and then four decades in winter darkness'; its year 'is roughly 84 Earth years long'"
+    },
+    {
+      "citation": "University of Arizona Lunar and Planetary Laboratory, Arizona Scale Model Solar System, 'Uranus'",
+      "url": "https://lpl.arizona.edu/solarsystem/uranus",
+      "claim": "'At a tilt (called obliquity) of 98°, Uranus' axis points almost directly at the Sun during the solstices'; 'leading to the most intense seasons in the solar system'"
+    }
+  ],
+  "verified": true
+}
