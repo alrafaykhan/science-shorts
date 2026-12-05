@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-06",
+  "series": "myth_fact",
+  "topic": "Myth: the color red makes bulls angry (cattle see color differently: humans have three kinds of cone cells, cattle two, and they lack the cones for red light; a red cape probably looks dull and grayish to a bull; it's most likely the movement of the cape, not the color, that triggers the charge)",
+  "hook": "Does the color red really make bulls angry?",
+  "cover": "DOES RED MAKE BULLS ANGRY?",
+  "script": "Does the color red really make bulls angry? That's a myth. Cattle don't see color the way we do. Our eyes have three kinds of color-sensing cone cells, but cattle have only two, and they lack the cones that pick up red light. So to a bull, a matador's red cape probably looks dull and grayish, not bright red. What really sets the bull off is most likely the movement of the cape as it's waved around. So it's the motion, not the color, that gets the charge. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "Red makes bulls angry?",
+      "visual": "a bull snorting at a waving red cape",
+      "seconds": 3
+    },
+    {
+      "text": "MYTH: that's a myth",
+      "visual": "MYTH pill, red cape with a strike-through; cattle see color differently",
+      "seconds": 5
+    },
+    {
+      "text": "Our eyes: 3 cone types; theirs: 2",
+      "visual": "three cone icons vs two cone icons",
+      "seconds": 4
+    },
+    {
+      "text": "No red cones",
+      "visual": "the red cone icon crossed out",
+      "seconds": 3
+    },
+    {
+      "text": "To a bull: dull, grayish cape",
+      "visual": "the cape fades from red to grayish",
+      "seconds": 4
+    },
+    {
+      "text": "What sets the bull off?",
+      "visual": "the bull stares at a still cape, puzzled",
+      "seconds": 3
+    },
+    {
+      "text": "FACT: it's the movement",
+      "visual": "the cape swishes; motion lines; the bull charges",
+      "seconds": 5
+    },
+    {
+      "text": "Motion, not color",
+      "visual": "a still red cape vs a waving cape",
+      "seconds": 3
+    },
+    {
+      "text": "Did you believe it?",
+      "visual": "question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "Does Red Really Make Bulls Angry?",
+  "description": "Myth: the color red makes bulls angry. Fact: cattle are dichromats, with two kinds of cone cells instead of our three, and they lack the cones for red light, so a matador's red cape probably looks dull and grayish to them. What sets a bull off is most likely the movement of the cape.\n\nSources:\n1. Ohio State University Extension, 'Beef Cattle Handling: Physiology and Behavior' (Ohioline fact sheet ANR-1029). https://ohioline.osu.edu/factsheet/1029\n2. Christopher S. Baird, West Texas A&M University, 'What is it about red that makes bulls so angry?' (2012). https://www.wtamu.edu/~cbaird/sq/2012/12/12/what-is-it-about-red-that-makes-bulls-so-angry/\n3. Penn State Extension, 'Decoding Dairy Cattle Behavior for Safe Handling'. https://extension.psu.edu/decoding-dairy-cattle-behavior-for-safe-handling\n4. Jacobs GH, Deegan JF, Neitz J. Photopigment basis for dichromatic color vision in cows, goats, and sheep. Visual Neuroscience, 1998;15(3):581-584. doi:10.1017/S0952523898153154. https://doi.org/10.1017/S0952523898153154",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#animals",
+    "#mythbusting",
+    "#vision"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Ohio State University Extension, 'Beef Cattle Handling: Physiology and Behavior' (Ohioline fact sheet ANR-1029)",
+      "url": "https://ohioline.osu.edu/factsheet/1029",
+      "claim": "'Cattle have dichromatic vision. This is because they only have two types of cone cells in their eyes, where humans have three (trichromatic)'; 'they lack the cones necessary to see long wavelength colors (red)'; 'Red objects may appear brown or gray to cattle. So, cattle do not attack a matador's red cape because it is red—they are targeting the movement of the cape'"
+    },
+    {
+      "citation": "Christopher S. Baird, West Texas A&M University, 'What is it about red that makes bulls so angry?' (2012)",
+      "url": "https://www.wtamu.edu/~cbaird/sq/2012/12/12/what-is-it-about-red-that-makes-bulls-so-angry/",
+      "claim": "'The color red does not make bulls angry'; 'bulls, are dichromats. This means that they only have two different kinds of cones, as opposed to the three in humans. Bulls lack the red cones'; 'To them, a red cape looks yellowish-gray. It is perhaps the threatening, waving motion of the matador's red cape that enrages a bull, and not the color'"
+    },
+    {
+      "citation": "Penn State Extension, 'Decoding Dairy Cattle Behavior for Safe Handling'",
+      "url": "https://extension.psu.edu/decoding-dairy-cattle-behavior-for-safe-handling",
+      "claim": "'Cattle are dichromats... whereas humans are trichromats'; 'While cattle can see colors, they see them with less intensity compared to humans... cattle may be more sensitive to sudden movements'"
+    },
+    {
+      "citation": "Jacobs GH, Deegan JF, Neitz J. Photopigment basis for dichromatic color vision in cows, goats, and sheep. Visual Neuroscience, 1998;15(3):581-584. doi:10.1017/S0952523898153154",
+      "url": "https://doi.org/10.1017/S0952523898153154",
+      "claim": "cattle have two cone photopigments (dichromatic colour vision), cited by Ohio State as the basis for lacking long-wavelength (red) cones"
+    }
+  ],
+  "verified": true
+}
