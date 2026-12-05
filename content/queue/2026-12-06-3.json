@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-06",
+  "series": "body_if",
+  "topic": "What happens when you hear a sound? (sound waves travel down the ear canal and make the eardrum vibrate; three tiny bones in the middle ear, the smallest in the body, amplify the vibrations; they reach the cochlea, a snail-shaped, fluid-filled tube; the fluid ripples and hair cells ride the wave and bend; bending makes an electrical signal; the auditory nerve carries it to the brain, which turns it into a sound you recognize)",
+  "hook": "What happens when you hear a sound?",
+  "cover": "HOW DO YOU HEAR?",
+  "script": "What happens when you hear a sound? First, sound waves travel down your ear canal and hit your eardrum, making it vibrate. Those vibrations pass to three tiny bones in your middle ear, the smallest bones in your body, and they amplify the vibrations. Next, the vibrations reach your cochlea, a snail-shaped tube filled with fluid. The fluid ripples, and tiny hair cells ride the wave and bend. That bending turns the vibration into an electrical signal. Your auditory nerve carries it to your brain, which turns it into the sound you recognize.",
+  "scenes": [
+    {
+      "text": "How do you hear?",
+      "visual": "the hero hears a bell ring and turns his head",
+      "seconds": 3
+    },
+    {
+      "text": "Ear canal → eardrum vibrates",
+      "visual": "sound waves travel down the ear canal and wobble the eardrum",
+      "seconds": 4
+    },
+    {
+      "text": "3 tiny bones: smallest in your body",
+      "visual": "three tiny bones pass the vibration along",
+      "seconds": 4
+    },
+    {
+      "text": "They amplify it",
+      "visual": "vibration wave gets bigger past the bones",
+      "seconds": 3
+    },
+    {
+      "text": "Cochlea: snail-shaped, full of fluid",
+      "visual": "a snail-shaped cochlea filled with blue fluid",
+      "seconds": 4
+    },
+    {
+      "text": "Hair cells ride the wave",
+      "visual": "tiny hair cells sway and bend on a fluid wave",
+      "seconds": 4
+    },
+    {
+      "text": "Turns vibration into a signal",
+      "visual": "a hair cell bends and sparks a yellow electric signal",
+      "seconds": 3
+    },
+    {
+      "text": "Nerve → brain → sound",
+      "visual": "a signal runs along the auditory nerve to the brain",
+      "seconds": 5
+    }
+  ],
+  "title": "What Happens When You Hear a Sound?",
+  "description": "When you hear a sound, sound waves travel down your ear canal and make your eardrum vibrate. Three tiny bones in your middle ear, the smallest in your body, amplify the vibrations and pass them to the cochlea, a snail-shaped tube filled with fluid. The fluid ripples, hair cells ride the wave and bend, turning the vibration into an electrical signal that your auditory nerve carries to your brain.\n\nSources:\n1. National Institute on Deafness and Other Communication Disorders (NIDCD/NIH), 'How Do We Hear?'. https://www.nidcd.nih.gov/health/how-do-we-hear\n2. Cleveland Clinic, 'Ear: Anatomy, Facts & Function'. https://my.clevelandclinic.org/health/body/24048-ear\n3. Cleveland Clinic, 'Inner Ear: Anatomy, Function & Related Disorders'. https://my.clevelandclinic.org/health/body/24340-inner-ear\n4. University of Washington, Eric H. Chudler, Neuroscience for Kids, 'The Ear'. https://faculty.washington.edu/chudler/bigear.html",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#hearing",
+    "#ears"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "National Institute on Deafness and Other Communication Disorders (NIDCD/NIH), 'How Do We Hear?'",
+      "url": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+      "claim": "'Sound waves enter the outer ear and travel through a narrow passageway called the ear canal, which leads to the eardrum. The eardrum vibrates from the incoming sound waves and sends these vibrations to three tiny bones in the middle ear'; 'The bones in the middle ear amplify, or increase, the sound vibrations and send them to the cochlea, a snail-shaped structure filled with fluid'; 'Once the vibrations cause the fluid inside the cochlea to ripple... Hair cells... ride the wave'; stereocilia 'bend... creating an electrical signal. The auditory nerve carries this electrical signal to the brain, which turns it into a sound that we recognize and understand'"
+    },
+    {
+      "citation": "Cleveland Clinic, 'Ear: Anatomy, Facts & Function'",
+      "url": "https://my.clevelandclinic.org/health/body/24048-ear",
+      "claim": "'When sound waves enter your ear canal, your tympanic membrane (eardrum) vibrates. This vibration passes on to three tiny bones (ossicles) in your middle ear. The ossicles amplify and transmit these sound waves to your inner ear... tiny hair cells called stereocilia transform the vibrations into electrical energy and send it along nerve fibers to your brain'"
+    },
+    {
+      "citation": "Cleveland Clinic, 'Inner Ear: Anatomy, Function & Related Disorders'",
+      "url": "https://my.clevelandclinic.org/health/body/24340-inner-ear",
+      "claim": "the middle ear 'includes the three smallest bones in your body'; stereocilia 'react to cochlea fluid movement'; 'Your hearing (auditory) nerve delivers the energy to your brain as sound'"
+    },
+    {
+      "citation": "University of Washington, Eric H. Chudler, Neuroscience for Kids, 'The Ear'",
+      "url": "https://faculty.washington.edu/chudler/bigear.html",
+      "claim": "'Sound waves cause the tympanic membrane (eardrum) to vibrate'; 'The three bones in the ear (malleus, incus, stapes) pass these vibrations on to the cochlea. The cochlea is a snail-shaped, fluid-filled structure'; 'When the hair cells are excited by vibration, a nerve impulse is generated in the auditory nerve. These impulses are then sent to the brain'; 'the stapes is the smallest bone in the human body'"
+    }
+  ],
+  "verified": true
+}
