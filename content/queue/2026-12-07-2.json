@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-07",
+  "series": "myth_fact",
+  "topic": "Myth: diamonds are made from squeezed coal (diamonds form deep in Earth's mantle, more than 150 km down, where pressure squeezes carbon into its densest form; coal forms from ancient plants buried in the crust and isn't found that deep; diamonds reach the surface in rare, violent kimberlite eruptions; a diamond is a rare sample from deep inside the planet)",
+  "hook": "Are diamonds made from squeezed coal?",
+  "cover": "DIAMONDS FROM COAL?",
+  "script": "Are diamonds made from squeezed coal? That's a myth. Diamonds form deep in Earth's mantle, more than 150 kilometres down, where the pressure is high enough to squeeze carbon into its densest form. Coal is different. It forms from ancient plants buried in Earth's crust, and it isn't found that deep. So how do diamonds reach us? They ride up in rare, violent volcanic eruptions of a magma called kimberlite. So a diamond isn't old coal. It's a rare sample from deep inside our planet. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "MYTH: diamonds from coal?",
+      "visual": "a lump of coal next to a sparkling diamond; MYTH pill, then struck through",
+      "seconds": 5
+    },
+    {
+      "text": "FACT: they form 150+ km down",
+      "visual": "cut-away Earth: crust, mantle, a diamond deep below 150 km",
+      "seconds": 5
+    },
+    {
+      "text": "Pressure: carbon's densest form",
+      "visual": "pressure arrows squeeze carbon into a diamond",
+      "seconds": 4
+    },
+    {
+      "text": "Coal: ancient plants, in the crust",
+      "visual": "ferns buried in layers of rock near the surface; NOT THAT DEEP",
+      "seconds": 7
+    },
+    {
+      "text": "How do they reach us?",
+      "visual": "a narrow volcanic pipe blasts diamonds up to the surface",
+      "seconds": 6
+    },
+    {
+      "text": "A sample from deep inside",
+      "visual": "a diamond glowing with Earth behind it",
+      "seconds": 3
+    },
+    {
+      "text": "Did you believe it?",
+      "visual": "question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "Are Diamonds Really Made From Coal?",
+  "description": "Myth: diamonds are squeezed coal. Fact: diamonds form deep in Earth's mantle, more than 150 km down, where pressure squeezes carbon into its densest form. Coal forms from ancient plants buried in Earth's crust and isn't found that deep. Diamonds reach the surface in rare, violent kimberlite eruptions, making them rare samples from deep inside our planet.\n\nSources:\n1. Smit KV, Shirey SB. 'Diamonds from the Deep: How Do Diamonds Form in the Deep Earth?' Gems & Gemology, Winter 2018 (Gemological Institute of America). https://www.gia.edu/gems-gemology/winter-2018-how-do-diamonds-form-in-the-deep-earth\n2. Penn State University, EARTH 105 courseware, 'Introduction to diamonds'. https://courseware.e-education.psu.edu/courses/earth105new/content/lesson11/07.html\n3. Penn State News, 'Messengers from the Mantle' (2004). https://news.psu.edu/story/141388/2004/12/01/research/messengers-mantle\n4. Oregon State University, Volcano World, 'Diamonds'. https://volcano.oregonstate.edu/diamonds\n5. U.S. Energy Information Administration, 'Coal explained'. https://www.eia.gov/energyexplained/coal/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#geology",
+    "#mythbusting",
+    "#diamonds"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Smit KV, Shirey SB. 'Diamonds from the Deep: How Do Diamonds Form in the Deep Earth?' Gems & Gemology, Winter 2018 (Gemological Institute of America)",
+      "url": "https://www.gia.edu/gems-gemology/winter-2018-how-do-diamonds-form-in-the-deep-earth",
+      "claim": "'While Hollywood's depiction of Superman squeezing coal captured the public's imagination, in reality this does not work. Coal is a crustal compound and is not found at mantle pressures'; 'Natural diamonds typically form 150–200 km below the surface of the earth'; diamonds 'are carried up to the surface of the earth by rare volcanic eruptions known as kimberlites'; 'diamonds are some of the only direct samples we have of the earth's mantle'"
+    },
+    {
+      "citation": "Penn State University, EARTH 105 courseware, 'Introduction to diamonds'",
+      "url": "https://courseware.e-education.psu.edu/courses/earth105new/content/lesson11/07.html",
+      "claim": "'they crystallize at very high pressures. In nature this means that diamonds are created by geologic processes at great depth within Earth, generally more than 150 kilometers down, in a region beneath the crust known as the mantle'; kimberlite magma 'Carrying diamonds and other samples from Earth's mantle... rises and erupts in small but violent volcanoes'"
+    },
+    {
+      "citation": "Penn State News, 'Messengers from the Mantle' (2004)",
+      "url": "https://news.psu.edu/story/141388/2004/12/01/research/messengers-mantle",
+      "claim": "'Diamonds form at depths of over 150 kilometers, down where pressures are high enough to compress carbon into its densest form. Kimberlite magma carried these rare crystals up to the surface'; kimberlite inclusions 'represent a veritable window into the mantle'"
+    },
+    {
+      "citation": "Oregon State University, Volcano World, 'Diamonds'",
+      "url": "https://volcano.oregonstate.edu/diamonds",
+      "claim": "'Diamonds are brought to the surface from the mantle in a rare type of magma called kimberlite'; kimberlite magmas are rich in carbon dioxide and water 'which brings the magma quickly and violently to the surface'"
+    },
+    {
+      "citation": "U.S. Energy Information Administration, 'Coal explained'",
+      "url": "https://www.eia.gov/energyexplained/coal/",
+      "claim": "'Coal contains the energy stored by plants that lived hundreds of millions of years ago in swampy forests. Layers of dirt and rock covered the plants over millions of years. The resulting pressure and heat turned the plants into the substance we call coal'"
+    }
+  ],
+  "verified": true
+}
