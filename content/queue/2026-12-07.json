@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-07",
+  "series": "body_if",
+  "topic": "What happens when you smell something? (things that smell give off tiny molecules; breathing in carries them up the nose to a small patch of special cells high inside it; the cells detect the molecules and send signals to the brain, which identifies the smell; a second route: chewing releases aromas that travel from the back of the throat to the nose; that's why food can taste bland when a cold blocks your nose)",
+  "hook": "What happens when you smell something?",
+  "cover": "HOW DO YOU SMELL THINGS?",
+  "script": "What happens when you smell something? Anything with a smell gives off tiny molecules into the air. When you breathe in, those molecules travel up your nose to a small patch of special cells high inside it. These cells detect the molecules and send signals to your brain, which works out what the smell is. But there's a second route. When you chew, aromas from your food travel up from the back of your throat to your nose. That's why food can taste bland when your nose is blocked by a cold.",
+  "scenes": [
+    {
+      "text": "How do you smell things?",
+      "visual": "the hero sniffs a steaming cup of coffee",
+      "seconds": 3
+    },
+    {
+      "text": "Tiny molecules in the air",
+      "visual": "tiny dots drift off the coffee into the air",
+      "seconds": 4
+    },
+    {
+      "text": "Breathe in: up your nose",
+      "visual": "side-view head; dots float up the nostril",
+      "seconds": 4
+    },
+    {
+      "text": "Special cells high inside",
+      "visual": "a small glowing patch of cells high in the nose",
+      "seconds": 3
+    },
+    {
+      "text": "Signals to your brain",
+      "visual": "signals zip from the patch to the brain; brain names the smell",
+      "seconds": 4
+    },
+    {
+      "text": "Route 2: from your mouth",
+      "visual": "molecules rise from the mouth up the back of the throat to the nose",
+      "seconds": 5
+    },
+    {
+      "text": "Tastes bland when blocked",
+      "visual": "nose blocked, food tastes plain grey",
+      "seconds": 4
+    }
+  ],
+  "title": "What Happens When You Smell Something?",
+  "description": "Anything with a smell gives off tiny molecules. When you breathe in, they travel up your nose to a small patch of special cells high inside it, which detect them and send signals to your brain to identify the smell. Chewing sends aromas up from the back of your throat to your nose too, which is why food can taste bland when a cold blocks your nose.\n\nSources:\n1. National Institute on Deafness and Other Communication Disorders (NIDCD/NIH), 'Smell Disorders'. https://www.nidcd.nih.gov/health/smell-disorders\n2. Cleveland Clinic, 'Olfactory Nerve: Overview, Function & Anatomy'. https://my.clevelandclinic.org/health/body/23081-olfactory-nerve\n3. MedlinePlus (U.S. National Library of Medicine), 'Smell - impaired'. https://medlineplus.gov/ency/article/003052.htm",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#smell",
+    "#senses"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "National Institute on Deafness and Other Communication Disorders (NIDCD/NIH), 'Smell Disorders'",
+      "url": "https://www.nidcd.nih.gov/health/smell-disorders",
+      "claim": "'olfactory sensory neurons, which are found in a small patch of tissue high inside the nose. These cells connect directly to the brain'; 'Microscopic molecules released by substances around us... stimulate these receptors. Once the neurons detect the molecules, they send messages to your brain, which identifies the smell'; 'Smells reach the olfactory sensory neurons through two pathways. The first pathway is through your nostrils. The second pathway is through a channel that connects the roof of the throat to the nose. Chewing food releases aromas that access the olfactory sensory neurons through the second channel. If the channel is blocked, such as when your nose is stuffed up by a cold or flu... you lose much of your ability to enjoy a food's flavor'; 'Without smell, foods tend to taste bland'"
+    },
+    {
+      "citation": "Cleveland Clinic, 'Olfactory Nerve: Overview, Function & Anatomy'",
+      "url": "https://my.clevelandclinic.org/health/body/23081-olfactory-nerve",
+      "claim": "'Substances that smell give off tiny molecules. Inhaling moves these molecules into your nose. There, special cells (olfactory receptors) detect these molecules. The receptors relay this information to your brain through your olfactory nerve and allow you to perceive smell'; 'Chewing food or taking a sip of a drink also releases molecules that help you smell. These molecules travel up your throat to the olfactory receptors in the back of your nose'"
+    },
+    {
+      "citation": "MedlinePlus (U.S. National Library of Medicine), 'Smell - impaired'",
+      "url": "https://medlineplus.gov/ency/article/003052.htm",
+      "claim": "'People who lose their sense of smell also complain that they lose their sense of taste... They may not be able to tell between other flavors'; 'Temporary loss of the sense of smell is common with colds'; smell receptors 'located high in the nose'"
+    }
+  ],
+  "verified": true
+}
