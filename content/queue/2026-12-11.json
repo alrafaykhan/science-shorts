@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-11",
+  "series": "nature_if",
+  "topic": "What if you stood next to an iceberg? (only the tip shows: about 90% is below the water; icebergs are chunks that broke off glaciers or ice shelves, so they're fresh water even in the salty ocean; they float because ice is less dense than water; with most of it underwater an iceberg drifts with ocean currents, not the wind; after the Titanic sank in 1912, countries formed the International Ice Patrol to warn ships)",
+  "hook": "What if you stood next to an iceberg?",
+  "cover": "WHAT IF YOU SAW AN ICEBERG?",
+  "script": "What if you stood next to an iceberg? The giant block of ice you see is only the tip. About 90 percent of an iceberg is hidden below the water. Icebergs are chunks of ice that broke off glaciers or ice shelves, so they're made of fresh water, even in the salty ocean. They float because ice is less dense than water. And since most of an iceberg is underwater, it drifts with ocean currents, not the wind. After the Titanic sank in 1912, countries set up the International Ice Patrol to warn ships.",
+  "scenes": [
+    {
+      "text": "What if you stood by an iceberg?",
+      "visual": "a small boat beside a white iceberg on a calm sea",
+      "seconds": 3
+    },
+    {
+      "text": "Only the tip",
+      "visual": "the visible top of the iceberg glows",
+      "seconds": 3
+    },
+    {
+      "text": "About 90% hidden underwater",
+      "visual": "the camera dips below the waterline revealing the huge hidden part, 90% bar",
+      "seconds": 5
+    },
+    {
+      "text": "Broke off glaciers",
+      "visual": "a glacier front calves a chunk into the sea",
+      "seconds": 4
+    },
+    {
+      "text": "Fresh water in a salty sea",
+      "visual": "iceberg labelled fresh water, sea labelled salty",
+      "seconds": 4
+    },
+    {
+      "text": "Ice is less dense",
+      "visual": "density comparison: ice floats, 0.9 vs 1",
+      "seconds": 3
+    },
+    {
+      "text": "Drifts with currents",
+      "visual": "current arrows push the iceberg while wind arrows blow the other way",
+      "seconds": 5
+    },
+    {
+      "text": "1912: the Titanic",
+      "visual": "a ship silhouette and an iceberg, year 1912",
+      "seconds": 4
+    },
+    {
+      "text": "Ice Patrol warns ships",
+      "visual": "a plane and radar scanning icebergs, warning sign",
+      "seconds": 4
+    }
+  ],
+  "title": "What If You Stood Next to an Iceberg?",
+  "description": "Only the tip of an iceberg shows: about 90% is hidden below the water. Icebergs are chunks that broke off glaciers or ice shelves, so they're fresh water even in the salty ocean, and they float because ice is less dense than water. With most of it underwater, an iceberg drifts with ocean currents, not the wind. After the Titanic sank in 1912, countries formed the International Ice Patrol to warn ships.\n\nSources:\n1. NOAA National Ocean Service, 'What is an iceberg?'. https://oceanservice.noaa.gov/facts/iceberg.html\n2. National Snow and Ice Data Center (University of Colorado Boulder), 'Glacier Quick Facts'. https://nsidc.org/learn/parts-cryosphere/glaciers/glacier-quick-facts\n3. Woods Hole Oceanographic Institution, Ocean Learning Hub, 'The many forms and shapes of ice'. https://www.whoi.edu/ocean-learning-hub/ocean-topics/how-the-ocean-works/frozen-ocean/glaciers-ice-sheets/the-many-forms-and-shapes-of-ice/\n4. Ohio State University, Beyond Penguins and Polar Bears, 'All About Icebergs'. https://beyondpenguins.ehe.osu.edu/issue/icebergs-and-glaciers/all-about-icebergs\n5. Washington State University, Ask Dr. Universe, 'What creates icebergs?' (2026). https://askdruniverse.wsu.edu/2026/02/26/what-creates-icebergs/\n6. U.S. Geological Survey, Water Science School, 'Water Density'. https://www.usgs.gov/water-science-school/science/water-density",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#ocean",
+    "#iceberg",
+    "#nature"
+  ],
+  "music_mood": "nature",
+  "sources": [
+    {
+      "citation": "NOAA National Ocean Service, 'What is an iceberg?'",
+      "url": "https://oceanservice.noaa.gov/facts/iceberg.html",
+      "claim": "'An iceberg is ice that broke off from glaciers or shelf ice and is floating in open water'"
+    },
+    {
+      "citation": "National Snow and Ice Data Center (University of Colorado Boulder), 'Glacier Quick Facts'",
+      "url": "https://nsidc.org/learn/parts-cryosphere/glaciers/glacier-quick-facts",
+      "claim": "'Icebergs form when chunks of ice calve, or break off, from glaciers, ice shelves, or a larger iceberg. Icebergs travel with ocean currents'; 'After the Titanic sank near Newfoundland in 1912, the United States and twelve other countries formed the International Ice Patrol to warn ships of icebergs in the North Atlantic'"
+    },
+    {
+      "citation": "Woods Hole Oceanographic Institution, Ocean Learning Hub, 'The many forms and shapes of ice'",
+      "url": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/how-the-ocean-works/frozen-ocean/glaciers-ice-sheets/the-many-forms-and-shapes-of-ice/",
+      "claim": "'Icebergs are chunks of floating ice that have calved (broken off) from a glacier'; glacier ice is 'composed entirely of fresh water'; 'Since 90% of an iceberg is below the surface of the water, they travel with ocean currents and not the winds'"
+    },
+    {
+      "citation": "Ohio State University, Beyond Penguins and Polar Bears, 'All About Icebergs'",
+      "url": "https://beyondpenguins.ehe.osu.edu/issue/icebergs-and-glaciers/all-about-icebergs",
+      "claim": "'Icebergs float in salt water because they are formed by calving, or splitting, glaciers and are thus made of fresh water'; 'approximately 90 percent of an iceberg is found under water'; 'because ice's density is lower than that of water, ice floats'; 'The well-known story of the RMS Titanic, which illustrates the hazards of icebergs, led to the formation of the International Ice Patrol'"
+    },
+    {
+      "citation": "Washington State University, Ask Dr. Universe, 'What creates icebergs?' (2026)",
+      "url": "https://askdruniverse.wsu.edu/2026/02/26/what-creates-icebergs/",
+      "claim": "'About 90% of an iceberg is below the water'; 'icebergs... they're always fresh water—even when they're floating in the salty ocean'; 'The solid iceberg is less dense than the liquid salt water—so it stays on top'"
+    },
+    {
+      "citation": "U.S. Geological Survey, Water Science School, 'Water Density'",
+      "url": "https://www.usgs.gov/water-science-school/science/water-density",
+      "claim": "'Ice is less dense than liquid water which is why your ice cubes float in your glass'"
+    }
+  ],
+  "verified": true
+}
