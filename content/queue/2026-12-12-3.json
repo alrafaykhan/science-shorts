@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-12",
+  "series": "body_if",
+  "topic": "What happens to your body when you dream? (you cycle several times a night between non-REM sleep, which includes deep sleep, and REM sleep; most dreams happen in REM; eyes move quickly behind closed eyelids; brain activity looks like waking; arm and leg muscles become temporarily paralyzed so you don't act out dreams; REM periods get longer later in the night)",
+  "hook": "What happens to your body when you dream?",
+  "cover": "WHAT HAPPENS WHEN YOU DREAM?",
+  "script": "What happens to your body when you dream? Every night, you cycle several times between two kinds of sleep: non-REM, which includes deep sleep, and REM. Most dreams happen in REM sleep. REM stands for rapid eye movement, because your eyes move quickly from side to side behind your closed eyelids. Inside your head, your brain activity looks a lot like it does when you're awake. But your arm and leg muscles become temporarily paralyzed, so you don't act out your dreams. And REM periods get longer later in the night. What did you dream about last night?",
+  "scenes": [
+    {
+      "text": "What happens to your body when you dream?",
+      "visual": "a person asleep in bed at night with a dream bubble",
+      "seconds": 4
+    },
+    {
+      "text": "Two kinds of sleep",
+      "visual": "a night timeline with blocks labelled NON-REM and REM repeating",
+      "seconds": 5
+    },
+    {
+      "text": "Non-REM: includes deep",
+      "visual": "the sleeper's blocks dip to the deepest level",
+      "seconds": 3
+    },
+    {
+      "text": "Most dreams happen in REM",
+      "visual": "a dream bubble pops up during a REM block",
+      "seconds": 3
+    },
+    {
+      "text": "Rapid eye movement",
+      "visual": "closed eyelids with eyes darting left and right underneath",
+      "seconds": 5
+    },
+    {
+      "text": "Brain active, like awake",
+      "visual": "a brain glowing with activity, an AWAKE vs REM comparison",
+      "seconds": 4
+    },
+    {
+      "text": "Arm and leg muscles: paralyzed",
+      "visual": "the sleeper's arms and legs lock still while a dream of running plays",
+      "seconds": 5
+    },
+    {
+      "text": "Longer REM later in the night",
+      "visual": "REM blocks on the timeline get longer toward morning",
+      "seconds": 4
+    },
+    {
+      "text": "What did you dream about?",
+      "visual": "a sunrise window and a fading dream bubble with a question mark",
+      "seconds": 3
+    }
+  ],
+  "title": "What Happens to Your Body When You Dream?",
+  "description": "Every night you cycle several times between non-REM sleep, which includes deep sleep, and REM sleep, when most dreams happen. In REM (rapid eye movement) sleep your eyes move quickly behind closed eyelids and your brain activity looks a lot like it does when you're awake, while your arm and leg muscles become temporarily paralyzed so you don't act out your dreams. REM periods get longer later in the night.\n\nSources:\n1. National Heart, Lung, and Blood Institute (NIH), 'Sleep Phases and Stages'. https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep\n2. National Institute of Neurological Disorders and Stroke (NIH), 'Brain Basics: Understanding Sleep'. https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep\n3. Cleveland Clinic, 'Sleep: What It Is, Why It's Important, Stages, REM & NREM'. https://my.clevelandclinic.org/health/body/12148-sleep-basics",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#sleep",
+    "#dreams",
+    "#humanbody"
+  ],
+  "music_mood": "calm",
+  "sources": [
+    {
+      "citation": "National Heart, Lung, and Blood Institute (NIH), 'Sleep Phases and Stages'",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+      "claim": "'When you sleep, you cycle through two phases of sleep: rapid eye movement (REM) and non-REM sleep'; 'This stage is called deep sleep or slow-wave sleep'; 'During REM sleep, your eyes twitch and your brain is active. Brain activity measured during REM sleep is similar to your brain's activity during waking hours. Dreaming usually happens during REM sleep. Your muscles normally become limp to prevent you from acting out your dreams'; 'You usually have more REM sleep later in the night'"
+    },
+    {
+      "citation": "National Institute of Neurological Disorders and Stroke (NIH), 'Brain Basics: Understanding Sleep'",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "claim": "'There are two basic types of sleep: rapid eye movement (REM) sleep and non-REM sleep'; 'You cycle through non-REM and REM sleep several times during a typical night, with increasingly longer, deeper REM periods occurring later in the sleep session'; 'Stage 3 non-REM sleep is the period of deep sleep'; 'Your eyes move rapidly from side to side behind closed eyelids'; 'Most of your dreaming occurs during REM sleep, although some can also occur in non-REM sleep'; 'Your arm and leg muscles become temporarily paralyzed, which prevents you from acting out your dreams'"
+    },
+    {
+      "citation": "Cleveland Clinic, 'Sleep: What It Is, Why It's Important, Stages, REM & NREM'",
+      "url": "https://my.clevelandclinic.org/health/body/12148-sleep-basics",
+      "claim": "'The stages fall broadly into two categories: rapid eye movement (REM) sleep and non-REM (NREM) sleep'; 'The deepest stage of NREM sleep is stage 3'; 'the cycle starts over'; 'Rapid eye movement (REM) sleep is the stage of sleep where most dreams happen. Its name comes from how your eyes move behind your eyelids while you're dreaming. During REM sleep, your brain activity looks very similar to brain activity while you're awake'"
+    }
+  ],
+  "verified": true
+}
