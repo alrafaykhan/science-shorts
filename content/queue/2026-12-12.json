@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-12",
+  "series": "space_if",
+  "topic": "What if you visited Neptune? (most distant planet from the Sun; no solid surface; windiest planet, winds over 1,200 mph; methane helps make it blue; day about 16 hours, year about 165 Earth years; first planet found by mathematical prediction, spotted in 1846)",
+  "hook": "What if you visited Neptune?",
+  "cover": "WHAT IF YOU VISITED NEPTUNE?",
+  "script": "What if you visited Neptune? It's the most distant planet from the Sun, and there's no solid ground to stand on. It's also the windiest planet: winds can reach more than 1,200 miles per hour. Methane in its atmosphere helps give it that blue color. A day there lasts about 16 hours, but one trip around the Sun takes about 165 Earth years. And Neptune was the first planet found using math: predictions showed where it should be, and it was spotted in 1846. Would you wait 165 years for your next birthday?",
+  "scenes": [
+    {
+      "text": "What if you visited Neptune?",
+      "visual": "a deep blue planet Neptune drifts into view far from a tiny Sun",
+      "seconds": 4
+    },
+    {
+      "text": "Most distant planet from the Sun",
+      "visual": "the Sun on the left, planets in a row, Neptune last and farthest away",
+      "seconds": 4
+    },
+    {
+      "text": "No solid ground",
+      "visual": "a little astronaut sinks through clouds with nothing to stand on",
+      "seconds": 4
+    },
+    {
+      "text": "Windiest planet",
+      "visual": "fast cloud streaks race around Neptune",
+      "seconds": 3
+    },
+    {
+      "text": "More than 1,200 miles per hour",
+      "visual": "a speedometer swings past 1,200 mph",
+      "seconds": 4
+    },
+    {
+      "text": "Methane helps make it blue",
+      "visual": "sunlight enters the atmosphere; blue light reflects back out",
+      "seconds": 4
+    },
+    {
+      "text": "1 day: about 16 hours",
+      "visual": "Neptune spins once with a clock showing 16 hours",
+      "seconds": 4
+    },
+    {
+      "text": "1 trip around: about 165 Earth years",
+      "visual": "Neptune slowly circles the Sun with a year counter to 165",
+      "seconds": 5
+    },
+    {
+      "text": "Found by math in 1846",
+      "visual": "a page of calculations with an arrow pointing to Neptune's spot in the sky, 1846",
+      "seconds": 5
+    }
+  ],
+  "title": "What If You Visited Neptune?",
+  "description": "Neptune is the most distant planet from the Sun and has no solid surface. It's the windiest planet, with winds of more than 1,200 miles per hour, and methane in its atmosphere helps give it its blue color. A day lasts about 16 hours, a year about 165 Earth years, and in 1846 it became the first planet found through mathematical predictions.\n\nSources:\n1. NASA Science, 'Neptune: Facts'. https://science.nasa.gov/neptune/neptune-facts/\n2. National Geographic, 'Neptune, explained'. https://www.nationalgeographic.com/science/article/neptune\n3. Royal Museums Greenwich, 'Neptune Fact File'. https://www.rmg.co.uk/sites/default/files/Neptune%20Fact%20File.pdf\n4. Caltech IPAC Cool Cosmos, 'Which planet has the strongest winds?'. https://coolcosmos.ipac.caltech.edu/ask/202-Which-planet-has-the-strongest-winds-",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#neptune",
+    "#planets"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Science, 'Neptune: Facts'",
+      "url": "https://science.nasa.gov/neptune/neptune-facts/",
+      "claim": "'Neptune is the eighth and most distant planet in our solar system'; 'Neptune does not have a solid surface'; 'Neptune is our solar system's windiest world'; 'These winds whip clouds of frozen methane across the planet at speeds of more than 1,200 miles per hour (2,000 kilometers per hour)'; 'the methane absorbs other colors but reflects blue, giving these ice giants their similar hue'; 'One day on Neptune takes about 16 hours'; 'a complete orbit around the Sun ... in about 165 Earth years'; 'the first planet located through mathematical predictions'; 'found Neptune on his first night of searching in 1846'"
+    },
+    {
+      "citation": "National Geographic, 'Neptune, explained'",
+      "url": "https://www.nationalgeographic.com/science/article/neptune",
+      "claim": "'Neptune is the most distant of the solar system's eight planets'; 'Neptune is the windiest planet in our solar system, whipping up momentous gusts that can reach more than 1,200 miles an hour'; 'Methane in the atmosphere reflects blue light'; 'requiring 165 Earth years to make one trip around our glowing star'; 'Most attribute Neptune's discovery to mathematical mastery'; 'The calculations were finally confirmed in 1846 when ... Galle used Le Verrier's predictions to locate the ice giant'"
+    },
+    {
+      "citation": "Royal Museums Greenwich, 'Neptune Fact File'",
+      "url": "https://www.rmg.co.uk/sites/default/files/Neptune%20Fact%20File.pdf",
+      "claim": "'Neptune is the most distant planet in the Solar System'; 'a gas giant planet with no solid surface to walk on'; 'Neptune has the strongest winds in the Solar System'; 'a single year on Neptune would last 165 years on Earth'; 'How long is a day? 16 hours'"
+    },
+    {
+      "citation": "Caltech IPAC Cool Cosmos, 'Which planet has the strongest winds?'",
+      "url": "https://coolcosmos.ipac.caltech.edu/ask/202-Which-planet-has-the-strongest-winds-",
+      "claim": "'Neptune has the strongest winds in the Solar System. Winds whip clouds of frozen methane across the planet at speeds of more than 1,200 miles per hour (2,000 kilometers per hour)'"
+    }
+  ],
+  "verified": true
+}
