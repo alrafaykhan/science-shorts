@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-12",
+  "series": "myth_fact",
+  "topic": "Myth: the blood in your veins is blue (human blood is always red; hemoglobin contains iron; blood with less oxygen is darker red; veins look blue because of how light passes through skin; octopuses, snails and spiders have truly blue blood from copper-based hemocyanin)",
+  "hook": "Is the blood in your veins really blue?",
+  "cover": "IS YOUR BLOOD BLUE?",
+  "script": "Is the blood in your veins really blue? That's a myth. Human blood is always red, in your veins and in your arteries. Its color comes from hemoglobin, a protein with iron in it that carries oxygen. Blood that has given up some of its oxygen is just a darker red. So why do veins look blue? It's a trick of light passing through your skin. But some animals really do have blue blood. Octopuses, snails and spiders carry oxygen with hemocyanin, a protein built around copper instead of iron, which makes their blood look blue.",
+  "scenes": [
+    {
+      "text": "MYTH: the blood in your veins is blue",
+      "visual": "a hand with bluish veins; a big MYTH stamp",
+      "seconds": 4
+    },
+    {
+      "text": "FACT: it is always red",
+      "visual": "a red blood drop and a FACT stamp; veins and arteries both red",
+      "seconds": 4
+    },
+    {
+      "text": "Hemoglobin: iron inside",
+      "visual": "a red blood cell opens to show a hemoglobin blob with an iron atom",
+      "seconds": 4
+    },
+    {
+      "text": "Just a darker red",
+      "visual": "two blood vials: bright red and darker red",
+      "seconds": 4
+    },
+    {
+      "text": "Why do veins look blue?",
+      "visual": "a vein under the skin with a question mark",
+      "seconds": 3
+    },
+    {
+      "text": "A trick of light in your skin",
+      "visual": "light rays entering skin; blue bounces back to the eye",
+      "seconds": 4
+    },
+    {
+      "text": "Some animals: real blue blood",
+      "visual": "an octopus, a snail and a spider appear",
+      "seconds": 3
+    },
+    {
+      "text": "Octopuses, snails, spiders: copper",
+      "visual": "a copper atom inside a blue blood drop",
+      "seconds": 5
+    }
+  ],
+  "title": "Is the Blood in Your Veins Really Blue?",
+  "description": "Myth: the blood in your veins is blue. Fact: human blood is always red. Its color comes from hemoglobin, an iron-containing protein that carries oxygen, and blood with less oxygen is just a darker red. Veins only look blue because of how light passes through skin. Some animals, like octopuses, snails and spiders, really do have blue blood: their oxygen carrier, hemocyanin, contains copper instead of iron.\n\nSources:\n1. Cleveland Clinic, 'Veins: Anatomy and Function'. https://my.clevelandclinic.org/health/body/23360-veins\n2. Arizona State University, Ask A Biologist, 'Do humans have blue blood?'. https://askabiologist.asu.edu/questions/is-blood-blue\n3. National Institute of General Medical Sciences (NIH), 'Roses Are Red and So Is . . . Blood?'. https://nigms.nih.gov/biobeat/2019/02/roses-are-red-and-so-is-blood\n4. McGill University Office for Science and Society, 'Snails, Spiders, and Octopi all have Blue Blood'. https://www.mcgill.ca/oss/article/did-you-know/snails-spiders-and-octupi-all-have-blue-blood",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#blood",
+    "#humanbody"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Cleveland Clinic, 'Veins: Anatomy and Function'",
+      "url": "https://my.clevelandclinic.org/health/body/23360-veins",
+      "claim": "'Many people think veins are blue because they look blue through our skin. Your veins are actually full of dark red blood — darker than the blood in your arteries, which is cherry red. Your veins look blue because of the way light rays get absorbed into your skin. Blood is always red both in your veins and arteries.'"
+    },
+    {
+      "citation": "Arizona State University, Ask A Biologist, 'Do humans have blue blood?'",
+      "url": "https://askabiologist.asu.edu/questions/is-blood-blue",
+      "claim": "'the quick answer is no, human blood is always red'; 'Red blood cells carry proteins called hemoglobin. Iron is an important part of hemoglobin, and it's what makes it possible for those proteins to carry oxygen'; 'When less is attached, it's a darker red'; 'Venous blood appears blue through lighter skin because of a trick that light plays on us'; 'But in reality, it is dark red'"
+    },
+    {
+      "citation": "National Institute of General Medical Sciences (NIH), 'Roses Are Red and So Is . . . Blood?'",
+      "url": "https://nigms.nih.gov/biobeat/2019/02/roses-are-red-and-so-is-blood",
+      "claim": "'We all use an oxygen-carrying blood protein, known as hemoglobin, that contains iron. It's the iron that gives blood its dark red color in the body'; 'organisms with actual blue-colored blood ... include snails, spiders, slugs, octopuses, and squid. The protein that carries oxygen in these creatures is called hemocyanin. Instead of iron, this protein contains copper'"
+    },
+    {
+      "citation": "McGill University Office for Science and Society, 'Snails, Spiders, and Octopi all have Blue Blood'",
+      "url": "https://www.mcgill.ca/oss/article/did-you-know/snails-spiders-and-octupi-all-have-blue-blood",
+      "claim": "'In humans, the oxygen is carried around by a molecule known as hemoglobin which has an iron atom imbedded in its structure'; 'reflects red, thereby accounting for the red colour of blood'; 'snails, spiders and octopi do not use hemoglobin to transport oxygen but rely on a related compound known as hemocyanin. This molecule, instead of having an atom of iron in its middle, has an atom of copper that binds oxygen'; 'making their blood appear blue'; 'Blue light doesn't penetrate our skin as well as red light, so it bounces back to our eyes and makes our veins appear blue'"
+    }
+  ],
+  "verified": true
+}
