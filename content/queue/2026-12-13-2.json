@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-13",
+  "series": "myth_fact",
+  "topic": "Myth: sharks never get cancer (cancers are rare in sharks but a variety have been found; shark skeletons are cartilage, not bone; the myth was used to sell shark cartilage as a cancer cure; evidence has not shown crude shark cartilage works as a cancer treatment)",
+  "hook": "Do sharks never get cancer?",
+  "cover": "SHARKS CAN'T GET CANCER?",
+  "script": "Do sharks never get cancer? That's a myth. In fact, sharks do get cancer. Cancers are rare in sharks, but scientists have found a variety of cancers in them. So where did the myth come from? A shark's skeleton is made of cartilage, not bone, and the idea that sharks don't get cancer was used to sell shark cartilage as a cancer cure. But scientific evidence hasn't shown that crude shark cartilage works as a cancer treatment. So sharks are tough, but they're not cancer-proof. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "MYTH: sharks never get cancer",
+      "visual": "a shark swims past; a big MYTH stamp",
+      "seconds": 4
+    },
+    {
+      "text": "FACT: in fact, they do",
+      "visual": "the shark with a FACT pill and a small tumor marker",
+      "seconds": 4
+    },
+    {
+      "text": "Rare, but found",
+      "visual": "a magnifying glass over a shark; a few marker dots",
+      "seconds": 5
+    },
+    {
+      "text": "Where did the myth come from?",
+      "visual": "a question mark over an old newspaper",
+      "seconds": 3
+    },
+    {
+      "text": "Skeleton: cartilage, not bone",
+      "visual": "x-ray view of a shark showing a cartilage skeleton",
+      "seconds": 4
+    },
+    {
+      "text": "Used to sell as a cure",
+      "visual": "pill bottles labelled SHARK CARTILAGE with a CURE? tag",
+      "seconds": 4
+    },
+    {
+      "text": "Evidence: not shown to work",
+      "visual": "the bottles with a red X and an EVIDENCE stamp",
+      "seconds": 5
+    },
+    {
+      "text": "Tough, but not immune",
+      "visual": "the shark swims on; a shield icon with a crack",
+      "seconds": 4
+    }
+  ],
+  "title": "Do Sharks Really Never Get Cancer?",
+  "description": "Myth: sharks never get cancer. Fact: cancers are rare in sharks, but scientists have found a variety of cancers in them. Sharks have skeletons made of cartilage, not bone, and the false idea that sharks don't get cancer was used to promote shark cartilage as a cancer cure. Scientific evidence has not shown that crude shark cartilage works as a cancer treatment.\n\nSources:\n1. National Cancer Institute (NIH), 'Cartilage (Bovine and Shark) (PDQ®)–Health Professional Version'. https://www.cancer.gov/about-cancer/treatment/cam/hp/cartilage-pdq\n2. Ostrander GK, Cheng KC, Wolf JC, Wolfe MJ. 'Shark cartilage, cancer and the growing threat of pseudoscience.' Cancer Research, 2004 (doi:10.1158/0008-5472.CAN-04-2260). https://doi.org/10.1158/0008-5472.CAN-04-2260\n3. National Cancer Institute (NIH), 'Cartilage (Bovine and Shark) (PDQ®)–Patient Version'. https://www.cancer.gov/about-cancer/treatment/cam/patient/cartilage-pdq\n4. Florida Museum of Natural History (University of Florida), 'Shark Biology'. https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#sharks",
+    "#biology"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "National Cancer Institute (NIH), 'Cartilage (Bovine and Shark) (PDQ®)–Health Professional Version'",
+      "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/cartilage-pdq",
+      "claim": "'At least some of the interest in cartilage as a treatment for people with cancer arose from the mistaken belief that sharks, whose skeletons are made primarily of cartilage, are not affected by this disease'; 'Although reports of malignant tumors in sharks are rare, a variety of cancers have been detected in these animals'"
+    },
+    {
+      "citation": "Ostrander GK, Cheng KC, Wolf JC, Wolfe MJ. 'Shark cartilage, cancer and the growing threat of pseudoscience.' Cancer Research, 2004 (doi:10.1158/0008-5472.CAN-04-2260)",
+      "url": "https://doi.org/10.1158/0008-5472.CAN-04-2260",
+      "claim": "'The promotion of crude shark cartilage extracts as a cure for cancer'; 'An alleged lack of cancer in sharks constitutes a key justification for its use. Herein, both malignant and benign neoplasms of sharks and their relatives are described'; 'Scientific evidence to date supports neither the efficacy of crude cartilage extracts nor the ability of effective components to reach and eradicate cancer cells'"
+    },
+    {
+      "citation": "National Cancer Institute (NIH), 'Cartilage (Bovine and Shark) (PDQ®)–Patient Version'",
+      "url": "https://www.cancer.gov/about-cancer/treatment/cam/patient/cartilage-pdq",
+      "claim": "'It was once believed that sharks, whose skeletons are made mostly from cartilage, do not develop cancer. Although malignant tumors are rare in sharks, cancers have been found in these animals'; 'the effectiveness of cartilage as a cancer treatment is not proven'"
+    },
+    {
+      "citation": "Florida Museum of Natural History (University of Florida), 'Shark Biology'",
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/",
+      "claim": "'Sharks lack true bone but instead have cartilaginous skeletons that are much lighter'"
+    }
+  ],
+  "verified": true
+}
