@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-13",
+  "series": "nature_if",
+  "topic": "What if you felt an earthquake? (tectonic plates are always slowly moving; rough edges get stuck while the rest keeps moving; stress builds until rock suddenly slips along a fault; stored energy spreads as seismic waves like ripples on a pond and shakes the ground; hypocenter underground, epicenter directly above; most earthquakes happen along plate boundaries)",
+  "hook": "What if you felt an earthquake?",
+  "cover": "WHAT IF THE GROUND SHOOK?",
+  "script": "What if you felt an earthquake? The ground under you sits on giant pieces of Earth's crust called tectonic plates, which are always slowly moving. Their edges are rough, so they get stuck while the rest of the plate keeps moving. Stress builds up until the rock suddenly slips along a break called a fault. All that stored energy rushes out as seismic waves, spreading like ripples on a pond and shaking the ground. The spot underground where it starts is the hypocenter, and the point above it is the epicenter. Most earthquakes happen along the edges of plates.",
+  "scenes": [
+    {
+      "text": "What if you felt an earthquake?",
+      "visual": "a calm town street; the ground starts to tremble",
+      "seconds": 4
+    },
+    {
+      "text": "Ground on moving plates",
+      "visual": "a globe split into plate pieces with slow arrows",
+      "seconds": 5
+    },
+    {
+      "text": "Rough edges get stuck",
+      "visual": "two plate edges with jagged teeth locked together while arrows keep pushing",
+      "seconds": 4
+    },
+    {
+      "text": "Stress builds… then it slips",
+      "visual": "a stress meter fills; the blocks jolt past each other along a fault line",
+      "seconds": 4
+    },
+    {
+      "text": "Seismic waves, like ripples",
+      "visual": "rings spread out from the fault like ripples on a pond; houses shake",
+      "seconds": 5
+    },
+    {
+      "text": "Underground start: hypocenter",
+      "visual": "a cut-away ground with a star underground and a marker on the surface right above",
+      "seconds": 5
+    },
+    {
+      "text": "Most quakes: at plate edges",
+      "visual": "a world map with dots clustered along plate boundary lines",
+      "seconds": 4
+    }
+  ],
+  "title": "What If You Felt an Earthquake?",
+  "description": "Earth's crust is split into tectonic plates that are always slowly moving. Their rough edges get stuck while the rest of the plate keeps moving, so stress and energy build up until the rock suddenly slips along a fault. The stored energy spreads out as seismic waves, like ripples on a pond, and shakes the ground. The spot underground where a quake starts is the hypocenter; the point directly above it is the epicenter. Most earthquakes happen along plate boundaries.\n\nSources:\n1. U.S. Geological Survey, 'The Science of Earthquakes'. https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes\n2. British Geological Survey, 'Earthquakes'. https://www.bgs.ac.uk/discovering-geology/earth-hazards/earthquakes/\n3. British Geological Survey, 'What causes earthquakes?'. https://www.bgs.ac.uk/discovering-geology/earth-hazards/earthquakes/what-causes-earthquakes/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#earthquake",
+    "#geology",
+    "#nature"
+  ],
+  "music_mood": "nature",
+  "sources": [
+    {
+      "citation": "U.S. Geological Survey, 'The Science of Earthquakes'",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+      "claim": "'An earthquake is what happens when two blocks of the earth suddenly slip past one another. The surface where they slip is called the fault or fault plane'; 'The location below the earth's surface where the earthquake starts is called the hypocenter, and the location directly above it on the surface of the earth is called the epicenter'; 'The tectonic plates divide the Earth's crust into distinct plates that are always slowly moving'; 'Since the edges of the plates are rough, they get stuck while the rest of the plate keeps moving'; 'the energy ... is being stored up'; 'The energy radiates outward from the fault in all directions in the form of seismic waves like ripples on a pond'; 'Earthquakes are concentrated along these plate boundaries'"
+    },
+    {
+      "citation": "British Geological Survey, 'Earthquakes'",
+      "url": "https://www.bgs.ac.uk/discovering-geology/earth-hazards/earthquakes/",
+      "claim": "'When stresses in the crust exceed the strength of the rock, it breaks along lines of weakness, either a pre-existing or new fault plane'; 'The point where an earthquake starts is termed the focus or hypocentre and may be many kilometres deep within the earth. The point at the surface directly above the focus is called the earthquake epicentre'; 'Intense vibrations, or seismic waves, spread out from the initial point of rupture (the focus) like ripples on a pond'"
+    },
+    {
+      "citation": "British Geological Survey, 'What causes earthquakes?'",
+      "url": "https://www.bgs.ac.uk/discovering-geology/earth-hazards/earthquakes/what-causes-earthquakes/",
+      "claim": "'Earthquakes are the result of sudden movement along faults within the Earth. The movement releases stored-up elastic strain energy in the form of seismic waves, which propagate through the Earth and cause the ground surface to shake'; 'a response to long-term deformation and the buildup of stress'; 'The Earth's outermost layer is fragmented into about 15 major slabs called tectonic plates. Tectonic plates move very slowly relative to each other ... this still causes a huge amount of deformation at the plate boundaries, which in turn results in earthquakes'"
+    }
+  ],
+  "verified": true
+}
