@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-14",
+  "series": "myth_fact",
+  "topic": "Myth: touching a toad gives you warts (touching a toad won't give you warts; human warts are caused by HPV; toad skin glands make toxic secretions that protect against predators and can irritate people)",
+  "hook": "Can touching a toad give you warts?",
+  "cover": "TOADS GIVE YOU WARTS?",
+  "script": "Can touching a toad give you warts? That's a myth. In fact, touching a toad won't give you warts. Human warts are caused by a virus called HPV, the human papillomavirus, not by toads. So what about the toad's bumpy skin? Toads have glands in their skin that make toxic secretions. Those secretions help protect toads from predators that try to eat them. They can also irritate people, which is one more reason to let toads be. So no warts, just a toad defending itself. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "MYTH: touching toads gives you warts",
+      "visual": "a hand reaching toward a bumpy toad; a MYTH stamp",
+      "seconds": 4
+    },
+    {
+      "text": "FACT: in fact, it won't",
+      "visual": "the toad with a FACT pill and a red X over a wart icon",
+      "seconds": 4
+    },
+    {
+      "text": "Human warts: HPV virus",
+      "visual": "a human hand with a wart and a virus particle labelled HPV",
+      "seconds": 5
+    },
+    {
+      "text": "Bumpy skin: glands",
+      "visual": "close-up of toad skin with glands",
+      "seconds": 4
+    },
+    {
+      "text": "Toxic secretions",
+      "visual": "droplets ooze from the glands",
+      "seconds": 3
+    },
+    {
+      "text": "Protects from predators",
+      "visual": "a snake approaches, tastes, and backs off",
+      "seconds": 4
+    },
+    {
+      "text": "Can irritate people",
+      "visual": "a hand with a small irritation icon pulls back",
+      "seconds": 4
+    },
+    {
+      "text": "No warts, just defense",
+      "visual": "the toad sits calmly; question 'did you believe it?'",
+      "seconds": 3
+    }
+  ],
+  "title": "Can Touching a Toad Give You Warts?",
+  "description": "Myth: touching a toad gives you warts. Fact: it doesn't. Human warts are caused by HPV, the human papillomavirus. A toad's skin has glands that make toxic secretions, which help protect it from predators and can also irritate people.\n\nSources:\n1. National Wildlife Federation, 'Toads' (Wildlife Guide). https://www.nwf.org/Educational-Resources/Wildlife-Guide/Amphibians/Toads\n2. U.S. National Park Service, Pipestone National Monument, 'Amphibians'. https://www.nps.gov/pipe/learn/nature/amphibians.htm\n3. Penn State Extension, 'Toads: A Welcome Garden Partner'. https://extension.psu.edu/programs/master-gardener/counties/allegheny/news/toads-a-welcome-garden-partner\n4. Cleveland Clinic, 'Warts'. https://my.clevelandclinic.org/health/diseases/15045-warts\n5. MedlinePlus (U.S. National Library of Medicine), 'Warts'. https://medlineplus.gov/warts.html",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#toads",
+    "#nature"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "National Wildlife Federation, 'Toads' (Wildlife Guide)",
+      "url": "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Amphibians/Toads",
+      "claim": "'Touching a toad will not cause warts—however, the bufotoxin found on its skin can cause irritation'; 'The parotoid glands produce a poisonous secretion that helps the toad defend itself from predators'"
+    },
+    {
+      "citation": "U.S. National Park Service, Pipestone National Monument, 'Amphibians'",
+      "url": "https://www.nps.gov/pipe/learn/nature/amphibians.htm",
+      "claim": "'Contrary to popular belief, touching a toad does not cause warts. However, they do secrete a toxin that protects them from predators'"
+    },
+    {
+      "citation": "Penn State Extension, 'Toads: A Welcome Garden Partner'",
+      "url": "https://extension.psu.edu/programs/master-gardener/counties/allegheny/news/toads-a-welcome-garden-partner",
+      "claim": "'all toads produce toxic secretions from skin glands, which effectively deter predators'; 'Touching a toad will not give you warts, but their skin secretions do irritate mucous membranes'"
+    },
+    {
+      "citation": "Cleveland Clinic, 'Warts'",
+      "url": "https://my.clevelandclinic.org/health/diseases/15045-warts",
+      "claim": "'Warts are skin growths that develop due to strains of the human papillomavirus (HPV)'"
+    },
+    {
+      "citation": "MedlinePlus (U.S. National Library of Medicine), 'Warts'",
+      "url": "https://medlineplus.gov/warts.html",
+      "claim": "'Warts are growths on your skin caused by an infection with humanpapilloma virus, or HPV'"
+    }
+  ],
+  "verified": true
+}
