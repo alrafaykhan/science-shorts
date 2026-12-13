@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-14",
+  "series": "body_if",
+  "topic": "What happens when a mosquito bites you? (only females bite, needing blood protein for eggs; the proboscis pierces skin and saliva goes in; the immune system reacts and releases chemicals like histamine, causing a raised itchy bump; bites usually fade in a few days)",
+  "hook": "What happens when a mosquito bites you?",
+  "cover": "WHY MOSQUITO BITES ITCH",
+  "script": "What happens when a mosquito bites you? First, only female mosquitoes bite. They need the protein in blood to make their eggs. Her long mouthpart, called a proboscis, pierces your skin to suck up blood. While she feeds, she also puts saliva into your skin. Your immune system reacts to that saliva and releases chemicals like histamine, which make the spot swell into a raised, itchy bump. The good news? A mosquito bite usually fades in a few days. So next time one bites you, remember: it's always a female.",
+  "scenes": [
+    {
+      "text": "What happens when a mosquito bites you?",
+      "visual": "a mosquito buzzes toward an arm",
+      "seconds": 4
+    },
+    {
+      "text": "Only females bite",
+      "visual": "a female mosquito with a FEMALE tag",
+      "seconds": 3
+    },
+    {
+      "text": "Blood protein → eggs",
+      "visual": "a blood drop turns into a cluster of eggs",
+      "seconds": 4
+    },
+    {
+      "text": "Long mouthpart: proboscis",
+      "visual": "close-up cut-away: the needle-like mouthpart goes into the skin",
+      "seconds": 4
+    },
+    {
+      "text": "Feeds and adds saliva",
+      "visual": "saliva droplets flow from the mouthpart into the skin",
+      "seconds": 4
+    },
+    {
+      "text": "Immune reaction: histamine",
+      "visual": "immune cells release histamine particles; the skin swells into a red bump",
+      "seconds": 6
+    },
+    {
+      "text": "Fades in a few days",
+      "visual": "a calendar flips; the bump shrinks away",
+      "seconds": 4
+    },
+    {
+      "text": "Next time: always a female",
+      "visual": "the mosquito flies off with a FEMALE tag",
+      "seconds": 3
+    }
+  ],
+  "title": "What Happens When a Mosquito Bites You?",
+  "description": "Only female mosquitoes bite: they need the protein in blood to make eggs. A mosquito pierces your skin with its long mouthpart, the proboscis, and puts saliva into your skin while it feeds. Your immune system reacts to the saliva and releases chemicals like histamine, which make the spot swell into a raised, itchy bump that usually fades in a few days.\n\nSources:\n1. Cleveland Clinic, 'Mosquito Bites'. https://my.clevelandclinic.org/health/diseases/17695-mosquito-bites\n2. Vander Does A, Labib A, Yosipovitch G. 'Update on mosquito bite reaction: Itch and hypersensitivity, pathophysiology, prevention, and treatment.' Frontiers in Immunology, 2022 (doi:10.3389/fimmu.2022.1024559). https://doi.org/10.3389/fimmu.2022.1024559",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#mosquito",
+    "#biology"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Cleveland Clinic, 'Mosquito Bites'",
+      "url": "https://my.clevelandclinic.org/health/diseases/17695-mosquito-bites",
+      "claim": "'Only female mosquitoes feed off of blood'; 'The females need the protein in blood to develop eggs'; 'Mosquitos have a long mouthpart (proboscis) ... When a mosquito bites you, it uses this mouthpart to pierce your skin, suck your blood and secrete saliva'; 'your body registers the saliva as an allergen. Your immune system then sends the chemical histamine to the area'; 'Histamine is what causes your mosquito bites to itch and swell'; 'After a female mosquito bites you, a small, raised bump forms'; 'Mosquito bites only last a few days'"
+    },
+    {
+      "citation": "Vander Does A, Labib A, Yosipovitch G. 'Update on mosquito bite reaction: Itch and hypersensitivity, pathophysiology, prevention, and treatment.' Frontiers in Immunology, 2022 (doi:10.3389/fimmu.2022.1024559)",
+      "url": "https://doi.org/10.3389/fimmu.2022.1024559",
+      "claim": "'Only female mosquitos bite humans, as blood provides the nutrients required to produce eggs'; 'The mechanism of itch is due to introduction of mosquito saliva components into the cutaneous tissue'; 'Histamine is thought to be a key player through mosquito saliva itself or through activation of mast cells'; 'Histamine also instigates local vasodilation and edema, causing wheal formation'; 'These gradually disappear over the course of several days'"
+    }
+  ],
+  "verified": true
+}
