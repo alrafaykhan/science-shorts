@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-15",
+  "series": "body_if",
+  "topic": "What happens when you catch a cold? (a virus infection; more than 200 viruses can cause colds, rhinoviruses most common; spread by droplets from sneezes and coughs or by touching a contaminated surface then your eyes, nose or mouth; sneezing, runny nose, sore throat, cough; antibiotics don't help because colds are viral; adults average two to three colds a year)",
+  "hook": "What happens when you catch a cold?",
+  "cover": "WHAT A COLD DOES TO YOU",
+  "script": "What happens when you catch a cold? A cold is an infection caused by a virus. More than 200 different viruses can cause one, but rhinoviruses are the most common. They spread in tiny droplets when someone sneezes or coughs, or when you touch a surface with the virus on it and then touch your eyes, nose or mouth. Then come the sneezing, runny nose, sore throat and cough. Antibiotics won't help, because they work on bacteria, not viruses. And adults catch an average of two to three colds a year. How many did you get?",
+  "scenes": [
+    {
+      "text": "What happens when you catch a cold?",
+      "visual": "a person sneezes; tiny virus particles float out",
+      "seconds": 4
+    },
+    {
+      "text": "A virus infection",
+      "visual": "a cartoon virus particle labelled VIRUS",
+      "seconds": 3
+    },
+    {
+      "text": "200+ viruses; rhinovirus most common",
+      "visual": "a crowd of different virus shapes; one highlighted RHINOVIRUS",
+      "seconds": 5
+    },
+    {
+      "text": "Droplets from sneezes and coughs",
+      "visual": "droplets spray from a sneeze toward another person",
+      "seconds": 4
+    },
+    {
+      "text": "Touch a surface, then your face",
+      "visual": "a hand touches a doorknob, then the face; arrows",
+      "seconds": 5
+    },
+    {
+      "text": "Sneezing, sore throat, cough",
+      "visual": "four quick symptom icons pop up",
+      "seconds": 4
+    },
+    {
+      "text": "Antibiotics: bacteria, not viruses",
+      "visual": "an antibiotic capsule bounces off a virus but hits a bacterium",
+      "seconds": 5
+    },
+    {
+      "text": "Adults: 2–3 colds a year",
+      "visual": "a calendar with two to three cold icons",
+      "seconds": 4
+    }
+  ],
+  "title": "What Happens When You Catch a Cold?",
+  "description": "A cold is a virus infection: more than 200 different viruses can cause one, and rhinoviruses are the most common. Colds spread through droplets from sneezes and coughs, or when you touch a surface with the virus on it and then touch your eyes, nose or mouth. Typical symptoms are sneezing, a runny nose, a sore throat and a cough. Antibiotics don't help because they work on bacteria, not viruses. Adults get an average of two to three colds a year.\n\nSources:\n1. MedlinePlus (U.S. National Library of Medicine), 'Common Cold'. https://medlineplus.gov/commoncold.html\n2. American Lung Association, 'Facts About the Common Cold'. https://www.lung.org/lung-health-diseases/lung-disease-lookup/facts-about-the-common-cold\n3. NHS (UK), 'Common cold'. https://www.nhs.uk/conditions/common-cold/\n4. MedlinePlus Medical Encyclopedia, 'Common cold'. https://medlineplus.gov/ency/article/000678.htm",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#commoncold",
+    "#health"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "MedlinePlus (U.S. National Library of Medicine), 'Common Cold'",
+      "url": "https://medlineplus.gov/commoncold.html",
+      "claim": "'More than 200 different viruses can cause a cold, but rhinoviruses are the most common type'; 'You can also get infected when you touch something that has the virus on it and then touch your eyes, mouth, or nose'; symptoms 'Sneezing, Stuffy nose, Runny nose, Sore throat, Coughing'; 'Antibiotics will not help with a cold. Antibiotics help with bacterial infections, not with viral infections such as colds'; 'Adults have an average of 2-3 colds per year'"
+    },
+    {
+      "citation": "American Lung Association, 'Facts About the Common Cold'",
+      "url": "https://www.lung.org/lung-health-diseases/lung-disease-lookup/facts-about-the-common-cold",
+      "claim": "'Colds are typically minor infections of the nose and throat ... caused by more than 200 different respiratory viruses. Rhinoviruses are the most common cause of colds'; 'Adults get an average of two to three colds per year'; 'They most often spread through droplets of fluid from an infected person sneezing or coughing. These droplets can enter your body through breathing them in or touching a contaminated surface then touching your eyes, nose or mouth'; 'Antibiotics are not useful for treating a cold'"
+    },
+    {
+      "citation": "NHS (UK), 'Common cold'",
+      "url": "https://www.nhs.uk/conditions/common-cold/",
+      "claim": "'The main symptoms include: a blocked or runny nose, sneezing, a sore throat, a hoarse voice, a cough'; 'Antibiotics only work if you have a bacterial infection, but colds are caused by viruses'; 'Colds are spread by germs from coughs and sneezes'"
+    },
+    {
+      "citation": "MedlinePlus Medical Encyclopedia, 'Common cold'",
+      "url": "https://medlineplus.gov/ency/article/000678.htm",
+      "claim": "'A cold virus spreads through tiny, air droplets that are released when the sick person sneezes, coughs, or blows their nose'; 'Antibiotics should not be used to treat a common cold'"
+    }
+  ],
+  "verified": true
+}
