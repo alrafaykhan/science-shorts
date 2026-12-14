@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-15",
+  "series": "myth_fact",
+  "topic": "Myth: the Moon has a dark side (no side is always dark; the Moon spins once per orbit so the same side faces Earth; the far side gets just as much sunlight; each side has day and night; at new moon the far side is the sunlit side; it's the far side, not the dark side)",
+  "hook": "Does the Moon have a dark side?",
+  "cover": "THE MOON'S DARK SIDE?",
+  "script": "Does the Moon have a dark side? That's a myth. In fact, no side of the Moon is always dark. The Moon spins once in the same time it takes to orbit Earth, so the same side always faces us. We never see the other side from Earth, but it gets just as much sunlight. Each side of the Moon has its own day and night. At new moon, the side facing us is dark, and the far side is the one in sunlight. So call it the far side, not the dark side. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "MYTH: the Moon has a dark side",
+      "visual": "the Moon half lit; a MYTH stamp over 'ALWAYS DARK SIDE'",
+      "seconds": 4
+    },
+    {
+      "text": "FACT: in fact, never",
+      "visual": "FACT pill; the Moon with sunlight sweeping all the way around",
+      "seconds": 4
+    },
+    {
+      "text": "Spins once per orbit",
+      "visual": "top view: the Moon circles Earth, a marker on its face always pointing at Earth",
+      "seconds": 6
+    },
+    {
+      "text": "Never seen, still sunlit",
+      "visual": "the far side shown lit by the Sun",
+      "seconds": 4
+    },
+    {
+      "text": "Each has its own day",
+      "visual": "the Moon spins slowly under sunlight; a day/night line moves across",
+      "seconds": 3
+    },
+    {
+      "text": "Flipped at new",
+      "visual": "top view: the Moon between Earth and Sun; the far side lit, near side dark",
+      "seconds": 5
+    },
+    {
+      "text": "Call it that instead",
+      "visual": "the far side labelled FAR SIDE",
+      "seconds": 4
+    }
+  ],
+  "title": "Does the Moon Really Have a Dark Side?",
+  "description": "Myth: the Moon has a dark side. Fact: no side of the Moon is always dark. The Moon spins once in the same time it takes to orbit Earth, so the same side always faces us, but the side we never see gets just as much sunlight. Each side has its own day and night; at new moon, the far side is the one in sunlight. It's the far side, not the dark side.\n\nSources:\n1. NASA Goddard StarChild, 'The Dark Side of the Moon'. https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/dark_side.html\n2. McGill University Office for Science and Society, 'The Dark Side of the Moon'. https://www.mcgill.ca/oss/article/did-you-know/dark-side-moon\n3. NASA Science, 'Tidal Locking'. https://science.nasa.gov/moon/tidal-locking/\n4. NASA Marshall 'Watch the Skies' blog, 'Traveling to the Dark Side'. https://www.nasa.gov/blogs/watch-the-skies/2011/07/28/traveling-to-the-dark-side/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#moon",
+    "#space"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Goddard StarChild, 'The Dark Side of the Moon'",
+      "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/dark_side.html",
+      "claim": "'The phrase dark side of the Moon usually refers to the side of the Moon that we cannot see from Earth'; 'That is why we always see the same side of the Moon from Earth. This part of the Moon is not really the dark side, however, it is more accurately the far side. The side of the Moon we do not see from Earth gets just as much sunlight on it as the side we do see'"
+    },
+    {
+      "citation": "McGill University Office for Science and Society, 'The Dark Side of the Moon'",
+      "url": "https://www.mcgill.ca/oss/article/did-you-know/dark-side-moon",
+      "claim": "'the dark side of the moon is simply a myth'; 'because it is tidally locked, the same side of the moon is always exposed to the Earth'; 'at some point, every side of the moon is exposed to sunlight'; 'during a new moon, the side of the moon exposed to sunlight it the opposite side that is exposed to the Earth'; 'There simply is no ever-dark side of the moon'"
+    },
+    {
+      "citation": "NASA Science, 'Tidal Locking'",
+      "url": "https://science.nasa.gov/moon/tidal-locking/",
+      "claim": "'Earth's Moon rotates, but it takes precisely as long for the Moon to spin on its axis as it does to complete its monthly orbit around Earth'; 'keeping its far side perpetually hidden'"
+    },
+    {
+      "citation": "NASA Marshall 'Watch the Skies' blog, 'Traveling to the Dark Side'",
+      "url": "https://www.nasa.gov/blogs/watch-the-skies/2011/07/28/traveling-to-the-dark-side/",
+      "claim": "'it turns out that there actually isn't a dark side. It is better to say that the moon has a day side and a night side'; 'Both sides of the moon receive sunlight'; 'Sometimes, the side facing the Earth is the day side, and other times it is the night side'; 'It is more accurate to say that the moon has a near side and a far side'"
+    }
+  ],
+  "verified": true
+}
