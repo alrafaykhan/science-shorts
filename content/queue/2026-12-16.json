@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-16",
+  "series": "body_if",
+  "topic": "What happens when you get a nosebleed? (the nose has many tiny blood vessels that bleed easily; most nosebleeds start at the front of the septum; dry air irritates the lining so they're more common in winter; picking or hard blowing can break vessels; less often bleeding starts deeper and can run down the throat; most aren't serious and they're common in children)",
+  "hook": "What happens when you get a nosebleed?",
+  "cover": "WHY NOSES BLEED",
+  "script": "What happens when you get a nosebleed? The inside of your nose is full of tiny blood vessels that bleed easily. Most nosebleeds start at the front of the septum, the wall between the two sides of your nose. Dry air can dry out and irritate the lining, which is why nosebleeds happen more often in winter. Picking your nose or blowing it too hard can also break those vessels. Less often, bleeding starts deeper inside, and blood can run down the throat. The good news? Most nosebleeds aren't serious, and they're especially common in kids.",
+  "scenes": [
+    {
+      "text": "What happens when you get a nosebleed?",
+      "visual": "a face in profile; a drop of blood appears under the nose",
+      "seconds": 4
+    },
+    {
+      "text": "Inside: tiny blood vessels",
+      "visual": "cut-away of the inside of the nose showing a web of tiny red vessels",
+      "seconds": 4
+    },
+    {
+      "text": "The septum's front",
+      "visual": "front view: the wall between the nostrils highlighted at the front",
+      "seconds": 5
+    },
+    {
+      "text": "Dry air irritates",
+      "visual": "a snowflake and a heater; the nose lining dries and cracks",
+      "seconds": 5
+    },
+    {
+      "text": "Picking or hard blowing",
+      "visual": "a finger and a tissue icon; a vessel breaks",
+      "seconds": 4
+    },
+    {
+      "text": "Deeper: down the throat",
+      "visual": "side cut-away: bleeding further back, a drip running toward the throat",
+      "seconds": 4
+    },
+    {
+      "text": "Good news: usually not serious",
+      "visual": "a calm face; a green check; a child icon",
+      "seconds": 5
+    }
+  ],
+  "title": "What Happens When You Get a Nosebleed?",
+  "description": "Your nose is full of tiny blood vessels that bleed easily, and most nosebleeds start at the front of the septum, the wall between the two sides of the nose. Dry air can irritate the lining, so nosebleeds are more common in winter; picking or blowing too hard can also break the vessels. Less often, bleeding starts deeper inside and can run down the throat. Most nosebleeds aren't serious, and they're especially common in children.\n\nSources:\n1. MedlinePlus Medical Encyclopedia (U.S. National Library of Medicine), 'Nosebleed'. https://medlineplus.gov/ency/article/003106.htm\n2. Cleveland Clinic, 'Nosebleed (Epistaxis)'. https://my.clevelandclinic.org/health/diseases/13464-nosebleed-epistaxis\n3. American Academy of Otolaryngology–Head and Neck Surgery (ENT Health), 'Nosebleeds'. https://www.enthealth.org/conditions/nosebleeds/\n4. NHS (UK), 'Nosebleed'. https://www.nhs.uk/conditions/nosebleed/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#nosebleed",
+    "#health"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "MedlinePlus Medical Encyclopedia (U.S. National Library of Medicine), 'Nosebleed'",
+      "url": "https://medlineplus.gov/ency/article/003106.htm",
+      "claim": "'The nose contains many small blood vessels that bleed easily'; 'Air moving through the nose can dry and irritate the membranes lining the inside of the nose'; 'Nosebleeds occur more often in the winter, when cold viruses are common and indoor air tends to be drier'; 'Most nosebleeds occur on the front of the nasal septum'; 'Less commonly, nosebleeds may occur higher on the septum or deeper in the nose'"
+    },
+    {
+      "citation": "Cleveland Clinic, 'Nosebleed (Epistaxis)'",
+      "url": "https://my.clevelandclinic.org/health/diseases/13464-nosebleed-epistaxis",
+      "claim": "'Your nose has many tiny blood vessels in it. When air moves through your nose, it can dry and irritate your blood vessels'; 'An anterior nosebleed starts in the front of your nose on the lower part of the wall that separates the two sides of your nose (septum)'; 'This is the most common type of epistaxis and usually isn't serious'; posterior bleeding 'may flow down the back of your throat'"
+    },
+    {
+      "citation": "American Academy of Otolaryngology–Head and Neck Surgery (ENT Health), 'Nosebleeds'",
+      "url": "https://www.enthealth.org/conditions/nosebleeds/",
+      "claim": "'Nosebleeds (called epistaxis) are caused when tiny blood vessels in the nose break'; 'Most nosebleeds are in the front part of the nose and start on the nasal septum, the wall that separates the two sides of the nose'; 'during winter months when dry, heated indoor air dehydrates the nasal membranes'; 'Vigorous nose blowing that ruptures superficial blood vessels'; 'picking the nose'; 'Posterior nosebleeds ... may flow down the throat'; 'most common in children around the ages of two to 10'"
+    },
+    {
+      "citation": "NHS (UK), 'Nosebleed'",
+      "url": "https://www.nhs.uk/conditions/nosebleed/",
+      "claim": "'Nosebleeds are not usually a sign of anything serious. They're common, particularly in children'; causes include 'picking your nose', 'blowing your nose too hard', 'the inside of your nose being too dry'; 'Nosebleeds that need medical attention can come from deeper inside the nose'"
+    }
+  ],
+  "verified": true
+}
