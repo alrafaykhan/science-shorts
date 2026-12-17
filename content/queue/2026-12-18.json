@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-18",
+  "series": "space_if",
+  "topic": "What if you watched a comet near the Sun? (a dusty snowball of ice, frozen gases, dust and rock around a solid nucleus; near the Sun it heats up and ice turns to gas, forming a coma; most comets grow two tails: a straight gas tail pushed away from the Sun by the solar wind and a curved dust tail along its path; tails grow as it nears the Sun and stretch millions of kilometers)",
+  "hook": "What if you watched a comet near the Sun?",
+  "cover": "WHAT IF A COMET FLEW BY?",
+  "script": "What if you watched a comet near the Sun? A comet is like a giant dusty snowball: ice and frozen gases mixed with dust and rock, around a solid core called the nucleus. As it nears the Sun, it heats up and the ice turns to gas, making a fuzzy cloud called a coma. Then come the tails. Most comets grow two: a straight gas tail pushed away from the Sun by the solar wind, and a curved dust tail that follows the comet's path. The closer it gets, the bigger the tails, stretching for millions of kilometers.",
+  "scenes": [
+    {
+      "text": "What if you watched a comet near the Sun?",
+      "visual": "a comet streaks across a starry sky toward a glowing Sun",
+      "seconds": 4
+    },
+    {
+      "text": "A dusty snowball",
+      "visual": "a lumpy icy rock with dust specks",
+      "seconds": 4
+    },
+    {
+      "text": "Solid core: nucleus",
+      "visual": "a label NUCLEUS on the icy rock",
+      "seconds": 3
+    },
+    {
+      "text": "Heats up: ice to gas",
+      "visual": "sunlight warms the nucleus; gas jets puff out into a fuzzy cloud labelled COMA",
+      "seconds": 5
+    },
+    {
+      "text": "Then come the tails",
+      "visual": "two tails start to stream out",
+      "seconds": 2
+    },
+    {
+      "text": "Straight gas, solar wind",
+      "visual": "a straight blue tail pointing directly away from the Sun; solar wind arrows",
+      "seconds": 5
+    },
+    {
+      "text": "Curved dust follows path",
+      "visual": "a yellowish curved tail bending along the orbit path",
+      "seconds": 4
+    },
+    {
+      "text": "Closer means bigger",
+      "visual": "the comet moves closer to the Sun and both tails grow long",
+      "seconds": 4
+    }
+  ],
+  "title": "What Happens When a Comet Nears the Sun?",
+  "description": "A comet is like a giant dusty snowball: ice and frozen gases mixed with dust and rock around a solid core, the nucleus. Near the Sun it heats up and its ice turns to gas, forming a fuzzy cloud called the coma. Most comets then grow two tails: a straight gas tail pushed away from the Sun by the solar wind, and a curved dust tail that follows the comet's path. The tails grow as the comet gets closer to the Sun and can stretch for millions of kilometers.\n\nSources:\n1. NASA Science, 'Comets'. https://science.nasa.gov/solar-system/comets/\n2. NASA Science, 'Comets: Facts'. https://science.nasa.gov/solar-system/comets/facts/\n3. European Space Agency, 'Structure of a comet' (2023). https://www.esa.int/ESA_Multimedia/Images/2023/11/Structure_of_a_comet\n4. Caltech IPAC Cool Cosmos, 'What is a comet?'. https://coolcosmos.ipac.caltech.edu/ask/178-What-is-a-comet\n5. NASA Space Place, 'What Is a Comet?'. https://spaceplace.nasa.gov/comets/en/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#comet",
+    "#astronomy"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Science, 'Comets'",
+      "url": "https://science.nasa.gov/solar-system/comets/",
+      "claim": "'Comets are cosmic snowballs of frozen gases, rock, and dust that orbit the Sun'; 'When a comet's orbit brings it close to the Sun, it heats up and spews dust and gases'; 'The dust and gases form a tail that stretches away from the Sun for millions of miles'"
+    },
+    {
+      "citation": "NASA Science, 'Comets: Facts'",
+      "url": "https://science.nasa.gov/solar-system/comets/facts/",
+      "claim": "'Each comet has a frozen part, called a nucleus'; 'The nucleus contains icy chunks, frozen gases with bits of embedded dust'; 'A comet warms up as it nears the Sun and develops an atmosphere, or coma. The Sun's heat causes the comet's ices to change to gases so the coma gets larger'"
+    },
+    {
+      "citation": "European Space Agency, 'Structure of a comet' (2023)",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2023/11/Structure_of_a_comet",
+      "claim": "'When comets return to the inner Solar System, the Sun's heat and radiation brings them to life. They spew out gases and dust, enveloping the solid nucleus in a hazy coma'; 'the comet's tails, which get larger as the comet moves closer to the Sun'; 'Most comets have two tails, which can extend out of the coma for many millions of kilometres'; 'Comet tails point away from the Sun, aligning with the solar wind, with the dust tail curving toward the comet's path'"
+    },
+    {
+      "citation": "Caltech IPAC Cool Cosmos, 'What is a comet?'",
+      "url": "https://coolcosmos.ipac.caltech.edu/ask/178-What-is-a-comet",
+      "claim": "'Comets are basically dusty snowballs which orbit the Sun. They are made of ices ... mixed with dust'; 'Comets have an icy center (nucleus) surrounded by a large cloud of gas and dust (called the coma). The coma is created as the ice in the nucleus is warmed by the Sun and vaporizes'; 'Comets can develop two tails as they travel closer to the Sun: a straight gas tail and a curved dust tail. The gas tail is created by the solar wind, pushing gas away from the comet's coma and pointing straight back from the Sun'; the dust 'forms a curved tail which follows the comet's orbit'"
+    },
+    {
+      "citation": "NASA Space Place, 'What Is a Comet?'",
+      "url": "https://spaceplace.nasa.gov/comets/en/",
+      "claim": "'At the heart of every comet is a solid, frozen core called the nucleus'; 'A comet has two tails that get longer the closer it gets to the Sun'; 'The ion tail always points directly away from the Sun'"
+    }
+  ],
+  "verified": true
+}
