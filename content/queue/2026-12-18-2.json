@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-18",
+  "series": "myth_fact",
+  "topic": "Myth: the five-second rule (bacteria can transfer to dropped food almost instantly, in under a second; Clemson and Rutgers studies; the surface type also changes how many bacteria move over; the rule doesn't hold up)",
+  "hook": "Is dropped food safe within five seconds?",
+  "cover": "THE 5-SECOND RULE?",
+  "script": "Is dropped food safe within five seconds? That's a myth. The five-second rule says germs need time to jump onto food that hits the floor. But in lab tests, scientists found bacteria can move onto dropped food almost instantly, even in less than a second. Two research teams, at Clemson University and Rutgers University, tested it with real foods and real floor surfaces. Both found it isn't just about time: the type of surface also changes how many bacteria move over. So the five-second rule doesn't hold up. Would you still eat it?",
+  "scenes": [
+    {
+      "text": "MYTH: the five-second rule",
+      "visual": "a cookie drops on the floor; a stopwatch starts; MYTH stamp",
+      "seconds": 4
+    },
+    {
+      "text": "Germs need time?",
+      "visual": "cartoon germs slowly walking toward the cookie",
+      "seconds": 4
+    },
+    {
+      "text": "FACT: lab tests say no",
+      "visual": "germs zip onto the cookie the moment it lands; FACT pill; stopwatch under 1 s",
+      "seconds": 6
+    },
+    {
+      "text": "Two research teams",
+      "visual": "two lab cards: CLEMSON and RUTGERS",
+      "seconds": 3
+    },
+    {
+      "text": "Real foods and floors",
+      "visual": "bread and a gummy on tile, wood and carpet swatches",
+      "seconds": 3
+    },
+    {
+      "text": "Surface matters too",
+      "visual": "tile, wood, steel and carpet swatches with different germ counts (no numbers)",
+      "seconds": 5
+    },
+    {
+      "text": "Doesn't hold up",
+      "visual": "the stopwatch with a red X",
+      "seconds": 4
+    }
+  ],
+  "title": "Does the Five-Second Rule Actually Work?",
+  "description": "Myth: food is safe if you pick it up within five seconds. Fact: in lab studies from Clemson University and Rutgers University, bacteria moved onto dropped food almost immediately, sometimes in under a second, and the type of surface changed how many bacteria transferred. The five-second rule doesn't hold up.\n\nSources:\n1. Miranda RC, Schaffner DW. 'Longer Contact Times Increase Cross-Contamination of Enterobacter aerogenes from Surfaces to Food.' Applied and Environmental Microbiology, 2016 (Rutgers University; doi:10.1128/AEM.01838-16). https://doi.org/10.1128/AEM.01838-16\n2. Dawson P, Han I, Cox M, Black C, Simmons L. 'Residence time and food contact time effects on transfer of Salmonella Typhimurium from tile, wood and carpet: testing the five-second rule.' Journal of Applied Microbiology, 2007 (Clemson University; doi:10.1111/j.1365-2672.2006.03171.x). https://doi.org/10.1111/j.1365-2672.2006.03171.x",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#bacteria",
+    "#food"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Miranda RC, Schaffner DW. 'Longer Contact Times Increase Cross-Contamination of Enterobacter aerogenes from Surfaces to Food.' Applied and Environmental Microbiology, 2016 (Rutgers University; doi:10.1128/AEM.01838-16)",
+      "url": "https://doi.org/10.1128/AEM.01838-16",
+      "claim": "'The popular notion of the five-second rule is that food dropped on the floor and left there for <5 s is safe because bacteria need time to transfer'; 'Contact time, food, and surface type all had highly significant effects'; 'other factors, including the nature of the food and the surface, are of equal or greater importance. Some transfer takes place instantaneously, at times of <1 s, disproving the five-second rule'"
+    },
+    {
+      "citation": "Dawson P, Han I, Cox M, Black C, Simmons L. 'Residence time and food contact time effects on transfer of Salmonella Typhimurium from tile, wood and carpet: testing the five-second rule.' Journal of Applied Microbiology, 2007 (Clemson University; doi:10.1111/j.1365-2672.2006.03171.x)",
+      "url": "https://doi.org/10.1111/j.1365-2672.2006.03171.x",
+      "claim": "'Over 99% of bacterial cells were transferred from the tile to the bologna after 5 s'; 'Transfer from carpet to bologna was very low (<0.5%) when compared with the transfer from wood and tile (5-68%)'; 'S. Typhimurium can be transferred to the foods tested almost immediately on contact'"
+    }
+  ],
+  "verified": true
+}
