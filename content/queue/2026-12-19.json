@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-19",
+  "series": "nature_if",
+  "topic": "What if a tornado formed near you? (a violently rotating column of air from a thunderstorm to the ground; most destructive ones come from supercells; the funnel is made visible by water droplets, dust and debris, but some have no visible funnel; not touching the ground means a funnel cloud; winds in the most violent tornadoes can top 200 mph; the US is the world's tornado hotspot)",
+  "hook": "What if a tornado formed near you?",
+  "cover": "WHAT IF A TORNADO FORMED?",
+  "script": "What if a tornado formed near you? A tornado is a violently rotating column of air that reaches from a thunderstorm down to the ground. The most destructive ones come from supercells, giant rotating thunderstorms. You might see a funnel, made visible by water droplets, dust and debris, but some tornadoes have no visible funnel at all. If the funnel doesn't touch the ground, it's only a funnel cloud. In the most violent tornadoes, winds can top 200 miles per hour. And the United States is the world's tornado hotspot.",
+  "scenes": [
+    {
+      "text": "What if a tornado formed near you?",
+      "visual": "open fields under a dark storm; a tornado drops down in the distance",
+      "seconds": 4
+    },
+    {
+      "text": "Rotating column of air",
+      "visual": "a spinning column from a storm cloud to the ground with rotation arrows",
+      "seconds": 5
+    },
+    {
+      "text": "Supercells",
+      "visual": "a huge rotating thunderstorm with a wide rotating base",
+      "seconds": 4
+    },
+    {
+      "text": "Funnel: droplets, dust, debris",
+      "visual": "the funnel fills in with droplets and swirling dust; then a clear invisible-vortex outline",
+      "seconds": 6
+    },
+    {
+      "text": "Not touching? Funnel cloud",
+      "visual": "a funnel hanging from the cloud, not reaching the ground",
+      "seconds": 3
+    },
+    {
+      "text": "Most violent: over 200 mph",
+      "visual": "a speed gauge swings past 200 mph",
+      "seconds": 4
+    },
+    {
+      "text": "United States: hotspot",
+      "visual": "a simple map shape of the United States glowing",
+      "seconds": 3
+    }
+  ],
+  "title": "What If a Tornado Formed Near You?",
+  "description": "A tornado is a violently rotating column of air that reaches from a thunderstorm to the ground, and the most destructive ones come from supercells, giant rotating thunderstorms. Its funnel is made visible by water droplets, dust and debris, though some tornadoes have no visible funnel; a funnel that doesn't touch the ground is a funnel cloud. In the most violent tornadoes, winds can top 200 miles per hour, and the United States is the world's tornado hotspot.\n\nSources:\n1. NOAA National Severe Storms Laboratory, 'Severe Weather 101: Tornado Basics'. https://www.nssl.noaa.gov/education/svrwx101/tornadoes/\n2. NOAA National Severe Storms Laboratory, 'Severe Weather 101: Tornado FAQ'. https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/\n3. UCAR Center for Science Education, 'Tornadoes'. https://scied.ucar.edu/learning-zone/storms/tornadoes\n4. NOAA Storm Prediction Center, 'The Online Tornado FAQ'. https://www.spc.noaa.gov/faq/tornado/\n5. National Geographic, 'Tornadoes, explained'. https://www.nationalgeographic.com/environment/article/tornadoes",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#tornado",
+    "#weather",
+    "#nature"
+  ],
+  "music_mood": "nature",
+  "sources": [
+    {
+      "citation": "NOAA National Severe Storms Laboratory, 'Severe Weather 101: Tornado Basics'",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/",
+      "claim": "'A tornado is a narrow, violently rotating column of air that extends from a thunderstorm to the ground'; 'it is hard to see a tornado unless it forms a condensation funnel made up of water droplets, dust and debris'; 'If it is in contact with the ground it is a tornado; otherwise it is a funnel cloud'; 'The most destructive tornadoes occur from supercells, which are rotating thunderstorms'"
+    },
+    {
+      "citation": "NOAA National Severe Storms Laboratory, 'Severe Weather 101: Tornado FAQ'",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/",
+      "claim": "'It is generally believed that tornadic wind speeds can be as high as 300 mph in the most violent tornadoes'; 'the strongest was 318 mph measured on May 3, 1999'"
+    },
+    {
+      "citation": "UCAR Center for Science Education, 'Tornadoes'",
+      "url": "https://scied.ucar.edu/learning-zone/storms/tornadoes",
+      "claim": "'Debris and dust are kicked up where the narrow end of the funnel touches the ground'; 'If it does not reach the ground, then it is called a funnel cloud'; 'EF5 is the strongest tornado with wind gusts over 200 mph (320 kph)'; 'About 75% of the world's tornadoes occur in the United States'"
+    },
+    {
+      "citation": "NOAA Storm Prediction Center, 'The Online Tornado FAQ'",
+      "url": "https://www.spc.noaa.gov/faq/tornado/",
+      "claim": "'a violently rotating column of air, in contact with the ground, pendant from a cumuliform cloud'; 'It is well-known that a tornado may not have a visible funnel'; 'The most destructive and deadly tornadoes occur from supercells'"
+    },
+    {
+      "citation": "National Geographic, 'Tornadoes, explained'",
+      "url": "https://www.nationalgeographic.com/environment/article/tornadoes",
+      "claim": "'A tornado is a violently rotating column of air that extends from a thunderstorm to the ground'; 'Giant, persistent thunderstorms called supercells spawn the most destructive'; 'the United States is a major hotspot, with the number of tornadoes clocking in at about 1,200 per year'"
+    }
+  ],
+  "verified": true
+}
