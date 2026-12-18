@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-19",
+  "series": "myth_fact",
+  "topic": "Myth: lemmings jump off cliffs in mass suicide (they don't; spread by Disney's 1958 film White Wilderness, whose scene was staged by throwing lemmings off a cliff; lemming numbers boom and crash; when crowded they disperse and many are eaten by predators)",
+  "hook": "Do lemmings jump off cliffs together?",
+  "cover": "DO LEMMINGS JUMP?",
+  "script": "Do lemmings jump off cliffs together? That's a myth. In fact, lemmings don't commit mass suicide. The idea was spread by a 1958 Disney film, White Wilderness, which showed lemmings tumbling off a cliff into the sea. But the scene was staged: the filmmakers threw the lemmings off the cliff. Here's the real story. Lemming numbers boom and then crash. When there are too many, they spread out to find new places to live, and lots of them get eaten by predators along the way. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "MYTH: lemmings jump off cliffs",
+      "visual": "a line of lemmings at a cliff edge; MYTH stamp",
+      "seconds": 4
+    },
+    {
+      "text": "FACT: no mass suicide",
+      "visual": "FACT pill; a lemming with a red X over a cliff icon",
+      "seconds": 3
+    },
+    {
+      "text": "A 1958 Disney film",
+      "visual": "an old film reel and a 1958 calendar card",
+      "seconds": 5
+    },
+    {
+      "text": "Staged by the filmmakers",
+      "visual": "a director's clapperboard with STAGED stamp",
+      "seconds": 4
+    },
+    {
+      "text": "Real story: boom, crash",
+      "visual": "a population line rising high then dropping",
+      "seconds": 4
+    },
+    {
+      "text": "Spread out; predators",
+      "visual": "lemmings fan out across tundra; an owl swoops",
+      "seconds": 6
+    },
+    {
+      "text": "Did you believe it?",
+      "visual": "a lemming looking at the camera; question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "Do Lemmings Really Jump Off Cliffs?",
+  "description": "Myth: lemmings jump off cliffs in mass suicide. Fact: they don't. The idea was spread by Disney's 1958 film White Wilderness, whose cliff scene was staged: the filmmakers threw the lemmings off. In reality, lemming numbers boom and crash; when there are too many, they spread out to new areas, and many are eaten by predators.\n\nSources:\n1. Alaska Department of Fish and Game, 'Lemming Suicide Myth: Disney Film Faked Bogus Behavior' (Alaska Fish & Wildlife News, 2003). https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=56\n2. McGill University Office for Science and Society, 'Lemmings'. https://www.mcgill.ca/oss/node/2587\n3. Smithsonian Magazine, 'Lemmings Do Not Explode or Throw Themselves Off Cliffs'. https://www.smithsonianmag.com/smart-news/lemmings-do-not-explode-or-throw-themselves-cliffs-180953475/\n4. The Nature Conservancy, 'The Myth of Suicidal Lemmings' (2014). https://blog.nature.org/2014/01/23/the-myth-of-suicidal-lemmings/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#mythbusting",
+    "#lemmings",
+    "#animals"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Alaska Department of Fish and Game, 'Lemming Suicide Myth: Disney Film Faked Bogus Behavior' (Alaska Fish & Wildlife News, 2003)",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=wildlifenews.view_article&articles_id=56",
+      "claim": "'Lemmings do not commit mass suicide'; 'In 1958 Walt Disney produced White Wilderness'; 'The lemmings supposedly committing mass suicide by leaping into the ocean were actually thrown off a cliff by the Disney filmmakers'; 'Disney likely confused dispersal with migration'; 'Lemming populations fluctuate enormously based on predators, food, climate and other factors'"
+    },
+    {
+      "citation": "McGill University Office for Science and Society, 'Lemmings'",
+      "url": "https://www.mcgill.ca/oss/node/2587",
+      "claim": "'the idea of the suicidal lemmings is a completely fabricated one. Lemmings do not jump to their doom off of cliffs'; 'In 1958 however, Disney reignited the mystery around lemmings with their documentary White Wilderness. A scene in the film shows lemmings hurling themselves off of a cliff into the sea'; 'lemmings ... experience great population booms, and when a population at a location gets too massive, they will disperse from the site'"
+    },
+    {
+      "citation": "Smithsonian Magazine, 'Lemmings Do Not Explode or Throw Themselves Off Cliffs'",
+      "url": "https://www.smithsonianmag.com/smart-news/lemmings-do-not-explode-or-throw-themselves-cliffs-180953475/",
+      "claim": "'the Norway lemming and the brown lemming have particularly dramatic population booms'; 'In the 1958 academy award-winning Disney documentary called White Wilderness, dozens of lemmings are shown tumbling down a cliff'; 'the mortality can be chalked up to overenthusiastic predators, competition for resources and fatalities from failed stream crossings'"
+    },
+    {
+      "citation": "The Nature Conservancy, 'The Myth of Suicidal Lemmings' (2014)",
+      "url": "https://blog.nature.org/2014/01/23/the-myth-of-suicidal-lemmings/",
+      "claim": "'Lemmings do not commit suicide'; 'lemmings do have population fluctuations. When lemmings are super-abundant, there will be carnage: predators take advantage of the easy food source'; 'Lemmings will also migrate when their populations are high'"
+    }
+  ],
+  "verified": true
+}
