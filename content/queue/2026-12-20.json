@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-20",
+  "series": "space_if",
+  "topic": "What if you stood on Io? (Jupiter's moon, the most volcanically active world in the solar system; tug-of-war between Jupiter's gravity and pulls from Europa and Ganymede; 1:2:4 orbit resonance; oval orbit means Jupiter squeezes and relaxes Io; flexing heats the interior like a bent coat hanger; lava repaves the surface so no impact craters have been seen)",
+  "hook": "What if you stood on Io, Jupiter's wildest moon?",
+  "cover": "WHAT IF YOU STOOD ON IO?",
+  "script": "What if you stood on Io, Jupiter's wildest moon? Well, you'd be on the most volcanically active world in the solar system. So why so restless? Io is caught in a gravity tug-of-war. For every orbit of Ganymede, Europa makes two, and Io makes four. Those timed pulls stretch Io's orbit into an oval, so Jupiter squeezes it, then lets it relax, over and over. That flexing makes heat inside, like bending a wire coat hanger back and forth. And the twist? Lava keeps repaving the surface, so no impact craters have ever been seen on Io. Would you dare?",
+  "scenes": [
+    {
+      "text": "WHAT IF YOU STOOD ON IO?",
+      "visual": "Jupiter planet in the background, small yellow moon Io pops in front with volcano spots",
+      "seconds": 3.5
+    },
+    {
+      "text": "MOST VOLCANICALLY ACTIVE WORLD",
+      "visual": "close-up of Io's yellow surface with several volcano plumes erupting, label pill",
+      "seconds": 4
+    },
+    {
+      "text": "A GRAVITY TUG-OF-WAR",
+      "visual": "Io in the middle, Jupiter on one side and Europa and Ganymede on the other, arrows pulling both ways",
+      "seconds": 3
+    },
+    {
+      "text": "GANYMEDE 1 · EUROPA 2 · IO 4",
+      "visual": "orbit diagram around Jupiter with three moons and lap counters reaching 1, 2 and 4",
+      "seconds": 4.5
+    },
+    {
+      "text": "AN OVAL ORBIT",
+      "visual": "oval orbit around Jupiter, Io stretched near Jupiter and round again far away, squeeze and relax",
+      "seconds": 5
+    },
+    {
+      "text": "FLEXING MAKES HEAT",
+      "visual": "coat hanger wire bending back and forth turning red, Io's interior glowing with heat",
+      "seconds": 4.5
+    },
+    {
+      "text": "LAVA REPAVES IT: NO CRATERS SEEN",
+      "visual": "lava flows spread over the surface, a crater outline gets covered, red X over crater",
+      "seconds": 5
+    },
+    {
+      "text": "WOULD YOU DARE?",
+      "visual": "Io with glowing volcanoes and Jupiter rising behind, question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "What If You Stood on Io, Jupiter's Volcano Moon?",
+  "description": "Io, one of Jupiter's moons, is the most volcanically active world in the solar system. Its orbit is locked in a 1:2:4 rhythm with Europa and Ganymede, so Jupiter's gravity squeezes and relaxes it over and over, heating its interior, and lava repaves the surface so fast that no impact craters have been seen.\n\nSources:\n1. NASA Science, \"Io\" (Jupiter Moons). https://science.nasa.gov/jupiter/jupiter-moons/io/\n2. NASA Jet Propulsion Laboratory, \"Scientists to Io: Volcanoes are in the Wrong Spot\", 2013. https://www.jpl.nasa.gov/news/scientists-to-io-volcanoes-are-in-the-wrong-spot\n3. California Institute of Technology, \"Jupiter's Moon Io has been Volcanically Active for Billions of Years\", 2024. https://www.caltech.edu/about/news/jupiters-moon-io-has-been-volcanically-active-for-billions-of-years\n4. Williams, D.A., et al., Geologic Map of Io, U.S. Geological Survey Scientific Investigations Map 3168, 2011. https://www.usgs.gov/maps/geologic-map-io-0\n5. McEwen, A., de Kleer, K., Park, R., \"Does Io Have a Magma Ocean?\", Eos (American Geophysical Union), 2019. https://eos.org/features/does-io-have-a-magma-ocean",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#jupiter",
+    "#io",
+    "#volcanoes"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Science, \"Io\" (Jupiter Moons)",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
+      "claim": "Io is the most volcanically active world in the solar system; it is caught in a tug-of-war between Jupiter's massive gravity and timed pulls from Europa and Ganymede; volcanic deposits resurface Io faster than comets and asteroids can mark it with large craters"
+    },
+    {
+      "citation": "NASA Jet Propulsion Laboratory, \"Scientists to Io: Volcanoes are in the Wrong Spot\", 2013",
+      "url": "https://www.jpl.nasa.gov/news/scientists-to-io-volcanoes-are-in-the-wrong-spot",
+      "claim": "Io completes two orbits every time Europa finishes one, and four for each one Ganymede makes; this distorts Io's orbit into an oval; Jupiter deforms Io as it gets closer and the moon relaxes as it moves away; the flexing creates friction and heat, like repeatedly bending a wire coat hanger; volcanoes continually resurface Io so impact craters have disappeared"
+    },
+    {
+      "citation": "California Institute of Technology, \"Jupiter's Moon Io has been Volcanically Active for Billions of Years\", 2024",
+      "url": "https://www.caltech.edu/about/news/jupiters-moon-io-has-been-volcanically-active-for-billions-of-years",
+      "claim": "Io is the most volcanically active place in the solar system; it is gravitationally squeezed by Jupiter during its orbit; Laplace resonance: for every orbit of Ganymede, Europa completes two and Io four; the moons' pulls force elliptical orbits that let Jupiter's gravity heat Io's interior"
+    },
+    {
+      "citation": "Williams, D.A., et al., Geologic Map of Io, U.S. Geological Survey Scientific Investigations Map 3168, 2011",
+      "url": "https://www.usgs.gov/maps/geologic-map-io-0",
+      "claim": "Io is the most volcanically active object in the Solar System; there is a lack of impact craters on Io in any spacecraft images at any resolution, because of high resurfacing by active volcanism"
+    },
+    {
+      "citation": "McEwen, A., de Kleer, K., Park, R., \"Does Io Have a Magma Ocean?\", Eos (American Geophysical Union), 2019",
+      "url": "https://eos.org/features/does-io-have-a-magma-ocean",
+      "claim": "Each time Ganymede orbits Jupiter once, Europa completes two orbits and Io four (1:2:4 resonance); changing gravitational pull reshapes the moon each orbit and generates friction and heat inside"
+    }
+  ],
+  "verified": true
+}
