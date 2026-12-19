@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-20",
+  "series": "myth_fact",
+  "topic": "Myth: humans evolved from chimpanzees (we did not evolve from any ape alive today; chimps and bonobos are our closest living relatives; both lines came from a common ancestor species millions of years ago and kept evolving after the split; DNA letters differ by only about 1.2%; human evolution was not a straight line: many other human species, only Homo sapiens survived)",
+  "hook": "Did humans evolve from chimpanzees?",
+  "cover": "FROM CHIMPS TO HUMANS?",
+  "script": "Did humans evolve from chimpanzees? That's a myth. We didn't evolve from chimps, or from any ape alive today. Chimps and bonobos are our closest living relatives, more like cousins. Millions of years ago, we shared a common ancestor species. Then the family split, and both lines kept evolving in their own way. That's why we're so similar: our DNA letters differ by only about 1.2 percent. And the twist? Our own branch was never a straight line. It held many other human species, and only we survived. So chimps aren't our grandparents. They're our cousins.",
+  "scenes": [
+    {
+      "text": "MYTH: HUMANS EVOLVED FROM CHIMPS",
+      "visual": "classic chimp-to-human arrow with a MYTH pill and a red X",
+      "seconds": 3
+    },
+    {
+      "text": "FACT: NOT FROM ANY APE ALIVE TODAY",
+      "visual": "FACT pill, chimp face and human face side by side with a crossed-out arrow between them",
+      "seconds": 4
+    },
+    {
+      "text": "CLOSEST LIVING RELATIVES",
+      "visual": "chimp and bonobo faces next to a human face, linked as cousins",
+      "seconds": 3.5
+    },
+    {
+      "text": "A COMMON ANCESTOR, MILLIONS OF YEARS AGO",
+      "visual": "family tree trunk with a grey common ancestor at the root and a timeline",
+      "seconds": 3.5
+    },
+    {
+      "text": "THE FAMILY SPLIT",
+      "visual": "tree branch splits in two, chimp line and human line both growing upward",
+      "seconds": 4
+    },
+    {
+      "text": "DNA: ABOUT 1.2% DIFFERENT",
+      "visual": "dna double helix strip of letters with about 1 in 100 letters highlighted",
+      "seconds": 4.5
+    },
+    {
+      "text": "OUR BRANCH: NOT A STRAIGHT LINE",
+      "visual": "a straight march line gets a red X, replaced by a branching bush",
+      "seconds": 3
+    },
+    {
+      "text": "MANY HUMAN SPECIES, ONLY WE SURVIVED",
+      "visual": "bush with many twig tips fading out, only one bright tip remains",
+      "seconds": 4
+    },
+    {
+      "text": "COUSINS, NOT GRANDPARENTS",
+      "visual": "chimp and human faces side by side as cousins on a family tree",
+      "seconds": 3
+    }
+  ],
+  "title": "Did Humans Really Evolve From Chimpanzees?",
+  "description": "Myth: humans evolved from chimpanzees. Fact: we did not evolve from any ape alive today; chimps and bonobos are our closest living relatives, and both lines evolved from a common ancestor species that lived millions of years ago. Our DNA letters differ by only about 1.2 percent, and our own branch held many other human species, of which only we survived.\n\nSources:\n1. Smithsonian National Museum of Natural History, Human Origins Program, \"Frequently Asked Questions\". https://humanorigins.si.edu/education/frequently-asked-questions\n2. Smithsonian National Museum of Natural History, Human Origins Program, \"Genetics\". https://humanorigins.si.edu/evidence/genetics\n3. University of California Museum of Paleontology, Understanding Evolution, \"Human evolution\". https://evolution.berkeley.edu/human-evolution\n4. Chimpanzee Sequencing and Analysis Consortium, \"Initial sequence of the chimpanzee genome and comparison with the human genome\", Nature 437:69-87, 2005, doi:10.1038/nature04072. https://www.nature.com/articles/nature04072",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#evolution",
+    "#chimpanzee",
+    "#mythbusting"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Smithsonian National Museum of Natural History, Human Origins Program, \"Frequently Asked Questions\"",
+      "url": "https://humanorigins.si.edu/education/frequently-asked-questions",
+      "claim": "Humans are not descended from monkeys or any other primate living today; we share a common ape ancestor with chimpanzees; humans and chimpanzees evolved differently from that same ancestor; human evolution did not proceed in a straight line but branched like a bush; several early human species lived at the same time and Homo sapiens is the only survivor"
+    },
+    {
+      "citation": "Smithsonian National Museum of Natural History, Human Origins Program, \"Genetics\"",
+      "url": "https://humanorigins.si.edu/evidence/genetics",
+      "claim": "Our closest living biological relatives are chimpanzees and bonobos; we did not evolve directly from any primates living today; our species and chimpanzees diverged from a common ancestor species; the chimpanzee genome differs from ours by about 1.2%"
+    },
+    {
+      "citation": "University of California Museum of Paleontology, Understanding Evolution, \"Human evolution\"",
+      "url": "https://evolution.berkeley.edu/human-evolution",
+      "claim": "Chimpanzees and humans are each other's closest living relative; about six million years ago the chimpanzee lineage and our own split; the hominid lineage did not march in a straight line to Homo sapiens but gave rise to many other, now extinct, hominids; other Homo species went extinct, leaving only modern humans"
+    },
+    {
+      "citation": "Chimpanzee Sequencing and Analysis Consortium, \"Initial sequence of the chimpanzee genome and comparison with the human genome\", Nature 437:69-87, 2005, doi:10.1038/nature04072",
+      "url": "https://www.nature.com/articles/nature04072",
+      "claim": "Human and chimpanzee species diverged from our common ancestor and genetic differences accumulated since; single-nucleotide substitutions occur at a mean rate of 1.23% between the human and chimpanzee genomes"
+    }
+  ],
+  "verified": true
+}
