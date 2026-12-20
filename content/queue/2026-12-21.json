@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-21",
+  "series": "body_if",
+  "topic": "What happens to your body when you shiver? (the hypothalamus works like a thermostat; blood vessels in the skin narrow to keep heat in, so cold skin can look pale; the brain signals muscles to contract again and again; the muscle work uses energy and releases heat; at extremely low body temperatures shivering may stop)",
+  "hook": "What happens to your body when you shiver?",
+  "cover": "WHY DO YOU SHIVER?",
+  "script": "What happens to your body when you shiver? It starts in your brain. A small area called the hypothalamus works like a thermostat, and when your body gets too cold, it acts. The blood vessels in your skin narrow, so less warm blood reaches the surface, which is why cold skin can look pale. Your brain also sends signals to your muscles, so they contract again and again, fast. That's shivering. All that muscle work uses energy and releases heat, warming you up. But here's the twist: at extremely low body temperatures, shivering may stop. Did you know that one?",
+  "scenes": [
+    {
+      "text": "WHAT HAPPENS WHEN YOU SHIVER?",
+      "visual": "person shivering in falling snow, teeth chattering, shake lines",
+      "seconds": 3
+    },
+    {
+      "text": "IT STARTS IN YOUR BRAIN",
+      "visual": "brain glowing on a cold blue background",
+      "seconds": 2.5
+    },
+    {
+      "text": "HYPOTHALAMUS = THERMOSTAT",
+      "visual": "small highlighted spot in the brain, next to a thermostat dial turning to cold",
+      "seconds": 4.5
+    },
+    {
+      "text": "SKIN BLOOD VESSELS NARROW",
+      "visual": "cross-section of skin with a blood vessel that narrows, fewer red cells flow",
+      "seconds": 3.5
+    },
+    {
+      "text": "CAN LOOK PALE",
+      "visual": "a hand fades from warm pink to pale",
+      "seconds": 3
+    },
+    {
+      "text": "SIGNALS TO YOUR MUSCLES",
+      "visual": "nerve signals zip from the brain down to a muscle",
+      "seconds": 4
+    },
+    {
+      "text": "THAT'S SHIVERING",
+      "visual": "muscle contracts and relaxes rapidly, person shaking",
+      "seconds": 2
+    },
+    {
+      "text": "MUSCLE WORK RELEASES HEAT",
+      "visual": "muscle with energy sparks and warm heat waves rising, thermometer rising a little",
+      "seconds": 4
+    },
+    {
+      "text": "EXTREMELY COLD? SHIVERING MAY STOP",
+      "visual": "thermometer very low, the shaking muscle goes still, warning sign",
+      "seconds": 5
+    }
+  ],
+  "title": "What Happens to Your Body When You Shiver?",
+  "description": "When you get cold, the hypothalamus in your brain acts like a thermostat: blood vessels in the skin narrow to keep heat in, and your brain signals your muscles to contract again and again, which releases heat. That's shivering. But at extremely low body temperatures, shivering may stop.\n\nSources:\n1. OpenStax, Anatomy and Physiology 2e, Rice University, 2022: sections 1.5 Homeostasis, 5.3 Functions of the Integumentary System, 24.6 Energy and Heat Balance. https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis\n2. OpenStax, Anatomy and Physiology 2e, 5.3 Functions of the Integumentary System. https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system\n3. OpenStax, Anatomy and Physiology 2e, 24.6 Energy and Heat Balance. https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance\n4. UPMC (University of Pittsburgh Medical Center) HealthBeat, \"Staying Warm in Cold Weather – Thanks to Your Brain\", 2013. https://www.upmc.com/healthbeat/brain-health/your-brain-and-cold-weather\n5. Morrison, S.F., Nakamura, K., Madden, C.J., \"Central control of thermogenesis in mammals\", Experimental Physiology 93(7):773-797, 2008, doi:10.1113/expphysiol.2007.041848. https://doi.org/10.1113/expphysiol.2007.041848\n6. MedlinePlus (U.S. National Library of Medicine), \"Hypothermia\". https://medlineplus.gov/ency/article/000038.htm",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#biology",
+    "#cold"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "OpenStax, Anatomy and Physiology 2e, 1.5 Homeostasis, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+      "claim": "The brain triggers random signals to skeletal muscles, causing them to contract and producing shivering; the muscle contractions of shivering release heat while using up ATP"
+    },
+    {
+      "citation": "OpenStax, Anatomy and Physiology 2e, 5.3 Functions of the Integumentary System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system",
+      "claim": "When body temperatures drop, the arterioles constrict to minimize heat loss; the reduced circulation can give the skin a whitish hue"
+    },
+    {
+      "citation": "OpenStax, Anatomy and Physiology 2e, 24.6 Energy and Heat Balance",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance",
+      "claim": "The hypothalamus is the master switch that works as a thermostat; below the set core temperature it can initiate shivering to generate heat"
+    },
+    {
+      "citation": "UPMC (University of Pittsburgh Medical Center) HealthBeat, \"Staying Warm in Cold Weather – Thanks to Your Brain\", 2013",
+      "url": "https://www.upmc.com/healthbeat/brain-health/your-brain-and-cold-weather",
+      "claim": "The hypothalamus controls thermoregulation; in the cold the brain signals muscles to shake rapidly, which generates heat and warms the body; blood flow to the skin is lessened, so skin goes pale; if the body becomes too cold it will stop shivering"
+    },
+    {
+      "citation": "Morrison, S.F., Nakamura, K., Madden, C.J., \"Central control of thermogenesis in mammals\", Experimental Physiology 93(7):773-797, 2008, doi:10.1113/expphysiol.2007.041848",
+      "url": "https://doi.org/10.1113/expphysiol.2007.041848",
+      "claim": "Shivering in skeletal muscle is one of the primary sources of neurally regulated heat production; cold signals from skin thermoreceptors reach the preoptic area and hypothalamus, which drive the motor circuits for heat production"
+    },
+    {
+      "citation": "MedlinePlus (U.S. National Library of Medicine), \"Hypothermia\"",
+      "url": "https://medlineplus.gov/ency/article/000038.htm",
+      "claim": "Symptoms of hypothermia include pale, cold skin and shivering that cannot be controlled, although at extremely low body temperatures, shivering may stop"
+    }
+  ],
+  "verified": true
+}
