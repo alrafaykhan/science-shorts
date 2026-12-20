@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-21",
+  "series": "myth_fact",
+  "topic": "Myth: all bees die after they sting you (honey bees have barbed stingers that get stuck and are pulled out of their body, so they die, and the stinger keeps pumping venom; bumble bees have smooth stingers and can sting again and again; a stinger is a modified egg-laying tube, so only female bees can sting and male bees can't sting at all)",
+  "hook": "Do all bees die after they sting you?",
+  "cover": "DO ALL BEES DIE AFTER STINGING?",
+  "script": "Do all bees die after they sting you? That's a myth. The famous one-sting bee is the honey bee. Her stinger has tiny barbs, so it gets stuck in your skin. When she flies off, the stinger is pulled out of her body, and she later dies. It even keeps pumping venom. But bumble bees have smooth stingers, so they can sting again and again. And the twist? A stinger is actually a modified egg-laying tube. So only female bees can sting, and male bees can't sting at all. Did you know that one?",
+  "scenes": [
+    {
+      "text": "MYTH: ALL BEES DIE AFTER STINGING",
+      "visual": "bee with a MYTH pill and a red X",
+      "seconds": 3
+    },
+    {
+      "text": "FACT: THE HONEY BEE IS THE ONE",
+      "visual": "FACT pill and a striped honey bee",
+      "seconds": 3
+    },
+    {
+      "text": "TINY BARBS GET STUCK",
+      "visual": "close-up of a barbed stinger hooked in a skin surface",
+      "seconds": 3.5
+    },
+    {
+      "text": "STINGER PULLED OUT: SHE LATER DIES",
+      "visual": "honey bee flies off leaving the stinger in the skin",
+      "seconds": 4.5
+    },
+    {
+      "text": "KEEPS PUMPING VENOM",
+      "visual": "venom sac on the stuck stinger pulsing",
+      "seconds": 2.5
+    },
+    {
+      "text": "BUMBLE BEES: SMOOTH STINGER",
+      "visual": "fuzzy bumble bee with a smooth stinger, sting count rising",
+      "seconds": 4
+    },
+    {
+      "text": "A MODIFIED EGG-LAYING TUBE",
+      "visual": "stinger shown as an egg-laying tube with an egg",
+      "seconds": 3.5
+    },
+    {
+      "text": "MALE BEES CAN'T STING",
+      "visual": "male bee with no stinger, female bee with stinger",
+      "seconds": 4
+    },
+    {
+      "text": "DID YOU KNOW?",
+      "visual": "bee with a question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "Do All Bees Really Die After They Sting You?",
+  "description": "Myth: all bees die after they sting you. Fact: honey bees have barbed stingers that get stuck and are pulled out of their body, so they die, but bumble bees have smooth stingers and can sting again and again. And because a stinger is a modified egg-laying tube, only female bees can sting.\n\nSources:\n1. University of Wisconsin-Madison, Department of Entomology, Wisconsin Bumble Bees, \"Bumble Bee FAQ\". https://wisconsinbumblebees.entomology.wisc.edu/bumble-bee-faq/\n2. University of Illinois, BeeSpotter, \"Bee Stings\". https://beespotter.mste.illinois.edu/topics/stings/\n3. Dorey, J., University of Wollongong, \"Most bees don't die after stinging - and other surprising bee facts\", 2024. https://www.uow.edu.au/media/2024/most-bees-dont-die-after-stinging---and-other-surprising-beefacts.php\n4. University of California Agriculture and Natural Resources, Bug Squad, \"Why Do Honey Bees Die When They Sting\" (Eric Mussen, UC Davis), 2014. https://ucanr.edu/blog/bug-squad/article/why-do-honey-bees-die-when-they-sting\n5. UC Statewide IPM Program, Pest Notes: Bee and Wasp Stings (Mussen), Publication 7449. https://ipm.ucanr.edu/PMG/PESTNOTES/pn7449.html",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#bees",
+    "#insects",
+    "#mythbusting"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "University of Wisconsin-Madison, Department of Entomology, Wisconsin Bumble Bees, \"Bumble Bee FAQ\"",
+      "url": "https://wisconsinbumblebees.entomology.wisc.edu/bumble-bee-faq/",
+      "claim": "Bumble bees do not die after they sting: a common myth that stems from honey bee biology; honey bee stingers are barbed, get stuck and are pulled out of their body when they fly away; bumble bee stingers are smooth so they can sting repeatedly; the stinger is a modified egg-laying device (ovipositor); only female bees can sting, males lack an ovipositor"
+    },
+    {
+      "citation": "University of Illinois, BeeSpotter, \"Bee Stings\"",
+      "url": "https://beespotter.mste.illinois.edu/topics/stings/",
+      "claim": "Honey bees, unlike bumble bees, can sting only one time because their stinger becomes detached after insertion; the honey bee stinger is barbed while the bumble bee stinger is smooth and allows for repeated stings; a honey bee stinger continually releases venom after it is detached; the bee stinger is a modified ovipositor, so males do not have stingers"
+    },
+    {
+      "citation": "Dorey, J., University of Wollongong, \"Most bees don't die after stinging - and other surprising bee facts\", 2024",
+      "url": "https://www.uow.edu.au/media/2024/most-bees-dont-die-after-stinging---and-other-surprising-beefacts.php",
+      "claim": "Honey bees die after they sting because of their barbed stingers: the bee leaves the stinger embedded in your skin, flies off, and later dies from her wound, while the stinger keeps pumping venom; most bee species lack the barbs and can sting many times; stingers are modified egg-laying tubes, and male bees of all species lack stingers"
+    },
+    {
+      "citation": "University of California Agriculture and Natural Resources, Bug Squad, \"Why Do Honey Bees Die When They Sting\" (Eric Mussen, UC Davis), 2014",
+      "url": "https://ucanr.edu/blog/bug-squad/article/why-do-honey-bees-die-when-they-sting",
+      "claim": "A honey bee cannot remove its barbed stinger without yanking out its abdominal tissue; the worker bee dies when it stings; the drone (male) has no stinger; muscles pump venom from the venom sac"
+    },
+    {
+      "citation": "UC Statewide IPM Program, Pest Notes: Bee and Wasp Stings (Mussen), Publication 7449",
+      "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7449.html",
+      "claim": "The stinger is a modified egg-laying apparatus, so only females can sting; a honey bee's stinger usually remains in the skin because it is barbed, and venom continues to enter the skin from it"
+    }
+  ],
+  "verified": true
+}
