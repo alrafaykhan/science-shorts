@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-22",
+  "series": "body_if",
+  "topic": "What happens to your body when you cut an onion? (cutting breaks open the onion's cells and releases an enzyme that reacts with sulfur compounds, making an irritating gas, the tear factor; it drifts through the air to your eyes; nerves in the eye surface detect it and signal the tear glands to make tears that wash it away; thought to be the onion's defense against animals; the enzyme that makes the tear gas was discovered in 2002)",
+  "hook": "What happens to you when you cut an onion?",
+  "cover": "WHY DO ONIONS MAKE YOU CRY?",
+  "script": "What happens to you when you cut an onion? Your eyes sting, then fill with tears. Cutting breaks open the onion's cells and releases an enzyme. It reacts with sulfur compounds to make an irritating gas, the tear factor. That gas drifts up through the air to your eyes. Nerves in the surface of your eye detect it and signal your tear glands, which make tears to wash it away. Scientists think it's the onion's defense against animals that bite it. And the twist? The enzyme that makes the tear gas was only discovered in 2002.",
+  "scenes": [
+    {
+      "text": "WHY DO ONIONS MAKE YOU CRY?",
+      "visual": "knife slicing an onion on a cutting board",
+      "seconds": 3
+    },
+    {
+      "text": "EYES STING, THEN TEARS",
+      "visual": "person's watery eyes with tear drops",
+      "seconds": 3
+    },
+    {
+      "text": "CUTTING BREAKS ONION CELLS",
+      "visual": "close-up grid of onion cells splitting open, enzyme dots spilling out",
+      "seconds": 3.5
+    },
+    {
+      "text": "REACTS WITH SULFUR: TEAR GAS",
+      "visual": "enzyme pac shapes meet yellow sulfur molecules and make a green gas cloud",
+      "seconds": 4
+    },
+    {
+      "text": "DRIFTS UP TO YOUR EYES",
+      "visual": "wavy gas cloud rising from the board up to the eyes",
+      "seconds": 3
+    },
+    {
+      "text": "NERVES DETECT IT",
+      "visual": "eye close-up: nerve sparks at the surface, signal runs to the tear gland",
+      "seconds": 4.5
+    },
+    {
+      "text": "WASH IT AWAY",
+      "visual": "tears flow across the eye and wash gas particles off",
+      "seconds": 2.5
+    },
+    {
+      "text": "THE ONION'S DEFENSE",
+      "visual": "onion with a shield pushing away a nibbling bug",
+      "seconds": 3.5
+    },
+    {
+      "text": "TEAR GAS ENZYME FOUND IN 2002",
+      "visual": "calendar showing 2002 next to a magnifying glass on an enzyme",
+      "seconds": 4
+    }
+  ],
+  "title": "What Happens to Your Body When You Cut an Onion?",
+  "description": "Cutting an onion breaks open its cells and releases an enzyme that reacts with sulfur compounds, making an irritating gas called the tear factor. When it reaches your eyes, nerves detect it and signal your tear glands to make tears that wash it away. The special enzyme that makes this tear gas was only discovered in 2002.\n\nSources:\n1. Burnham, P.M., \"Propanethial S-oxide: the lachrymatory factor in onions\", Molecule of the Month, School of Chemistry, University of Bristol, September 2007. https://www.chm.bris.ac.uk/motm/pso/psoh.htm\n2. McGill University Office for Science and Society, \"Why do onions make us cry?\". https://www.mcgill.ca/oss/node/1487\n3. Imai, S., et al., \"Plant biochemistry: an onion enzyme that makes the eyes water\", Nature 419:685, 2002, doi:10.1038/419685a. https://doi.org/10.1038/419685a",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#chemistry",
+    "#onions"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "Burnham, P.M., \"Propanethial S-oxide: the lachrymatory factor in onions\", Molecule of the Month, School of Chemistry, University of Bristol, September 2007",
+      "url": "https://www.chm.bris.ac.uk/motm/pso/psoh.htm",
+      "claim": "Cells are broken open as the onion is cut, releasing the enzyme alliinase, which reacts with a sulfur-containing compound; propanethial S-oxide, the lachrymatory (tear) factor, is released into the air; when it contacts the surface of the eye (cornea) it is detected by the nervous system and triggers the tear glands, and tears are produced to dilute it; it is thought onions produce it to protect themselves from herbivores; scientists in Japan identified the enzyme lachrymatory-factor synthase five years before this 2007 article"
+    },
+    {
+      "citation": "McGill University Office for Science and Society, \"Why do onions make us cry?\"",
+      "url": "https://www.mcgill.ca/oss/node/1487",
+      "claim": "Tissue damage unleashes chemical reactions: a sulfur compound reacts with enzymes to form a gaseous sulfur-containing lachrymatory factor; the vapour is dispersed through the air and comes into contact with our eyes; a message is sent to the tear gland and tears are produced to rid the eyes of the painful substance; the process is a chemical defense the plant evolved to ward off pests"
+    },
+    {
+      "citation": "Imai, S., et al., \"Plant biochemistry: an onion enzyme that makes the eyes water\", Nature 419:685, 2002, doi:10.1038/419685a",
+      "url": "https://doi.org/10.1038/419685a",
+      "claim": "Discovery (2002, House Foods Corporation, Japan) of the onion enzyme that makes the eyes water, lachrymatory-factor synthase"
+    }
+  ],
+  "verified": true
+}
