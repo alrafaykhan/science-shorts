@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-22",
+  "series": "myth_fact",
+  "topic": "Myth: swallowed gum stays in your stomach for seven years (the body can't digest the gum base but absorbs the sugar and sweeteners; like seeds and corn, the gut pushes it along until it comes out in poop; in rare cases swallowing a lot of gum, mostly young kids, can block the gut)",
+  "hook": "Does swallowed gum stay inside you for seven years?",
+  "cover": "GUM STAYS 7 YEARS?",
+  "script": "Does swallowed gum stay inside you for seven years? That's a myth. Here's what really happens. Your body can't digest the gum base, but it does absorb the sugar and other sweeteners. The rest gets the same treatment as other things you can't digest, like seeds and corn. The muscles of your gut keep pushing it along, until it comes out in your poop. So there's no seven-year gum ball. But here's the twist: in rare cases, swallowing a lot of gum, mostly by young kids, can block the gut. Did you believe this one?",
+  "scenes": [
+    {
+      "text": "MYTH: GUM STAYS 7 YEARS",
+      "visual": "stomach with a gum wad and a 7-year calendar, MYTH pill, red X",
+      "seconds": 3.5
+    },
+    {
+      "text": "FACT: BODY CAN'T DIGEST THE BASE",
+      "visual": "FACT pill; gum wad in the stomach, enzymes bounce off it",
+      "seconds": 4
+    },
+    {
+      "text": "SUGAR AND SWEETENERS ABSORBED",
+      "visual": "sugar dots leave the gum and pass into the body",
+      "seconds": 3
+    },
+    {
+      "text": "SAME AS SEEDS AND CORN",
+      "visual": "gum next to seeds and corn kernels that also pass through",
+      "seconds": 3.5
+    },
+    {
+      "text": "GUT MUSCLES PUSH IT ALONG",
+      "visual": "winding gut tube squeezing a gum blob along",
+      "seconds": 4.5
+    },
+    {
+      "text": "NO SEVEN-YEAR GUM BALL",
+      "visual": "calendar with red X",
+      "seconds": 3
+    },
+    {
+      "text": "RARE: A LOT OF GUM CAN BLOCK THE GUT",
+      "visual": "many gum pieces clumping in a gut tube with a warning sign",
+      "seconds": 5
+    },
+    {
+      "text": "DID YOU BELIEVE IT?",
+      "visual": "gum bubble with a question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "Does Swallowed Gum Really Stay in You for 7 Years?",
+  "description": "Myth: swallowed gum stays in your stomach for seven years. Fact: your body can't digest the gum base, but it absorbs the sugar and sweeteners, and your gut pushes the rest along until it comes out, just like seeds and corn. Only in rare cases, mostly in young kids who swallow a lot of gum, can it block the gut.\n\nSources:\n1. Duke Health, \"Myth or Fact: It Takes Seven Years to Digest Chewing Gum\" (Nancy McGreal, MD, Duke gastroenterologist), 2013. https://www.dukehealth.org/blog/myth-or-fact-it-takes-seven-years-digest-chewing-gum\n2. Nemours KidsHealth, \"Swallowed Gum\". https://kidshealth.org/en/parents/swallowed-gum.html\n3. Labos, C., \"Gum and the 7 Year Myth\", McGill University Office for Science and Society, 2019. https://www.mcgill.ca/oss/node/7987\n4. McVean, A., \"What happens when you swallow chewing gum?\", McGill University Office for Science and Society, 2023. https://www.mcgill.ca/oss/node/9574",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#digestion",
+    "#mythbusting"
+  ],
+  "music_mood": "playful",
+  "sources": [
+    {
+      "citation": "Duke Health, \"Myth or Fact: It Takes Seven Years to Digest Chewing Gum\" (Nancy McGreal, MD, Duke gastroenterologist), 2013",
+      "url": "https://www.dukehealth.org/blog/myth-or-fact-it-takes-seven-years-digest-chewing-gum",
+      "claim": "It is not likely that gum stays seven years; the gum base is insoluble, just like the fiber of raw vegetables, corn, popcorn kernels and seeds; our bodies do not have digestive enzymes to break down gum base; gum travels the same path as other food"
+    },
+    {
+      "citation": "Nemours KidsHealth, \"Swallowed Gum\"",
+      "url": "https://kidshealth.org/en/parents/swallowed-gum.html",
+      "claim": "The myth about swallowed gum staying in the stomach for seven years isn't true; the body can absorb sweeteners like sugar, but the digestive system can't digest the gum resin; the normal pushing (peristaltic) actions of the gut move it through until it comes out in poop; in rare cases swallowing a large mass of gum, or many pieces over a short time, can block the digestive tract, and young children are most likely to be affected"
+    },
+    {
+      "citation": "Labos, C., \"Gum and the 7 Year Myth\", McGill University Office for Science and Society, 2019",
+      "url": "https://www.mcgill.ca/oss/node/7987",
+      "claim": "Chewing gum will not stay in your intestine for 7 years; it is not broken down or absorbed like most food; nuts, seeds, beans and corn also go undigested and simply pass through; rare reports of gum causing intestinal blockage, when children regularly swallow their gum"
+    },
+    {
+      "citation": "McVean, A., \"What happens when you swallow chewing gum?\", McGill University Office for Science and Society, 2023",
+      "url": "https://www.mcgill.ca/oss/node/9574",
+      "claim": "The seven-year idea is more fiction than fact; digestible parts like the sugar in gum are broken down; blockages from gum have typically been in people who chew a lot of gum and swallow it all"
+    }
+  ],
+  "verified": true
+}
