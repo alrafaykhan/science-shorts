@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-23",
+  "series": "myth_fact",
+  "topic": "Myth: the North Star is the brightest star in the sky (the brightest star in the night sky is Sirius; Polaris isn't especially bright; it's famous for sitting almost exactly above Earth's North Pole, lined up with Earth's spin axis; the axis wobbles like a spinning top over about 26,000 years, so the North Star changes, and in thousands of years the bright star Vega will take over)",
+  "hook": "Is the North Star the brightest star?",
+  "cover": "IS THE NORTH STAR BRIGHTEST?",
+  "script": "Is the North Star the brightest star in the sky? That's a myth. Sirius is the brightest star in our night sky. Polaris, the North Star, isn't especially bright at all. It's famous for where it sits: almost exactly above Earth's North Pole, lined up with the axis our planet spins around. But here's the twist. Earth's axis slowly wobbles, like a spinning top, over about 26,000 years. So the North Star changes. Thousands of years from now, the bright star Vega will take its place. Did you think it was the brightest?",
+  "scenes": [
+    {
+      "text": "MYTH: THE NORTH STAR IS THE BRIGHTEST",
+      "visual": "night sky with one star labelled NORTH STAR, MYTH pill, red X",
+      "seconds": 3.5
+    },
+    {
+      "text": "FACT: IT'S SIRIUS",
+      "visual": "FACT pill, very bright twinkling star labelled SIRIUS",
+      "seconds": 3
+    },
+    {
+      "text": "POLARIS: NOT ESPECIALLY BRIGHT",
+      "visual": "small modest star labelled POLARIS, compared with bright Sirius",
+      "seconds": 3.5
+    },
+    {
+      "text": "ALMOST EXACTLY ABOVE THE POLE",
+      "visual": "planet Earth spinning on its axis, the axis line points up to Polaris",
+      "seconds": 5
+    },
+    {
+      "text": "TWIST: A SLOW WOBBLE, ABOUT 26,000 YEARS",
+      "visual": "Earth's axis traces a slow circle like a spinning top",
+      "seconds": 5
+    },
+    {
+      "text": "THE NORTH STAR CHANGES",
+      "visual": "the axis pointer slides away from Polaris along a circle of stars",
+      "seconds": 2.5
+    },
+    {
+      "text": "THOUSANDS OF YEARS ON: VEGA",
+      "visual": "bright star Vega lights up where the circle arrives",
+      "seconds": 4
+    },
+    {
+      "text": "DID YOU THINK SO?",
+      "visual": "night sky with a question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "Is the North Star Really the Brightest Star?",
+  "description": "Myth: the North Star is the brightest star in the sky. Fact: the brightest star in the night sky is Sirius; Polaris isn't especially bright, but it sits almost exactly above Earth's North Pole. Earth's axis slowly wobbles over about 26,000 years, so in thousands of years the bright star Vega will become the North Star.\n\nSources:\n1. NASA Science, \"What is the North Star and How Do You Find It?\", 2021 (updated 2024). https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/\n2. NASA Astronomy Picture of the Day, \"Sirius: The Brightest Star in the Night\", 2000 June 11; \"Polaris: The North Star\", 1999 October 6. https://apod.nasa.gov/apod/ap000611.html\n3. StarDate (University of Texas McDonald Observatory), \"Sirius\", 2018. https://stardate.org/astro-guide/sirius\n4. StarDate (University of Texas McDonald Observatory), \"Future North Poles\", 2020. https://stardate.org/?p=17123\n5. StarDate (University of Texas McDonald Observatory), Astro Glossary, \"Pole Star\". https://stardate.org/astro-glossary/keyword/pole-star\n6. NASA APOD, \"Polaris: The North Star\", 1999. https://apod.nasa.gov/apod/ap991006.html",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#astronomy",
+    "#mythbusting"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Science, \"What is the North Star and How Do You Find It?\", 2021 (updated 2024)",
+      "url": "https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/",
+      "claim": "The North Star isn't the brightest star in the sky; Polaris sits more or less directly above Earth's north pole along the planet's rotational axis; Earth's axis of rotation wobbles over about 26,000 years like a spinning top, so the title passes to different stars; the celestial pole will again point to the bright star Vega in about 12,000 years"
+    },
+    {
+      "citation": "NASA Astronomy Picture of the Day, \"Sirius: The Brightest Star in the Night\", 2000 June 11; \"Polaris: The North Star\", 1999 October 6",
+      "url": "https://apod.nasa.gov/apod/ap000611.html",
+      "claim": "Sirius is the brightest star in the night sky; Polaris is not the brightest star on the sky; Polaris is the nearest bright star to the north spin axis of the Earth (https://apod.nasa.gov/apod/ap991006.html)"
+    },
+    {
+      "citation": "StarDate (University of Texas McDonald Observatory), \"Sirius\", 2018",
+      "url": "https://stardate.org/astro-guide/sirius",
+      "claim": "Sirius is the brightest star in the night sky"
+    },
+    {
+      "citation": "StarDate (University of Texas McDonald Observatory), \"Future North Poles\", 2020",
+      "url": "https://stardate.org/?p=17123",
+      "claim": "Polaris is not especially bright; it is famous for its location, marking the north celestial pole (about two-thirds of a degree from it); a slow wobble in Earth's rotation over a period of 26,000 years makes the axis draw a big circle on the sky, so Polaris won't keep its position as the North Star; later the brightest pole star of all, Vega, will take over"
+    },
+    {
+      "citation": "StarDate (University of Texas McDonald Observatory), Astro Glossary, \"Pole Star\"",
+      "url": "https://stardate.org/astro-glossary/keyword/pole-star",
+      "claim": "A pole star is any star that aligns with Earth's polar axis; thanks to precession Earth wobbles on its axis, aiming the north pole at different stars over a cycle of about 26,000 years; Vega is a future pole star"
+    }
+  ],
+  "verified": true
+}
