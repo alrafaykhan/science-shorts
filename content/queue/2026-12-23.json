@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-23",
+  "series": "body_if",
+  "topic": "What happens when you get motion sickness? (queasy, sweaty, dizzy, sometimes vomiting; the brain works out movement from signals from the inner ears and eyes; reading on a bumpy bus, the eyes see a still page but the inner ear feels motion; when the signals don't match you feel sick; astronauts get space motion sickness in their first days in space when their inner ears stop sensing gravity)",
+  "hook": "What happens when you get motion sickness?",
+  "cover": "WHY DO YOU GET CARSICK?",
+  "script": "What happens when you get motion sickness? You can feel queasy, sweaty and dizzy, and sometimes you even throw up. The cause is a mixed-up message. Your brain works out movement using signals from your inner ears and your eyes. Now picture reading on a bumpy bus. Your eyes see a page that isn't moving, but your inner ear feels every bump and turn. When those signals don't match, you feel sick. And the twist? Astronauts get it too, in their first days in space, when their inner ears stop sensing gravity. Have you ever been carsick?",
+  "scenes": [
+    {
+      "text": "WHY DO YOU GET CARSICK?",
+      "visual": "bus bumping along a road, motion lines",
+      "seconds": 2.5
+    },
+    {
+      "text": "QUEASY, SWEATY, DIZZY",
+      "visual": "person looking green with sweat drops and dizzy stars",
+      "seconds": 4
+    },
+    {
+      "text": "A MIXED-UP MESSAGE",
+      "visual": "brain receiving two clashing signal arrows",
+      "seconds": 2
+    },
+    {
+      "text": "INNER EARS + EYES",
+      "visual": "inner ear balance organ and an eye both sending signals to the brain",
+      "seconds": 4
+    },
+    {
+      "text": "READING ON A BUMPY BUS",
+      "visual": "phone page held still while the bus bumps",
+      "seconds": 2.5
+    },
+    {
+      "text": "EYES: STILL. INNER EAR: MOVING!",
+      "visual": "split: eye sees still page, inner ear fluid sloshing",
+      "seconds": 4
+    },
+    {
+      "text": "SIGNALS DON'T MATCH",
+      "visual": "two signals collide at the brain, nausea swirl",
+      "seconds": 3
+    },
+    {
+      "text": "ASTRONAUTS GET IT TOO",
+      "visual": "astronaut floating in a space station, inner ear with no gravity arrow",
+      "seconds": 5
+    },
+    {
+      "text": "EVER BEEN CARSICK?",
+      "visual": "car with a question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "What Happens When You Get Motion Sickness?",
+  "description": "Motion sickness happens when your brain gets mixed-up signals: your inner ear feels movement, but your eyes may see something still, like a page on a bumpy bus. That mismatch can make you queasy, sweaty, dizzy and sick. Astronauts get it too, in their first days in space, when their inner ears stop sensing gravity.\n\nSources:\n1. MedlinePlus (U.S. National Library of Medicine), \"Motion Sickness\". https://medlineplus.gov/motionsickness.html\n2. NHS (UK National Health Service), \"Motion sickness\". https://www.nhs.uk/conditions/motion-sickness/\n3. European Space Agency, \"Neuro-sensory system, orientation and equilibrium, motion sickness\", 2007. https://esa.int/Enabling_Support/Preparing_for_the_Future/Space_for_Earth/Space_for_health/Neuro-sensory_system_orientation_and_equilibrium_motion_sickness\n4. Homick, J.L., \"Space motion sickness\", Acta Astronautica 6(10):1259-1272, 1979, doi:10.1016/0094-5765(79)90119-x. https://doi.org/10.1016/0094-5765(79)90119-x",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#brain",
+    "#motionsickness"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "MedlinePlus (U.S. National Library of Medicine), \"Motion Sickness\"",
+      "url": "https://medlineplus.gov/motionsickness.html",
+      "claim": "Motion sickness can start suddenly, with a queasy feeling and cold sweats, then lead to dizziness and nausea and vomiting; your brain senses movement by getting signals from your inner ears, eyes, muscles and joints, and when it gets signals that do not match you can get motion sickness; e.g. reading on your phone while riding a bus, your eyes are focused on something that is not moving but your inner ear senses motion"
+    },
+    {
+      "citation": "NHS (UK National Health Service), \"Motion sickness\"",
+      "url": "https://www.nhs.uk/conditions/motion-sickness/",
+      "claim": "Symptoms include dizziness, feeling sick (nausea), being sick, feeling cold and going pale, and sweating; it is caused by repeated movements when travelling, like going over bumps in a car; the inner ear sends different signals to your brain from those your eyes are seeing, and these confusing messages cause you to feel unwell"
+    },
+    {
+      "citation": "European Space Agency, \"Neuro-sensory system, orientation and equilibrium, motion sickness\", 2007",
+      "url": "https://esa.int/Enabling_Support/Preparing_for_the_Future/Space_for_Earth/Space_for_health/Neuro-sensory_system_orientation_and_equilibrium_motion_sickness",
+      "claim": "In space the orientation and equilibrium centres in the inner ears are no longer stimulated by gravity, creating stimuli that conflict with visual cues; this conflict is believed to be an important factor in space motion sickness, an issue during the first days of a mission"
+    },
+    {
+      "citation": "Homick, J.L., \"Space motion sickness\", Acta Astronautica 6(10):1259-1272, 1979, doi:10.1016/0094-5765(79)90119-x",
+      "url": "https://doi.org/10.1016/0094-5765(79)90119-x",
+      "claim": "Space motion sickness, triggered by sudden entry into a weightless environment, occurred among Skylab astronauts, with recovery complete within 3-5 days; research is based largely on the sensory conflict theory and changes in otolith (inner ear) behaviour in weightlessness"
+    }
+  ],
+  "verified": true
+}
