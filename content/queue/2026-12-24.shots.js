@@ -57,12 +57,12 @@ export function buildShots() {
       draw(lt, d, t) {
         fillAll(SKY);
         box(0, 1100, W, 150, 0, SEA);
-        peak(520, 1100, 700, 620);
+        peak(470, 1100, 620, 540);
         ctx.setLineDash([16, 12]); line([[40, 1100], [1040, 1100]], C.ink, 5); ctx.setLineDash([]);
         bigText('SEA LEVEL', 900, 1140, 32, C.white, 0, 1);
-        bar(930, 1100, 620, C.red, '8,848 m', eo(seg(lt, tn - 0.6, tn)));
-        K.pill('FACT', 540, 300, 60, C.leaf, C.white, eob(seg(lt, 0, 0.3)));
-        K.pill('HIGHEST ABOVE SEA LEVEL', 540, 400, 44, C.white, C.ink, eob(seg(lt, 0.2, 0.5)));
+        bar(860, 1100, 540, C.red, '8,848 m', eo(seg(lt, tn - 0.6, tn)));
+        K.pill('FACT', 540, 280, 60, C.leaf, C.white, eob(seg(lt, 0, 0.3)));
+        K.pill('HIGHEST ABOVE SEA LEVEL', 540, 370, 44, C.white, C.ink, eob(seg(lt, 0.2, 0.5)));
       } });
     cue(st, 'whoosh'); cue(st + tn, 'pop', { gain: 0.45 });
   }
