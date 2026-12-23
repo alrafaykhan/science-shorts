@@ -28,7 +28,7 @@ permissions:
 jobs:
   render-upload:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 20   # free plan: even 93 stuck runs a month stay under 2,000 minutes
     steps:
       - uses: actions/checkout@v4
         with:
@@ -130,4 +130,4 @@ jobs:
             output/*/thumbnail.jpg
             output/*/upload.json
           if-no-files-found: ignore
-          retention-days: 14
+          retention-days: 3   # free plan: artifact storage is limited to 500 MB
