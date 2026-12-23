@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-24",
+  "series": "myth_fact",
+  "topic": "Myth: Mount Everest is the tallest mountain on Earth (Everest is the highest above sea level, 8,848 m; measured base to summit, Mauna Kea in Hawaii, starting deep under the Pacific, is over 10,000 m tall, the tallest; most of it is underwater; Earth bulges at the equator, so Chimborazo's summit is the point farthest from Earth's center)",
+  "hook": "Is Mount Everest the tallest mountain on Earth?",
+  "cover": "IS EVEREST THE TALLEST?",
+  "script": "Is Mount Everest the tallest mountain on Earth? Not quite, that's a myth. Everest is the highest above sea level, at 8,848 meters. But tallest is a different measurement. Mauna Kea in Hawaii starts deep under the Pacific Ocean. Measured from its base to its summit, it's over 10,000 meters tall, the tallest mountain on Earth. Most of it is just hidden underwater. And the twist? Earth bulges at the equator, so the summit of Chimborazo in Ecuador is the point farthest from Earth's center. Which one gets your vote?",
+  "scenes": [
+    {
+      "text": "MYTH: EVEREST IS THE TALLEST",
+      "visual": "snowy mountain peak labelled EVEREST, MYTH pill, red X",
+      "seconds": 3.5
+    },
+    {
+      "text": "HIGHEST ABOVE SEA LEVEL: 8,848 m",
+      "visual": "Everest with a sea level line and a height bar",
+      "seconds": 4
+    },
+    {
+      "text": "TALLEST IS A DIFFERENT MEASUREMENT",
+      "visual": "ruler measuring from the base of a mountain",
+      "seconds": 2.5
+    },
+    {
+      "text": "MAUNA KEA STARTS UNDER THE PACIFIC",
+      "visual": "cross-section of ocean with the volcano rising from the sea floor",
+      "seconds": 3.5
+    },
+    {
+      "text": "BASE TO SUMMIT: OVER 10,000 m",
+      "visual": "height bar from sea floor to summit compared with Everest's bar from sea level",
+      "seconds": 4.5
+    },
+    {
+      "text": "MOST OF IT IS UNDERWATER",
+      "visual": "water level line over the volcano, large part shaded below",
+      "seconds": 2.5
+    },
+    {
+      "text": "EARTH BULGES AT THE EQUATOR",
+      "visual": "slightly flattened Earth with the equator bulge highlighted",
+      "seconds": 3
+    },
+    {
+      "text": "CHIMBORAZO: FARTHEST FROM EARTH'S CENTER",
+      "visual": "line from Earth's center to Chimborazo on the bulge, longer than to Everest",
+      "seconds": 4.5
+    },
+    {
+      "text": "WHICH GETS YOUR VOTE?",
+      "visual": "three mountain icons with a question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "Is Mount Everest Really the Tallest Mountain?",
+  "description": "Myth: Mount Everest is the tallest mountain on Earth. Fact: Everest is the highest above sea level, at 8,848 meters, but measured from base to summit Mauna Kea in Hawaii, which starts deep under the Pacific, is over 10,000 meters tall. And because Earth bulges at the equator, Chimborazo's summit in Ecuador is the point farthest from Earth's center.\n\nSources:\n1. NOAA National Ocean Service, \"What is the highest point on Earth as measured from Earth's center?\". https://oceanservice.noaa.gov/facts/highestpoint.html\n2. U.S. Geological Survey, \"How big are the Hawaiian volcanoes?\" (FAQ). https://www.usgs.gov/faqs/how-big-are-hawaiian-volcanoes\n3. NASA Astronomy Picture of the Day, \"Highest, Tallest, and Closest to the Stars\", 2016 February 25. https://apod.nasa.gov/apod/ap160225.html\n4. NASA Earth Observatory, \"Chimborazo and Tungurahua, Ecuador\". https://science.nasa.gov/earth/earth-observatory/chimborazo-and-tungurahua-ecuador-6099/\n5. National Geographic Education, \"Equator\". https://education.nationalgeographic.org/resource/equator/",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#earth",
+    "#mountains",
+    "#mythbusting"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "NOAA National Ocean Service, \"What is the highest point on Earth as measured from Earth's center?\"",
+      "url": "https://oceanservice.noaa.gov/facts/highestpoint.html",
+      "claim": "Everest, at 8,848 meters, is the highest point above mean sea level, but it is not the tallest mountain: Mauna Kea originates deep beneath the Pacific Ocean and rises more than 10,210 meters from base to peak; Earth is thicker at the Equator, so Chimborazo's summit, one degree south of the Equator, is the farthest point from Earth's center"
+    },
+    {
+      "citation": "U.S. Geological Survey, \"How big are the Hawaiian volcanoes?\" (FAQ)",
+      "url": "https://www.usgs.gov/faqs/how-big-are-hawaiian-volcanoes",
+      "claim": "Mauna Kea rises 4,205 m above sea level and extends about 6,000 m below sea level to the deep ocean floor; its total height, nearly 10,211 m, is considerably higher than Mount Everest, the tallest mountain on land, at 8,848 m above sea level"
+    },
+    {
+      "citation": "NASA Astronomy Picture of the Day, \"Highest, Tallest, and Closest to the Stars\", 2016 February 25",
+      "url": "https://apod.nasa.gov/apod/ap160225.html",
+      "claim": "Everest's peak is 8,848 meters above sea level; measured from its base below the ocean's surface, Mauna Kea is over 10,000 meters tall, Earth's tallest mountain from base to summit; Earth is a flattened sphere wider at the equator"
+    },
+    {
+      "citation": "NASA Earth Observatory, \"Chimborazo and Tungurahua, Ecuador\"",
+      "url": "https://science.nasa.gov/earth/earth-observatory/chimborazo-and-tungurahua-ecuador-6099/",
+      "claim": "Chimborazo's summit is the point farthest from the Earth's center; it lies one degree south of the equator, and the Earth bulges slightly at the equator"
+    },
+    {
+      "citation": "National Geographic Education, \"Equator\"",
+      "url": "https://education.nationalgeographic.org/resource/equator/",
+      "claim": "Earth's equatorial bulge pushes Mount Chimborazo farther from the center of the Earth; elevation is measured from sea level, and Mount Everest is 8,848 meters above sea level"
+    }
+  ],
+  "verified": true
+}
