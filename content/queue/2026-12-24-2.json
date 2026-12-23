@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-24",
+  "series": "body_if",
+  "topic": "What happens when your ears ring after a concert? (tiny sensory hair cells in the inner ear let you hear; really loud sound wears them out, so hearing can feel muffled and you may hear ringing or buzzing, tinnitus, which often fades as the cells recover; regular loud or long noise can damage them for good; birds can regrow hair cells, human hair cells don't grow back)",
+  "hook": "What happens when your ears ring after a concert?",
+  "cover": "WHY DO EARS RING?",
+  "script": "What happens when your ears ring after a concert? Deep in your inner ear are tiny sensory hair cells, and they're what let you hear. Really loud sound wears these cells out. So afterwards, your hearing can feel muffled, and you may hear ringing or buzzing. That's called tinnitus. It often fades as the cells recover. But with regular, loud or long noise, the cells can be damaged for good. And here's the twist: birds can regrow these hair cells, but human hair cells don't grow back. Did you know that one?",
+  "scenes": [
+    {
+      "text": "WHY DO YOUR EARS RING?",
+      "visual": "concert speakers blasting sound waves",
+      "seconds": 3
+    },
+    {
+      "text": "TINY HAIR CELLS IN YOUR INNER EAR",
+      "visual": "cochlea close-up with rows of tiny hair cells",
+      "seconds": 4
+    },
+    {
+      "text": "LOUD SOUND WEARS THEM OUT",
+      "visual": "big sound waves hit the hair cells, they droop",
+      "seconds": 2.5
+    },
+    {
+      "text": "MUFFLED HEARING + RINGING = TINNITUS",
+      "visual": "ear with ringing lines and muffled waves, TINNITUS label",
+      "seconds": 5
+    },
+    {
+      "text": "OFTEN FADES AS CELLS RECOVER",
+      "visual": "hair cells stand back up, ringing fades",
+      "seconds": 3
+    },
+    {
+      "text": "REGULAR LOUD NOISE: DAMAGED FOR GOOD",
+      "visual": "some hair cells broken and gone, warning sign",
+      "seconds": 4.5
+    },
+    {
+      "text": "BIRDS REGROW THEM. HUMANS DON'T.",
+      "visual": "bird with new hair cells sprouting vs human cochlea with gaps",
+      "seconds": 5
+    },
+    {
+      "text": "DID YOU KNOW?",
+      "visual": "ear with a question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "What Happens When Your Ears Ring After a Concert?",
+  "description": "After a loud concert, the tiny sensory hair cells in your inner ear can be worn out, so your hearing may feel muffled and you may hear ringing or buzzing (tinnitus), which often fades as the cells recover. Regular loud or long noise can damage them for good, and while birds can regrow these hair cells, human hair cells don't grow back.\n\nSources:\n1. World Health Organization, \"Deafness and hearing loss: Safe listening\" (Q&A). https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening\n2. National Institute on Deafness and Other Communication Disorders (NIH), \"Noise-Induced Hearing Loss\". https://www.nidcd.nih.gov/health/noise-induced-hearing-loss\n3. Stanford Medicine, Institute for Stem Cell Biology and Regenerative Medicine, \"A New Understanding of Bird Hearing May Help People With Hearing Loss\", 2023. https://med.stanford.edu/stemcell/news/iscbrmarticles/hearing-regeneration.html",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#humanbody",
+    "#hearing",
+    "#ears"
+  ],
+  "music_mood": "curious",
+  "sources": [
+    {
+      "citation": "World Health Organization, \"Deafness and hearing loss: Safe listening\" (Q&A)",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening",
+      "claim": "Sensory cells within our ears help us to hear; exposure to loud sounds causes fatigue of these cells, resulting in temporary hearing loss or tinnitus; after a loud concert a person may experience muffled hearing or a ringing or buzzing in the ears (tinnitus), which often improves as the sensory cells recover; with regular exposure to loud or prolonged noise the cells can become permanently damaged"
+    },
+    {
+      "citation": "National Institute on Deafness and Other Communication Disorders (NIH), \"Noise-Induced Hearing Loss\"",
+      "url": "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+      "claim": "Sensory hair cells in the inner ear (cochlea) turn sound vibrations into electrical signals that the auditory nerve carries to the brain; loud noise can damage them; hearing loss can be temporary or permanent; loud noise exposure can cause tinnitus, a ringing, buzzing or roaring, which may subside over time; unlike bird and amphibian hair cells, human hair cells don't grow back"
+    },
+    {
+      "citation": "Stanford Medicine, Institute for Stem Cell Biology and Regenerative Medicine, \"A New Understanding of Bird Hearing May Help People With Hearing Loss\", 2023",
+      "url": "https://med.stanford.edu/stemcell/news/iscbrmarticles/hearing-regeneration.html",
+      "claim": "Once the sensory hair cells in our inner ears are damaged and die, they never regenerate; birds, unlike mammals, can naturally regenerate lost sensory cells in the inner ear"
+    }
+  ],
+  "verified": true
+}
