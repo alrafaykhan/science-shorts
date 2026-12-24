@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-25",
+  "series": "myth_fact",
+  "topic": "Myth: owls can spin their heads all the way around (they can turn about 270 degrees, three-quarters of a circle; their eyes can't move in their sockets, so they turn the whole head; 14 neck bones, humans have seven; turning that far can cut off blood flow, so they pool blood in reservoirs near the base of the head to keep the brain supplied)",
+  "hook": "Can owls spin their heads all the way around?",
+  "cover": "CAN OWLS SPIN THEIR HEADS?",
+  "script": "Can owls spin their heads all the way around? That's a myth. An owl can't turn its head in a full circle. But it can turn about 270 degrees, three-quarters of the way. Why so far? Because an owl's eyes can't move in their sockets. To look sideways, it has to turn its whole head. Its neck has 14 bones, while yours has just seven. And the twist? Turning that far can cut off blood flow. So owls pool blood in reservoirs near the base of the head, to keep the brain supplied. Did you fall for this one?",
+  "scenes": [
+    {
+      "text": "MYTH: OWLS SPIN THEIR HEADS ALL THE WAY",
+      "visual": "front view of an owl with a spinning arrow above its head, MYTH pill, red X",
+      "seconds": 4
+    },
+    {
+      "text": "FACT: NOT A FULL CIRCLE",
+      "visual": "owl seen from above inside a dial, a full ring breaks open",
+      "seconds": 3
+    },
+    {
+      "text": "ABOUT 270 DEGREES",
+      "visual": "top-down dial: the head sweeps three-quarters of the circle",
+      "seconds": 4
+    },
+    {
+      "text": "EYES CAN'T MOVE",
+      "visual": "close-up of an owl's tube-shaped eyes locked in their sockets",
+      "seconds": 4
+    },
+    {
+      "text": "IT TURNS ITS WHOLE HEAD",
+      "visual": "owl looks sideways by turning its whole head towards a mouse",
+      "seconds": 3
+    },
+    {
+      "text": "14 NECK BONES. YOU HAVE SEVEN.",
+      "visual": "two columns of neck bones: 14 for the owl, 7 for a human",
+      "seconds": 4
+    },
+    {
+      "text": "TWIST: IT CAN CUT OFF BLOOD FLOW",
+      "visual": "twisted neck with a pinched blood vessel",
+      "seconds": 4
+    },
+    {
+      "text": "SO THEY POOL IT IN RESERVOIRS",
+      "visual": "reservoirs of blood at the base of the head feeding the brain",
+      "seconds": 5
+    },
+    {
+      "text": "DID YOU FALL FOR IT?",
+      "visual": "owl tilts its head with a question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "Can Owls Really Spin Their Heads All the Way Around?",
+  "description": "Myth: owls can spin their heads all the way around. Fact: they can turn them about 270 degrees, three-quarters of a circle. An owl's eyes can't move in their sockets, so it turns its whole head instead, using 14 neck bones (you have seven) and reservoirs of blood that keep its brain supplied.\n\nSources:\n1. U.S. Fish and Wildlife Service, \"True or False?\", 2024. https://www.fws.gov/story/2024-03/true-or-false\n2. National Park Service, Big Bend National Park, \"Owls\". https://www.nps.gov/bibe/learn/nature/owls.htm\n3. Washington State University College of Veterinary Medicine, \"Sawyer (Northern Saw-whet Owl)\". https://vetmed.wsu.edu/sawyer-northern-saw-whet-owl/\n4. University of Illinois College of Veterinary Medicine, \"Owl Oddities\". https://vetmed.illinois.edu/vetmed-wildlife-blog/owl-oddities/\n5. Johns Hopkins Medicine, \"Owl mystery unraveled: Scientists explain how bird can rotate its head without cutting off blood supply to brain\", 2013. https://www.eurekalert.org/news-releases/469762\n6. OpenStax, Anatomy and Physiology 2e, 7.3 The Vertebral Column, Rice University. https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#owls",
+    "#animals",
+    "#mythbusting"
+  ],
+  "music_mood": "mystery",
+  "sources": [
+    {
+      "citation": "U.S. Fish and Wildlife Service, \"True or False?\", 2024",
+      "url": "https://www.fws.gov/story/2024-03/true-or-false",
+      "claim": "Owls rotating their heads in a complete circle is not true; they can rotate approximately 270 degrees, three-quarters of a complete circle"
+    },
+    {
+      "citation": "National Park Service, Big Bend National Park, \"Owls\"",
+      "url": "https://www.nps.gov/bibe/learn/nature/owls.htm",
+      "claim": "Owls have fixed eyes that can't move, so they must turn their heads to see an object to the side; they have 14 cervical vertebrae and can turn their heads up to 270 degrees in either direction"
+    },
+    {
+      "citation": "Washington State University College of Veterinary Medicine, \"Sawyer (Northern Saw-whet Owl)\"",
+      "url": "https://vetmed.wsu.edu/sawyer-northern-saw-whet-owl/",
+      "claim": "Owls cannot look left and right with their eyes; they have 14 neck vertebrae while we have seven; they can turn their heads about 270 degrees each way, not the commonly believed 360 degrees"
+    },
+    {
+      "citation": "University of Illinois College of Veterinary Medicine, \"Owl Oddities\"",
+      "url": "https://vetmed.illinois.edu/vetmed-wildlife-blog/owl-oddities/",
+      "claim": "It is a common misconception that owls can rotate their heads 360 degrees; they can rotate 270 degrees; their tube-shaped eyes do not move in their sockets; turning that far cuts off some blood supply, so owls pool blood in reservoirs near the base of the head"
+    },
+    {
+      "citation": "Johns Hopkins Medicine, \"Owl mystery unraveled: Scientists explain how bird can rotate its head without cutting off blood supply to brain\", 2013",
+      "url": "https://www.eurekalert.org/news-releases/469762",
+      "claim": "Owls can rotate their heads by as much as 270 degrees in either direction; 14 cervical vertebrae; blood vessels at the base of the head widen into reservoirs, letting owls pool blood for the brain and eyes while the head is turned"
+    },
+    {
+      "citation": "OpenStax, Anatomy and Physiology 2e, 7.3 The Vertebral Column, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+      "claim": "The human neck has seven cervical vertebrae"
+    }
+  ],
+  "verified": true
+}
