@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-25",
+  "series": "nature_if",
+  "topic": "What if you looked at a snowflake up close? (often starts as a droplet freezing onto a speck of dust or pollen; water molecules lock in a six-sided pattern so it can grow six arms; water vapor freezes on as it falls and the arms branch; each flake takes its own path, so two complex ones almost never look exactly alike; the ice is clear, not white: its many sides scatter light)",
+  "hook": "What if you looked at a snowflake up close?",
+  "cover": "A SNOWFLAKE UP CLOSE",
+  "script": "What if you looked at a snowflake up close? It often starts as a tiny droplet, freezing onto a speck of dust or pollen high in a cloud. Water molecules lock together in a six-sided pattern, so the crystal can grow six arms. As it falls, water vapor freezes onto it, and the arms branch out. Each flake takes its own path, meeting slightly different temperatures and humidity. So two complex ones almost never look exactly alike. And the twist? They're not really white. The ice is clear, but its many sides scatter light, so snow looks white.",
+  "scenes": [
+    {
+      "text": "WHAT IF YOU SAW A SNOWFLAKE UP CLOSE?",
+      "visual": "a big six-armed snowflake turning against a night sky with falling snow",
+      "seconds": 3
+    },
+    {
+      "text": "A DROPLET FREEZES ONTO DUST",
+      "visual": "tiny water droplet freezes onto a speck of dust in a cloud",
+      "seconds": 5
+    },
+    {
+      "text": "WATER MOLECULES LOCK IN SIXES",
+      "visual": "water molecules join into a hexagon lattice, which becomes a six-sided crystal",
+      "seconds": 5
+    },
+    {
+      "text": "IT FALLS AND BRANCHES OUT",
+      "visual": "crystal falls, vapor dots stick to it and the six arms branch",
+      "seconds": 4
+    },
+    {
+      "text": "EACH FLAKE, ITS OWN PATH",
+      "visual": "three flakes follow different winding paths and grow different shapes",
+      "seconds": 4
+    },
+    {
+      "text": "TWO ALIKE? ALMOST NEVER",
+      "visual": "two different snowflakes side by side with a not-equal sign",
+      "seconds": 4
+    },
+    {
+      "text": "TWIST: NOT REALLY WHITE",
+      "visual": "white flake turns into clear glassy ice",
+      "seconds": 3
+    },
+    {
+      "text": "MANY SIDES SCATTER LIGHT",
+      "visual": "light rays hit the clear crystal and scatter in many directions, snow pile looks white",
+      "seconds": 5
+    }
+  ],
+  "title": "What If You Looked at a Snowflake Up Close?",
+  "description": "A snowflake often starts as a tiny droplet freezing onto a speck of dust or pollen. Water molecules lock into a six-sided pattern, and water vapor builds the arms as it falls. Each flake takes its own path, so two complex ones almost never look exactly alike. And they aren't really white: the ice is clear, and its many sides scatter light.\n\nSources:\n1. NOAA, \"How do snowflakes form? Get the science behind snow\". https://www.noaa.gov/stories/how-do-snowflakes-form-science-behind-snow\n2. Libbrecht, K.G., California Institute of Technology, SnowCrystals.com, \"Frequently Asked Questions\". https://www.its.caltech.edu/~atomic/snowcrystals/faqs/faqs.htm\n3. Libbrecht, K.G., California Institute of Technology, SnowCrystals.com, \"No Two Alike?\". https://www.its.caltech.edu/~atomic/snowcrystals/alike/alike.htm\n4. Met Office (UK), \"Snowflakes\". https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/snowflake\n5. National Snow and Ice Data Center, \"Snow: Quick Facts\". https://nsidc.org/learn/parts-cryosphere/snow/quick-facts-about-snow",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#snow",
+    "#snowflake",
+    "#nature"
+  ],
+  "music_mood": "nature",
+  "sources": [
+    {
+      "citation": "NOAA, \"How do snowflakes form? Get the science behind snow\"",
+      "url": "https://www.noaa.gov/stories/how-do-snowflakes-form-science-behind-snow",
+      "claim": "A snowflake begins when a very cold water droplet freezes onto a pollen or dust particle; as the crystal falls, water vapor freezes onto it, building the six arms; the shape reflects the internal order of the water molecules; flakes follow slightly different paths and meet slightly different conditions, so they tend to look unique"
+    },
+    {
+      "citation": "Libbrecht, K.G., California Institute of Technology, SnowCrystals.com, \"Frequently Asked Questions\"",
+      "url": "https://www.its.caltech.edu/~atomic/snowcrystals/faqs/faqs.htm",
+      "claim": "A cloud droplet freezes into a particle of ice; water vapor condenses on it, forming a hexagonal prism, and branches sprout from its six corners; growth depends on temperature and humidity; crystals follow slightly different paths and tend to look different; individual crystals look clear, and a pile looks white, like crushed glass"
+    },
+    {
+      "citation": "Libbrecht, K.G., California Institute of Technology, SnowCrystals.com, \"No Two Alike?\"",
+      "url": "https://www.its.caltech.edu/~atomic/snowcrystals/alike/alike.htm",
+      "claim": "It is extremely unlikely that two complex snowflakes will look exactly alike"
+    },
+    {
+      "citation": "Met Office (UK), \"Snowflakes\"",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/snowflake",
+      "claim": "Ice crystals can form around a nucleus such as a dust or pollen particle; molecules in ice crystals join in a hexagonal structure, giving six sides or points; snowflakes are clear, not white: their many sides reflect the whole light spectrum diffusely, so they appear white"
+    },
+    {
+      "citation": "National Snow and Ice Data Center, \"Snow: Quick Facts\"",
+      "url": "https://nsidc.org/learn/parts-cryosphere/snow/quick-facts-about-snow",
+      "claim": "An ice crystal freezes additional water vapor from the surrounding air and grows; snow appears white but is actually translucent: the many sides of a snowflake scatter light"
+    }
+  ],
+  "verified": true
+}
