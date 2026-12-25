@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-26",
+  "series": "myth_fact",
+  "topic": "Myth: flamingos are born pink (chicks hatch with gray or white down; the pink comes from carotenoid pigments in algae and shrimp and takes years; parents feed chicks bright red crop milk and can fade to almost white)",
+  "hook": "Are flamingos born pink?",
+  "cover": "ARE FLAMINGOS BORN PINK?",
+  "script": "Are flamingos born pink? That's a myth. Flamingo chicks hatch with gray or white down. So where does the pink come from? Their food. Flamingos eat algae and tiny shrimp. Those contain pigments called carotenoids, the same kind that makes carrots orange. Their bodies move that color into their feathers, and it takes years to turn fully pink. And the twist? Parents feed their chicks a bright red milk, made in their throats. It carries so much pigment that parents lose their own pink, and can end up almost white. Did you fall for this one?",
+  "scenes": [
+    {
+      "text": "MYTH: FLAMINGOS ARE BORN PINK",
+      "visual": "pink flamingo with a pink chick, MYTH pill, red X",
+      "seconds": 4
+    },
+    {
+      "text": "FACT: CHICKS HATCH GRAY OR WHITE",
+      "visual": "egg on a mud nest cracks open, a gray chick pops out",
+      "seconds": 4
+    },
+    {
+      "text": "THE PINK COMES FROM FOOD",
+      "visual": "flamingo dips its bill into the lake to feed",
+      "seconds": 3
+    },
+    {
+      "text": "ALGAE AND TINY SHRIMP",
+      "visual": "magnified view of green algae and brine shrimp in the water",
+      "seconds": 3
+    },
+    {
+      "text": "SAME PIGMENTS AS CARROTS",
+      "visual": "orange pigment dots link a shrimp and a carrot",
+      "seconds": 5
+    },
+    {
+      "text": "COLOR MOVES INTO THE FEATHERS",
+      "visual": "gray young flamingo gradually turns pink",
+      "seconds": 5
+    },
+    {
+      "text": "TWIST: BRIGHT RED MILK",
+      "visual": "parent feeds its chick red crop milk, bill to bill",
+      "seconds": 5
+    },
+    {
+      "text": "THEY LOSE THEIR OWN PINK",
+      "visual": "parent's feathers fade from pink to almost white",
+      "seconds": 5
+    },
+    {
+      "text": "DID YOU FALL FOR IT?",
+      "visual": "almost white parent beside its chick, question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "Are Flamingos Really Born Pink?",
+  "description": "Myth: flamingos are born pink. Fact: flamingo chicks hatch with gray or white down. The pink comes from carotenoids, pigments in the algae and shrimp they eat, and it takes years to develop. Parents also feed their chicks bright red crop milk, which carries away so much pigment that they can end up almost white.\n\nSources:\n1. Smithsonian's National Zoo and Conservation Biology Institute, \"Why Are Flamingos Pink? And Other Flamingo Facts\", 2021. https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts\n2. Smithsonian's National Zoo and Conservation Biology Institute, \"Practical Tips for Anyone Currently Raising Nine Flamingo Chicks at the Same Time\", 2026. https://nationalzoo.si.edu/animals/news/practical-tips-anyone-currently-raising-nine-flamingo-chicks-same-time\n3. San Diego Zoo Wildlife Alliance, \"Flamingo\". https://animals.sandiegozoo.org/animals/flamingo\n4. University of Michigan Museum of Zoology, Animal Diversity Web, \"Phoenicopterus ruber\". https://animaldiversity.org/accounts/Phoenicopterus_ruber/\n5. BBC Wildlife (Discover Wildlife), \"Is it just a flamingo's feathers that are pink?\". https://www.discoverwildlife.com/animal-facts/birds/is-it-just-a-flamingos-feathers-that-are-pink",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#flamingos",
+    "#animals",
+    "#mythbusting"
+  ],
+  "music_mood": "mystery",
+  "sources": [
+    {
+      "citation": "Smithsonian's National Zoo and Conservation Biology Institute, \"Why Are Flamingos Pink? And Other Flamingo Facts\", 2021",
+      "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+      "claim": "Flamingo chicks hatch with white-gray, downy feathers and take several years to acquire their pink color; the color comes from carotenoids in algae and brine shrimp, the pigments that give carrots their orange color; both parents can feed chicks crop milk made in the crop, part of the throat"
+    },
+    {
+      "citation": "Smithsonian's National Zoo and Conservation Biology Institute, \"Practical Tips for Anyone Currently Raising Nine Flamingo Chicks at the Same Time\", 2026",
+      "url": "https://nationalzoo.si.edu/animals/news/practical-tips-anyone-currently-raising-nine-flamingo-chicks-same-time",
+      "claim": "Crop milk is bright red because of the same pigments; the pigments are gradually transferred out of the parents' feathers into the milk, and later in the breeding season the parents will be mostly white"
+    },
+    {
+      "citation": "San Diego Zoo Wildlife Alliance, \"Flamingo\"",
+      "url": "https://animals.sandiegozoo.org/animals/flamingo",
+      "claim": "At hatching a flamingo chick has gray down feathers; the pink or reddish color comes from carotenoid pigments, like the pigments of carrots, in the algae and small crustaceans the birds eat; chicks are fed crop milk from the parents' upper digestive tract"
+    },
+    {
+      "citation": "University of Michigan Museum of Zoology, Animal Diversity Web, \"Phoenicopterus ruber\"",
+      "url": "https://animaldiversity.org/accounts/Phoenicopterus_ruber/",
+      "claim": "The feathers are initially gray and are gradually replaced by pink adult plumage as the bird incorporates carotenoid compounds from its diet; maturity generally takes about three years"
+    },
+    {
+      "citation": "BBC Wildlife (Discover Wildlife), \"Is it just a flamingo's feathers that are pink?\"",
+      "url": "https://www.discoverwildlife.com/animal-facts/birds/is-it-just-a-flamingos-feathers-that-are-pink",
+      "claim": "Both parents feed their chick blood-red, carotenoid-rich milk produced in the crop (throat); so much carotenoid is taken up that by the end of a breeding season parents have lost the pink colouring from their feathers and appear almost white"
+    }
+  ],
+  "verified": true
+}
