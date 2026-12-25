@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-26",
+  "series": "space_if",
+  "topic": "What if a shooting star flew over you? (not a star: a tiny piece of space rock or dust, often no bigger than a pea; hits the atmosphere at very high speed, gets extremely hot and vaporizes; the streak is glowing hot air, not the rock; most burn up high above; one that reaches the ground is a meteorite; Earth crossing a comet's dusty trail makes a meteor shower)",
+  "hook": "What if a shooting star flew over you tonight?",
+  "cover": "WHAT IS A SHOOTING STAR?",
+  "script": "What if a shooting star flew over you tonight? It isn't a star at all. It's a tiny piece of space rock or dust, often no bigger than a pea. It slams into Earth's atmosphere at very high speed, gets extremely hot, and vaporizes. But here's the surprise: the streak you see isn't really the rock. It's glowing hot air around it. Most burn up high above you and never land. If one does reach the ground, it's called a meteorite. And when Earth crosses a comet's dusty trail, you get a meteor shower. What would you wish for?",
+  "scenes": [
+    {
+      "text": "WHAT IF A SHOOTING STAR FLEW OVER YOU?",
+      "visual": "bright streak crosses a starry night sky over hills",
+      "seconds": 3
+    },
+    {
+      "text": "TINY SPACE ROCK OR DUST",
+      "visual": "small tumbling space rock and dust specks drifting in space",
+      "seconds": 2.5
+    },
+    {
+      "text": "OFTEN NO BIGGER THAN A PEA",
+      "visual": "a tiny space rock next to a green pea",
+      "seconds": 4
+    },
+    {
+      "text": "IT SLAMS INTO THE ATMOSPHERE",
+      "visual": "small rock hits the blue edge of Earth's atmosphere, heats up and vaporizes",
+      "seconds": 5
+    },
+    {
+      "text": "SURPRISE: IT'S NOT THE ROCK YOU SEE",
+      "visual": "close-up: tiny rock inside a big glowing ball of hot air",
+      "seconds": 5
+    },
+    {
+      "text": "MOST BURN UP HIGH ABOVE YOU",
+      "visual": "streaks fade out high above the ground",
+      "seconds": 3
+    },
+    {
+      "text": "REACHES THE GROUND? A METEORITE",
+      "visual": "one rock lands on the ground with a small puff",
+      "seconds": 4
+    },
+    {
+      "text": "A COMET'S DUSTY TRAIL: METEOR SHOWER",
+      "visual": "Earth moves through a dust trail on its orbit, many streaks appear",
+      "seconds": 5
+    },
+    {
+      "text": "WHAT WOULD YOU WISH FOR?",
+      "visual": "one last shooting star with a question mark",
+      "seconds": 2
+    }
+  ],
+  "title": "What If a Shooting Star Flew Over You Tonight?",
+  "description": "A shooting star isn't a star. It's a tiny piece of space rock or dust, often no bigger than a pea, that hits Earth's atmosphere at very high speed and vaporizes. The streak you see is glowing hot air around it. If one reaches the ground, it's a meteorite, and when Earth crosses a comet's dusty trail, you get a meteor shower.\n\nSources:\n1. NASA Space Place, \"What Is a Meteor Shower?\". https://spaceplace.nasa.gov/meteor-shower/en/\n2. NASA Science, \"Meteors and Meteorites: Facts\". https://science.nasa.gov/solar-system/meteors-meteorites/facts/\n3. Fraknoi, A., Morrison, D., Wolff, S., Astronomy 2e, 14.1 Meteors, OpenStax, Rice University. https://openstax.org/books/astronomy-2e/pages/14-1-meteors\n4. Fraknoi, A., Morrison, D., Wolff, S., Astronomy 2e, 14.2 Meteorites: Stones from Heaven, OpenStax, Rice University. https://openstax.org/books/astronomy-2e/pages/14-2-meteorites-stones-from-heaven",
+  "hashtags": [
+    "#shorts",
+    "#science",
+    "#space",
+    "#meteor",
+    "#shootingstar"
+  ],
+  "music_mood": "space",
+  "sources": [
+    {
+      "citation": "NASA Space Place, \"What Is a Meteor Shower?\"",
+      "url": "https://spaceplace.nasa.gov/meteor-shower/en/",
+      "claim": "A meteor is a space rock that enters Earth's atmosphere; the drag of the air makes it extremely hot; the bright streak is not actually the rock but the glowing hot air; most are small enough to burn up; when Earth's orbit crosses comet debris there is a meteor shower"
+    },
+    {
+      "citation": "NASA Science, \"Meteors and Meteorites: Facts\"",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/",
+      "claim": "When meteoroids enter the atmosphere at high speed and burn up they are called meteors or shooting stars; most comet debris is between the size of a grain of sand and a pea; one that survives and hits the ground is a meteorite; showers happen as Earth passes through a trail of dusty debris left by a comet"
+    },
+    {
+      "citation": "Fraknoi, A., Morrison, D., Wolff, S., Astronomy 2e, 14.1 Meteors, OpenStax, Rice University",
+      "url": "https://openstax.org/books/astronomy-2e/pages/14-1-meteors",
+      "claim": "Meteors, often called shooting stars, are tiny solid particles entering the atmosphere from space; they vaporize between 80 and 130 km up; the typical one is no larger than a pea; the light comes from the much larger region of heated, glowing gas around it; showers happen when Earth crosses a dust stream left by a comet"
+    },
+    {
+      "citation": "Fraknoi, A., Morrison, D., Wolff, S., Astronomy 2e, 14.2 Meteorites: Stones from Heaven, OpenStax, Rice University",
+      "url": "https://openstax.org/books/astronomy-2e/pages/14-2-meteorites-stones-from-heaven",
+      "claim": "A fragment of interplanetary debris that survives its fiery plunge through the atmosphere and reaches the ground is called a meteorite"
+    }
+  ],
+  "verified": true
+}
